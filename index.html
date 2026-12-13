@@ -257,7 +257,7 @@ mark{background:var(--yellow);color:inherit;border-radius:4px;padding:0 2px}
 </div>
 <div class="app">
 <aside id="side" aria-label="Índice">
-  <div class="brand"><div class="logo">EE</div><div><h1>Eficiencia Energética</h1><small>Edificación, Industria, Transporte y Servicios · UNIR</small><small class="ver" title="Versión del apunte">v0.2 · 13/12/2026</small></div></div>
+  <div class="brand"><div class="logo">EE</div><div><h1>Eficiencia Energética</h1><small>Edificación, Industria, Transporte y Servicios · UNIR</small><small class="ver" title="Versión del apunte">v0.3 · 13/12/2026</small></div></div>
   <div class="searchbox"><span>🔎</span><input id="search" type="search" autocomplete="off" placeholder="Buscar concepto, norma, tema, TP…" aria-label="Buscar en el apunte"></div>
   <div class="progressbox"><b>Progreso</b><div class="bar"><span id="progbar"></span></div><div class="mini" id="progtext">0/14 temas vistos · 0 %</div></div>
   <div class="side-title">Estudio</div>
@@ -1236,6 +1236,1129 @@ mark{background:var(--yellow);color:inherit;border-radius:4px;padding:0 2px}
   </ul>
 </section>
 
+<section class="tema" id="t7" data-tema="t7" data-name="T7 · Tecnologías energéticas en la industria">
+  <p class="eyebrow">Bloque 3 · Industria</p>
+  <h2>Tema 7 · Tecnologías energéticas en la industria</h2>
+  <p class="srcline">Fuentes: Ideas clave del Tema 7 (con test) · Caso de clase «Optimización energética de una planta industrial» (24 diapositivas)</p>
+  <label class="studied"><input type="checkbox" class="estudiado" data-tema="t7"> Marcar como estudiado</label>
+
+  <div class="objetivo"><strong>Objetivo del tema</strong>Reconocer los <b>equipos que más consumen en una industria</b> (frío, climatización, transformadores, motores, bombas, ventilación, calderas, quemadores y fluidos térmicos), entender a grandes rasgos cómo funcionan y saber <b>qué medida de mejora corresponde a cada uno</b>. Es el «catálogo de máquinas» que después se audita en los Temas 9 a 11.</div>
+
+  <p class="mapa-label">Mapa rápido</p>
+  <div class="mapa"><b>FRÍO INDUSTRIAL</b> (compresor → condensador → expansión → evaporador) → <b>CLIMATIZADORES</b> (frío y calor, con sensores) → <b>TRANSFORMADORES</b> (AT/MT → BT, centro de transformación) → <b>MOTORES</b> (año, potencia nominal, mantenimiento) → <b>BOMBAS</b> y <b>VENTILACIÓN</b> (híbrida · mecánica: admisión, extracción, doble flujo) → <b>CALDERAS</b> (acuotubular / pirotubular · agua, fluido térmico, vapor) → <b>QUEMADORES</b> (exceso de aire · mecánico / electrónico) → <b>FLUIDOS TÉRMICOS</b> (agua, vapor, aceites, sales) → <b>MEDIDAS DE MEJORA</b></div>
+
+  <h3 id="t7-frio">1. Frío industrial y climatización</h3>
+  <p class="def"><b>Instalación de frío:</b> la que da las condiciones de <b>baja temperatura</b> que necesita un espacio o un uso concreto (cámaras de refrigeración y congelación, salas informáticas, conservación de químicos y productos sanitarios). <span class="tag t">Temario</span></p>
+  <p>Ideas clave lista tres ámbitos del frío industrial: <b>equipos y sistemas frigoríficos</b> para almacenar, conservar y congelar alimentos; <b>centrales de frío y equipos dispensadores</b> (entre 1 °C y −30 °C); y <b>sistemas de enfriamiento</b> de agua en edificios, hoteles y hospitales (circuitos de glicol y similares). Todos necesitan mantenimiento por mantenedores habilitados.</p>
+  <p><b>Cómo funciona el ciclo por compresión</b> (lo único que conviene tener claro):</p>
+  <ol class="metodo">
+    <li><b>Compresor:</b> sube la presión y la temperatura del refrigerante. Es el que consume la electricidad.</li>
+    <li><b>Condensador:</b> el refrigerante cede calor al exterior y pasa a líquido.</li>
+    <li><b>Expansión:</b> baja la presión.</li>
+    <li><b>Evaporador</b> (elemento terminal): el refrigerante se evapora y <b>absorbe calor</b> del espacio a enfriar.</li>
+  </ol>
+  <p>La idea de fondo: el frío no se «fabrica», se <b>retira calor</b> de un sitio y se tira en otro. Por eso el calor del condensador se puede <b>recuperar</b> (ver el caso de clase).</p>
+  <p><b>Climatizadores:</b> producen frío <b>y</b> calor. Su ventaja es que integran <b>sensores</b> que automatizan arranques y paradas y regulan el confort con precisión; se conectan a sistemas de Smart Building o a la programación horaria de la nave. Su debilidad: rendir bien en dos procesos opuestos (calentar y enfriar) con una misma máquina.</p>
+  <div class="ojo"><p>Test: las instalaciones de frío sirven para <b>dar condiciones de baja temperatura a un espacio o uso concreto</b> (no «para evitar el calor en verano»). Lo que <b>no</b> es un concepto de frío industrial: «difusores de aire congelado».</p></div>
+
+  <h3 id="t7-elec">2. Transformadores y motores eléctricos</h3>
+  <p class="def"><b>Transformador:</b> adapta la energía que llega de la red en <b>alta o media tensión</b> a <b>baja tensión</b> para el consumo del edificio. Bobinas de cobre arrolladas sobre núcleos magnéticos; monofásicos o trifásicos.</p>
+  <p>Está dentro del <b>centro de transformación</b> (casi siempre prefabricado), que tiene distintas <b>celdas</b>: entrada, línea, seccionamiento, remonte, medida, protección y transformación. El material de UNIR indica media tensión «hasta 30 kV» y baja tensión «de 220 a 4.160 V».</p>
+  <p>Qué mirar en eficiencia: <b>mantenimiento y rendimiento</b> del transformador, que esté <b>bien dimensionado</b> para la demanda real, y los <b>aceites</b> que generan residuos (se revisan en la auditoría).</p>
+  <p class="def"><b>Motor eléctrico:</b> transforma energía eléctrica en <b>mecánica</b>. Es el mayor consumo «constante» de una industria: ascensores, climatizadores, cintas, mezcladoras, prensas, bombas…</p>
+  <div class="tblw"><table>
+    <tr><th>Qué se cataloga de cada motor</th><th>Para qué</th></tr>
+    <tr><td><b>Año de puesta en marcha</b></td><td>Vida útil y si sigue rindiendo lo previsto</td></tr>
+    <tr><td><b>Potencia nominal</b></td><td>Comparar la eficiencia real con la de fábrica</td></tr>
+    <tr><td><b>Estado de mantenimiento</b></td><td>Desgaste según horas de funcionamiento</td></tr>
+  </table></div>
+  <p>En la clase se sumó <span class="tag c">Clase</span>: los motores son <b>más del 65 % del consumo eléctrico industrial</b> y pueden desperdiciar entre un <b>20 y un 30 %</b> de la energía, porque trabajan a <b>cargas parciales sin regulación</b>. Mejoras: <b>motores IE3–IE4</b> (alta eficiencia), <b>variadores de frecuencia</b>, corrección del factor de potencia, mantenimiento predictivo y monitorización.</p>
+  <div class="ojo"><p>Test: función del transformador = <b>pasar de alta a baja tensión para el consumo</b>. Para evaluar motores importan <b>todas</b>: potencia nominal, mantenimiento y año de puesta en marcha.</p></div>
+
+  <h3 id="t7-bombeo">3. Bombas y ventilación</h3>
+  <p><b>Bombas hidráulicas:</b> mueven agua u otro fluido en circuitos cerrados; ajustan presión, velocidad y caudal para llegar al <b>punto más desfavorable</b>. Consumen mucho porque funcionan de forma continua. El dato clave a tomar es el <b>caudal necesario</b>, que fija la potencia de la bomba.</p>
+  <p><b>Ventilación y recuperadores de calor:</b> están dentro del <b>RITE</b>. Renuevan el aire; ganaron peso tras el COVID-19 y en industria son clave para la salud de los trabajadores.</p>
+  <div class="tblw"><table>
+    <tr><th>Tipo</th><th>Cómo funciona</th></tr>
+    <tr><td><b>Híbrida</b></td><td>Según temperatura, humedad y presión, ventila de forma <b>natural</b> o enciende sola la ventilación <b>forzada</b>. Útil en climas muy variables como el de España.</td></tr>
+    <tr><td><b>Mecánica de admisión</b></td><td>Equipos que meten aire por conductos; la extracción se hace por rejillas o infiltración.</td></tr>
+    <tr><td><b>Mecánica de extracción</b></td><td>Aspiración forzada en salas de máquinas, cuartos húmedos y espacios con humedad, calor o contaminantes.</td></tr>
+    <tr><td><b>Doble flujo</b></td><td>Impulsión y extracción forzadas por conductos. Controla bien velocidad, presión y temperatura, pero <b>duplica el consumo</b>. Es la que permite poner <b>recuperador de calor</b>.</td></tr>
+  </table></div>
+  <div class="regla"><p><b>Ley cúbica</b> (bombas y ventiladores) <span class="tag c">Clase</span>: la potencia varía con el cubo del caudal. <b>Reducir un 20 % el caudal ≈ 50 % menos de potencia</b> (0,8³ ≈ 0,51). Por eso regular con <b>variador de velocidad</b> ahorra mucho más que estrangular con <b>válvulas</b>, que es lo que hacen muchas instalaciones.</p></div>
+  <div class="ojo"><p>Test: ¿es eficiente la extracción mecánica en industria? La respuesta que mejor encaja con el material es <b>«sí, porque la renovación de aire viene establecida en el RITE»</b> (respuesta deducida).</p></div>
+
+  <h3 id="t7-calderas">4. Calderas y quemadores</h3>
+  <p class="def"><b>Rendimiento de una caldera:</b> relación entre la <b>energía primaria consumida</b> (combustible) y la <b>energía calorífica producida</b>.</p>
+  <p class="f">η caldera = energía útil producida / energía del combustible consumido</p>
+  <div class="cols2">
+    <div><p><b>Según el recorrido del fluido</b></p>
+      <ul><li><b>Acuotubular:</b> el <b>agua</b> va por tubos calentados por fuera por los gases.</li>
+      <li><b>Pirotubular:</b> los <b>gases</b> van por tubos rodeados de agua.</li></ul></div>
+    <div><p><b>Según el fluido caloportador</b></p>
+      <ul><li><b>Agua caliente:</b> hasta 100 °C (sobrecalentada, hasta 110 °C).</li>
+      <li><b>Fluido térmico:</b> líquido distinto del agua, pirotubular.</li>
+      <li><b>Vapor:</b> más presión, velocidad y temperatura → <b>más eficiencia</b> en el proceso.</li></ul></div>
+  </div>
+  <p>Para elegir una caldera: que cumpla las condiciones de funcionamiento y <b>reduzca emisiones</b> (CO y NOx). Luego se mira la <b>potencia útil</b> (kW), el índice de producción de vapor, la <b>presión</b> para llegar al punto más desfavorable y la <b>temperatura de trabajo</b>.</p>
+  <p><b>Quemadores:</b> ajustan la mezcla aire-combustible. Combustión <b>completa</b> = calor; <b>incompleta</b> = monóxido de carbono. Por seguridad siempre se da <b>más aire del necesario</b>: sube la seguridad pero <b>baja el rendimiento</b>. Tres variables en conflicto: proporción de aire, temperatura de llama y temperatura del hogar.</p>
+  <div class="tblw"><table>
+    <tr><th>Quemador mecánico</th><th>Quemador electrónico</th></tr>
+    <tr><td>Mezcla prefijada de fábrica; necesita revisiones frecuentes</td><td>Control digital, mezcla mucho más precisa → menos pérdidas y emisiones (en clase: <b>modulante</b>)</td></tr>
+  </table></div>
+  <div class="ojo"><p>Test: en calderas, la eficiencia relaciona <b>la energía primaria con la energía producida</b>. Las de <b>vapor</b> importan porque <b>usan vapor como caloportador y mejoran la eficiencia</b>.</p></div>
+
+  <h3 id="t7-fluidos">5. Fluidos térmicos</h3>
+  <p>Retienen la energía térmica y la <b>transportan</b> por circuitos hasta los emisores. Sirven para <b>mejorar el rendimiento de difusión de la energía</b>.</p>
+  <div class="tblw"><table>
+    <tr><th>Fluido</th><th>Rango de trabajo (material de UNIR)</th><th>Uso</th></tr>
+    <tr><td>Agua</td><td>0 a 100 °C (más, si se presuriza)</td><td>Sistemas sencillos</td></tr>
+    <tr><td>Vapor de agua</td><td>Según presión</td><td>Mover turbinas, producir electricidad</td></tr>
+    <tr><td>Aceites minerales y sintéticos</td><td>&gt; 300 °C; hasta 400 °C presurizados</td><td>Grandes sistemas, temperatura alta y constante. Generan residuos.</td></tr>
+    <tr><td>Sales minerales y metales fundidos</td><td><b>De 350 °C hasta 550-600 °C</b>; se solidifican por debajo de 100-150 °C</td><td>Muy complejos y peligrosos</td></tr>
+    <tr><td>Refrigerantes (nitrógeno líquido, amoníaco, glicol)</td><td>Hasta −50 °C</td><td>Refrigeración y congelación</td></tr>
+  </table></div>
+  <div class="disc"><p>Test, pregunta 9: pregunta hasta qué temperatura llegan las sales y metales fundidos. <b>El material de UNIR indica</b> «por encima de 350 °C y hasta 550-600 °C», pero ninguna opción dice eso. La más cercana es «hasta los 350 °C». Tomala como dudosa.</p></div>
+
+  <h3 id="t7-mejoras">6. Medidas de mejora por equipo</h3>
+  <div class="tblw"><table>
+    <tr><th>Equipo</th><th>Medidas (Ideas clave)</th><th>Lo que agregó la clase</th></tr>
+    <tr><td><b>Frío</b></td><td>Aprovechar condiciones exteriores; <b>humectación controlada</b> (membranas mojadas que preenfrían el aire del condensador)</td><td>Compresores de velocidad variable, aislamiento de cámaras, ajuste de temperaturas, <b>recuperar el calor residual</b></td></tr>
+    <tr><td><b>Transformadores y motores</b></td><td>Renovables (eólica, FV); automatizar arranques; biocombustibles en motores de combustión</td><td>IE3–IE4, variadores, factor de potencia, mantenimiento predictivo</td></tr>
+    <tr><td><b>Bombeo y ventilación</b></td><td>Renovar aire en cantidad y calidad; filtros; sistemas pasivos</td><td>Bombas de velocidad variable, ventilación híbrida, recuperador aire-aire, sensores de ocupación y calidad de aire</td></tr>
+    <tr><td><b>Calderas y quemadores</b></td><td><b>Condensación</b> y bajo NOx; <b>pellets</b> como apoyo</td><td>Caldera de condensación (&gt; 95 %), quemador electrónico modulante, aislar tuberías, solar térmica de apoyo</td></tr>
+    <tr><td><b>Fluidos térmicos</b></td><td>Mejorar su química; <b>aislar</b> conductos; cuidar los ramales intermedios, donde más se pierde</td><td>—</td></tr>
+  </table></div>
+  <div class="ojo"><p>Test: las mejoras de eficiencia tienen que ver con <b>la innovación y la investigación</b> en el campo. Ideas clave cierra diciendo que no existe un equipo perfecto: el objetivo es el <b>equilibrio entre eficiencia y rendimiento</b>.</p></div>
+
+  <h3 id="t7-caso">7. Caso de clase: planta alimentaria de 12.000 m²</h3>
+  <p><span class="tag e">Ejemplo de clase</span> Planta alimentaria con producción, refrigeración, logística y áreas técnicas. Zona climática C. <b>Consumo anual: 7.200 MWh</b>. Objetivo: auditoría para detectar ineficiencias y proponer mejoras viables.</p>
+  <div class="tblw"><table>
+    <tr><th>Sistema</th><th>% consumo</th><th>MWh/año</th><th>Problema</th><th>Mejora</th></tr>
+    <tr><td>Refrigeración</td><td><b>38 %</b></td><td>2.736</td><td>Compresores de velocidad fija, 1.500 kW, <b>COP 2,8</b></td><td>Velocidad variable, aislamiento, recuperar calor, control → <b>−22 % (602 MWh)</b></td></tr>
+    <tr><td>Motores</td><td><b>32 %</b></td><td>2.304</td><td>100-150 motores de 4-75 kW a carga parcial sin regulación</td><td>IE3/IE4 + variadores → <b>−18 % (415 MWh)</b></td></tr>
+    <tr><td>Bombeo y ventilación</td><td><b>15 %</b></td><td>1.080</td><td>Bombas de caudal constante con válvulas; doble flujo sin recuperador</td><td>Velocidad variable, híbrida, recuperador, sensores</td></tr>
+    <tr><td>Calderas</td><td><b>12 %</b></td><td>864</td><td>Pirotubular de gas, <b>η 82 %</b>, sin condensación, quemador mecánico</td><td>Condensación (&gt; 95 %), quemador modulante, aislamiento, solar térmica</td></tr>
+  </table></div>
+  <p><b>Resultado global:</b> <b>−1.250 MWh/año (−17 %)</b>, <b>−360 t CO₂/año</b>, ahorro ≈ <b>190.000 €/año</b>, <b>retorno simple 3,8 años</b>. Objetivos que se había fijado: −15-20 % de consumo y retorno menor a 5 años.</p>
+  <ol class="metodo">
+    <li>Observar y recopilar datos → <b>línea base</b>.</li>
+    <li>Analizar <b>por sistemas</b> (frío, motores, bombeo, calderas).</li>
+    <li>Diagnóstico detallado (tecnología, rendimiento, mantenimiento, ajuste a la demanda).</li>
+    <li>Propuesta integral, valorada <b>en energía, dinero y emisiones</b>, para priorizar.</li>
+  </ol>
+  <div class="disc"><p>Cuentas que salen de los datos de la clase (no están en las diapositivas): los cuatro sistemas suman 97 % (6.984 MWh); queda un 3 % sin asignar. Con 190.000 € de ahorro y 3,8 años de retorno, la inversión implícita ronda los <b>720.000 €</b>.</p></div>
+  <div class="regla"><p>En una industria <b>los mayores ahorros están en los sistemas que funcionan siempre y tienen mucha potencia</b> (frío y motores). Empezá por ahí, y para cada uno pensá: ¿regula con la demanda?, ¿se puede recuperar calor?, ¿está bien mantenido?</p></div>
+
+  <h3 class="rep" id="t7-preg">¿Qué debería saber responder?</h3>
+  <ol class="qs">
+    <li>¿Para qué sirve una instalación de frío industrial?</li>
+    <li>¿Cuáles son los cuatro elementos del ciclo frigorífico por compresión y qué hace cada uno?</li>
+    <li>¿Qué ventaja tienen los climatizadores y cuál es su punto débil?</li>
+    <li>¿Qué hace un transformador y dónde está ubicado?</li>
+    <li>¿Qué tres datos se recogen de cada motor en una auditoría?</li>
+    <li>¿Qué es la ventilación híbrida? ¿Y la de doble flujo?</li>
+    <li>¿Qué dice la ley cúbica y por qué importa?</li>
+    <li>¿Cómo se define el rendimiento de una caldera?</li>
+    <li>¿Diferencia entre caldera acuotubular y pirotubular?</li>
+    <li>¿Por qué los quemadores trabajan con exceso de aire y qué consecuencia tiene?</li>
+    <li>¿Qué rangos de temperatura tienen el agua, los aceites y las sales como fluidos térmicos?</li>
+    <li>En el caso de clase, ¿qué sistemas pesan más y cuánto se ahorró?</li>
+  </ol>
+  <details><summary>Ver respuestas</summary><div class="in"><ol class="ans">
+    <li>Para dar condiciones de <b>baja temperatura</b> a un espacio o uso concreto: conservar, refrigerar, congelar.</li>
+    <li>Compresor (sube presión, consume), condensador (cede calor), expansión (baja presión), evaporador (absorbe calor del espacio).</li>
+    <li>Sensores que automatizan y regulan con precisión. Débil: rendir bien en frío y calor a la vez.</li>
+    <li>Pasa de alta o media a baja tensión. Está en el centro de transformación, con sus celdas.</li>
+    <li>Año de puesta en marcha, potencia nominal y estado de mantenimiento.</li>
+    <li>Híbrida: natural o forzada según las condiciones exteriores. Doble flujo: impulsión y extracción forzadas por conductos; duplica consumo, permite recuperar calor.</li>
+    <li>Potencia ∝ caudal³: −20 % de caudal ≈ −50 % de potencia. Por eso conviene variador y no válvula.</li>
+    <li>Energía calorífica producida / energía primaria consumida.</li>
+    <li>Acuotubular: el agua va por los tubos. Pirotubular: los gases van por los tubos.</li>
+    <li>Por seguridad, para evitar combustión incompleta y CO. Baja el rendimiento.</li>
+    <li>Agua 0-100 °C; aceites &gt; 300 °C (400 °C presurizados); sales 350 a 550-600 °C.</li>
+    <li>Frío 38 % y motores 32 %. −1.250 MWh (−17 %), −360 t CO₂, 190.000 €/año, retorno 3,8 años.</li>
+  </ol></div></details>
+
+  <h3 class="rep" id="t7-check">✅ Si mañana rindiera, debería recordar…</h3>
+  <ul class="check">
+    <li>Frío: compresor → condensador → expansión → evaporador. Se retira calor.</li>
+    <li>Frío industrial: frigoríficos, centrales y dispensadores (1 a −30 °C), enfriamiento de agua.</li>
+    <li>Climatizador: frío y calor, con sensores.</li>
+    <li>Transformador: AT/MT → BT, en centro de transformación con celdas.</li>
+    <li>Motor: año, potencia nominal, mantenimiento. &gt; 65 % del consumo eléctrico industrial.</li>
+    <li>IE3–IE4 + variadores de frecuencia.</li>
+    <li>Ventilación: híbrida · admisión · extracción · doble flujo (duplica consumo).</li>
+    <li>Ley cúbica: −20 % caudal ≈ −50 % potencia.</li>
+    <li>Caldera: η = producida / primaria. Acuotubular (agua en tubos) vs pirotubular (gases en tubos).</li>
+    <li>Agua ≤ 100 °C, sobrecalentada ≤ 110 °C, vapor = más eficiencia.</li>
+    <li>Exceso de aire: más seguro, menos rendimiento. Quemador electrónico &gt; mecánico.</li>
+    <li>Mejoras en calderas: condensación, bajo NOx, pellets de apoyo.</li>
+    <li>Fluidos: agua, vapor, aceites (&gt; 300 °C), sales (350-600 °C), refrigerantes (−50 °C).</li>
+    <li>Caso: 7.200 MWh; frío 38 %, motores 32 %; −17 %, retorno 3,8 años.</li>
+  </ul>
+</section>
+
+<section class="tema" id="t8" data-tema="t8" data-name="T8 · Optimización de procesos industriales">
+  <p class="eyebrow">Bloque 3 · Industria</p>
+  <h2>Tema 8 · Optimización de procesos industriales</h2>
+  <p class="srcline">Fuentes: Ideas clave del Tema 8 (con test) · Caso de clase «Mejora de la eficiencia energética en un proceso industrial de alimentación» (planta láctea)</p>
+  <label class="studied"><input type="checkbox" class="estudiado" data-tema="t8"> Marcar como estudiado</label>
+
+  <div class="objetivo"><strong>Objetivo del tema</strong>Conocer las <b>máquinas propias de cada proceso industrial</b>, agrupadas en tres familias (efecto calor, efecto condensador y procesos químicos), y saber <b>qué revisa el auditor</b> y qué medidas propone. El caso de clase enseña a <b>cuantificar</b>: ahorro en kWh, en euros, en CO₂ y con KPIs.</div>
+
+  <p class="mapa-label">Mapa rápido</p>
+  <div class="mapa"><b>PRODUCCIÓN vs ACONDICIONAMIENTO</b> → procesos <b>UNITIVOS / DIFERIDOS</b> → <b>EFECTO CALOR</b> (hornos, secaderos, intercambiadores) → <b>EFECTO CONDENSADOR</b> (evaporadores, condensadores por aire, agua, evaporación) → <b>PROCESOS QUÍMICOS</b> (pasteurizadores, esterilizadores, cubas) → <b>QUÉ REVISA EL AUDITOR</b> (mantenimiento, vida útil, un ciclo completo) → <b>MEDIDAS</b> (energía primaria, sustitución, condiciones constructivas, coste) → <b>KPIs y SGE</b></div>
+
+  <h3 id="t8-intro">1. Cómo se piensa un proceso industrial</h3>
+  <p>En la industria mandan <b>la velocidad y la eficiencia productiva</b>. Las máquinas trabajan casi siempre al límite y durante muchas horas. Por eso la eficiencia energética «de diseño» queda en segundo plano.</p>
+  <div class="cols2">
+    <div><p><b>Instalaciones de producción</b></p><p>Las máquinas del proceso. Consumen mucho, pero cambiar una por otra no siempre baja mucho el consumo.</p></div>
+    <div><p><b>Instalaciones de acondicionamiento</b></p><p>Confort térmico y lumínico de la nave. Consumen menos, pero suelen tener <b>más margen de mejora</b> y de reducción del despilfarro.</p></div>
+  </div>
+  <div class="tblw"><table>
+    <tr><th>Proceso</th><th>Qué es</th><th>Dónde se optimiza</th></tr>
+    <tr><td><b>Unitivo</b></td><td>Una sola máquina, un único consumo, diseñada para trabajar <b>de una sola manera</b>. No recupera la energía.</td><td>En la tecnología de la propia máquina</td></tr>
+    <tr><td><b>Diferido</b></td><td>Varios procesos encadenados en máquinas distintas (producción-movimiento, producción-refrigeración, producción-combustión). Hay una máquina <b>predominante</b> y otra <b>secundaria</b>.</td><td>En la <b>secundaria</b>, que puede ajustar sus tiempos según lo que le informe la predominante</td></tr>
+  </table></div>
+  <p>El <b>factor humano</b> vuelve a aparecer: la formación del personal fija buenos parámetros de funcionamiento y crea prioridades energéticas. Todo debe cumplir <b>CTE y RITE</b>, con técnicos habilitados.</p>
+  <div class="ojo"><p>Test: en producción industrial priman <b>velocidad y eficiencia</b>. Los procesos unitivos <b>trabajan de una sola manera</b>. La formación influye <b>mejorando el desarrollo de los empleados y la aplicación de criterios energéticos válidos</b>.</p></div>
+
+  <h3 id="t8-calor">2. Efecto calor: hornos, secaderos e intercambiadores</h3>
+  <p>Equipos que consumen muchísimo al arrancar y durante el proceso. El material de UNIR indica que la regulación no tiene gran impacto aquí, y que la principal mejora es <b>aportar renovables</b> a tareas secundarias (control, sondas, arranque), porque hoy no se puede sustituir del todo el combustible principal.</p>
+  <p><b>Hornos:</b> cámara metálica <b>estanca</b> donde se calientan materiales. Tipos: <b>cubilote</b> (cilíndrico con refractario, fundición en altos hornos), <b>crisol</b> (pequeñas piezas y metales preciosos), <b>de reverbero</b> (grandes cantidades de metal) y <b>rotativo</b> (transmite energía también por la tapa; resistencias eléctricas o por combustión). Los de convección forzada con ventilador llegan a 350-450 °C. Todos necesitan <b>extracción de aire</b>: si fueran totalmente estancos sin disipar, habría riesgo de explosión.</p>
+  <p><b>Secaderos:</b> no calientan el producto, <b>evaporan la humedad retenida</b> moviendo aire caliente y seco con grandes ventiladores. Evitan microorganismos y oxidación. Tipos: de anaqueles, indirectos, de túnel, rotatorios y aspersivos. Llevan <b>extracción de la humedad</b> asociada.</p>
+  <p class="def"><b>Intercambiador de calor:</b> circuito cerrado que pasa calor de un fluido a otro sin mezclarlos. Los más comunes: <b>de carcasa y tubo</b> y <b>de placas</b>.</p>
+  <div class="tblw"><table>
+    <tr><th>Tres factores que mandan en un intercambiador</th><th>Idea</th></tr>
+    <tr><td><b>Líquido refrigerante</b></td><td>Que siempre pueda extraer calor: hace falta <b>salto térmico</b></td></tr>
+    <tr><td><b>Caudal</b></td><td>Dimensionar entrada y salida para pasar la mayor energía en el tiempo disponible</td></tr>
+    <tr><td><b>Dirección del flujo</b></td><td>Los fluidos circulan en <b>sentidos contrarios</b> (contracorriente)</td></tr>
+  </table></div>
+  <div class="ojo"><p>Test: los componentes esenciales de un intercambiador son <b>líquido refrigerante, caudal y dirección</b>. Hornos: eficiencia según <b>estanqueidad de la cámara y tiempo de calentamiento</b> (deducida).</p></div>
+
+  <h3 id="t8-cond">3. Efecto condensador: evaporadores y condensadores</h3>
+  <p>Se basan en el <b>cambio de fase</b> del agua o del refrigerante. Para condensar hay que llegar a la <b>saturación</b>, que se lee en el <b>diagrama psicrométrico</b> (carta Carrier). El agua condensada se puede reutilizar.</p>
+  <p><b>Evaporador:</b> nunca trabaja solo, siempre forma parte de un sistema con compresor. El refrigerante se evapora y <b>absorbe el calor</b> de la cámara. Su pieza clave es la <b>válvula de expansión</b>.</p>
+  <div class="tblw"><table>
+    <tr><th>Evaporador</th><th>Uso</th></tr>
+    <tr><td>Cúbico</td><td>Cámaras pequeñas, 0 a 5 °C</td></tr>
+    <tr><td>Mural</td><td>Cámaras de mayor volumen</td></tr>
+    <tr><td>De plafón</td><td>En techo; permite doble flujo</td></tr>
+    <tr><td>Centrífugo</td><td>Salas de trabajo con operarios; presión constante</td></tr>
+    <tr><td>Estático</td><td>Congelación, temperaturas negativas</td></tr>
+    <tr><td>De agua</td><td>Placas o tubos enfriados por agua</td></tr>
+  </table></div>
+  <p><b>Condensador:</b> recibe el calor sobrante y lo disipa, y aprovecha el líquido condensado.</p>
+  <div class="tblw"><table>
+    <tr><th>Por aire</th><th>Por agua</th><th>Evaporativo</th></tr>
+    <tr><td>Serpentín de cobre en un armario con rejilla; el aire enfría el gas</td><td>Doble serpentín en carcasa; el agua nunca toca el refrigerante</td><td>Combina agua y ventilación exterior; va en cubierta. <b>El más extendido hoy</b></td></tr>
+  </table></div>
+  <div class="ojo"><p>Test: evaporadores y condensadores rinden según <b>el diagrama psicrométrico</b>. Tipos de evaporador: plafón, agua y centrífugo → <b>todas son correctas</b>.</p></div>
+
+  <h3 id="t8-quim">4. Procesos químicos: pasteurizadores, esterilizadores y cubas</h3>
+  <div class="tblw"><table>
+    <tr><th></th><th>Pasteurizador</th><th>Esterilizador (autoclave)</th><th>Cuba</th></tr>
+    <tr><td>Temperatura</td><td><b>45-85 °C</b>, sin hervir; luego enfría a ~4 °C</td><td><b>&gt; 100 °C</b> (a veces 120 °C), con presión</td><td>Según proceso</td></tr>
+    <tr><td>Tiempo</td><td>Llegar rápido y mantener</td><td>Muy corto: <b>15-20 min</b></td><td>Consumo <b>continuo y largo</b></td></tr>
+    <tr><td>Energía</td><td>Eléctrica; alterna calor y frío («microondas + heladera» a escala industrial)</td><td>Eléctrica; más potencia ↔ menos tiempo</td><td>Estable → buena candidata para <b>renovables</b></td></tr>
+    <tr><td>Uso</td><td>Leche, levaduras</td><td>Sanitario, higiénico, alimentario</td><td>Almacenar líquidos que se calientan, enfrían o agitan</td></tr>
+  </table></div>
+
+  <h3 id="t8-auditor">5. Qué revisa el auditor y qué propone</h3>
+  <ol class="metodo">
+    <li><b>Mantenimiento</b> al día (al menos anual): combustión y extracción de gases en efecto calor; estanqueidad y disipación en condensación; hermeticidad en procesos químicos.</li>
+    <li><b>Vida útil:</b> toma de datos in situ y comparación con el fabricante → qué porcentaje de vida útil se consumió y cómo está su curva de rendimiento.</li>
+    <li><b>Observar al menos un ciclo completo</b> de cada máquina: aparecen usos atípicos y malos hábitos de los usuarios.</li>
+  </ol>
+  <div class="tblw"><table>
+    <tr><th>Medida</th><th>Ejemplo</th></tr>
+    <tr><td>Cambiar la <b>energía primaria</b></td><td>Equipos de carbón que pasan a eléctricos con igual rendimiento</td></tr>
+    <tr><td><b>Sustituir equipos</b></td><td>Por obsolescencia (ficha técnica); por uno homólogo o por varias máquinas encadenadas</td></tr>
+    <tr><td>Mejorar las <b>condiciones constructivas</b></td><td>Ventilación, aislamiento, humedad, iluminación del espacio. Suelen ser las <b>más rápidas</b></td></tr>
+    <tr><td><b>Comparar costes</b></td><td>Precio de cada energía, consumo por combustible, producción, mantenimiento. «Más barato» no es una justificación energética</td></tr>
+  </table></div>
+  <p>Además: revisar la <b>contratación energética</b>, formar e incentivar al personal, y monitorizar con <b>bases de datos (Big Data)</b>.</p>
+
+  <h3 id="t8-caso">6. Caso de clase: planta láctea de 50.000 litros/día</h3>
+  <p><span class="tag e">Ejemplo de clase</span> Planta mediana de lácteos, dos turnos de 8 h. Pasteurizadores, intercambiadores y refrigeración. Media tensión y gas natural. <b>Consumo: 1.200.000 kWh eléctricos + 900.000 kWh de gas</b>; 520 t CO₂/año. Precios: electricidad <b>0,14 €/kWh</b>, gas <b>0,06 €/kWh</b>.</p>
+  <p><b>Proceso:</b> leche cruda en cubas a 4 °C → pasteurización a <b>72 °C durante 15 s</b> con intercambiadores → enfriado a 4 °C → envasado y cámaras.</p>
+  <p><b>Reparto típico de consumos</b> que dio la clase: refrigeración 30-40 %, procesos térmicos 25-35 %, motores y auxiliares 15-25 %, otros 5-10 %.</p>
+  <div class="tblw"><table>
+    <tr><th>Problema detectado</th><th>Medida</th></tr>
+    <tr><td>Pasteurizador con <b>η 78 %</b>, arranques y paradas, poco aislamiento</td><td>Intercambiador de placas para <b>recuperar calor</b>, mejor control de temperatura</td></tr>
+    <tr><td>Tuberías sin aislar (pérdidas del 10-20 %); intercambiadores sucios</td><td>Aislar; <b>limpiar intercambiadores (+10 % de rendimiento)</b></td></tr>
+    <tr><td>Frío con <b>COP 2,4</b>, carga constante</td><td>Compresores nuevos (<b>COP 3,2</b>), variadores, consignas <b>+1 °C</b> en cámaras</td></tr>
+    <tr><td>Secaderos con ventiladores a velocidad fija, sin recuperar calor</td><td>Variadores de frecuencia</td></tr>
+    <tr><td>Calor de condensadores tirado al aire</td><td>Usarlo para <b>agua caliente</b></td></tr>
+    <tr><td>Factor de potencia bajo → penalizaciones</td><td>Compensar reactiva</td></tr>
+  </table></div>
+  <p class="f">COP = frío útil / electricidad consumida · 320 kWh de frío: con COP 2,4 → 133 kWh eléctricos; con COP 3,2 → 100 kWh (−25 %)</p>
+  <p class="f">Ahorro = (consumo inicial − optimizado) × precio · Electricidad: 216.000 kWh × 0,14 = 30.240 € · Gas: 198.000 kWh × 0,06 = 11.880 €</p>
+  <p class="f">CO₂ = kWh ahorrados × factor · 216.000 × 0,23 + 198.000 × 0,20 = 49,7 + 39,6 ≈ 89,4 t CO₂</p>
+  <p>Resultado: <b>−18 % de electricidad</b> (1.200.000 → 984.000 kWh) y <b>−22 % de gas</b> (900.000 → 702.000 kWh). Retorno esperado de 2 a 4 años.</p>
+  <div class="disc"><p><b>El material de UNIR</b> da dos cifras que no salen de sus propias cuentas: dice que el ahorro económico «superaría los 55.000 €» y que se reducen <b>120 t CO₂</b>. Con sus números da <b>42.120 €</b> (30.240 + 11.880) y <b>≈ 89 t CO₂</b>. Si te lo preguntan, mostrá el cálculo.</p></div>
+  <div class="tblw"><table>
+    <tr><th>KPI (diapositiva de la clase)</th><th>Inicial</th><th>Objetivo</th></tr>
+    <tr><td>Consumo específico</td><td>140 kWh/t</td><td>110-115 kWh/t</td></tr>
+    <tr><td>COP del frío</td><td>2,4</td><td>≥ 3,2</td></tr>
+    <tr><td>Rendimiento térmico pasteurización</td><td>78 %</td><td>85-90 %</td></tr>
+    <tr><td>Pérdidas térmicas</td><td>25-30 %</td><td>&lt; 15 %</td></tr>
+    <tr><td>Emisiones</td><td>35-40 kg CO₂/t</td><td>25-30 kg CO₂/t</td></tr>
+    <tr><td>Arranques de compresores</td><td>Alto</td><td>−30 %</td></tr>
+    <tr><td>Tiempo en régimen óptimo</td><td>~60 %</td><td>&gt; 80 %</td></tr>
+  </table></div>
+  <p>Para sostener el ahorro: <b>Sistema de Gestión Energética (ISO 50001)</b> con línea base, KPIs, monitorización con alarmas, mantenimiento y formación (evitar sobreenfriamiento y tiempos muertos).</p>
+  <div class="regla"><p>Toda propuesta se cierra con <b>tres números</b>: kWh ahorrados, € ahorrados (kWh × precio) y t CO₂ evitadas (kWh × factor). Después, <b>un KPI que sea por unidad de producto</b> (kWh/t), porque así no engaña si cambia la producción.</p></div>
+
+  <h3 class="rep" id="t8-preg">¿Qué debería saber responder?</h3>
+  <ol class="qs">
+    <li>¿Qué criterios priman en la producción industrial?</li>
+    <li>¿Diferencia entre proceso unitivo y diferido? ¿Dónde se optimiza el diferido?</li>
+    <li>¿Por qué las instalaciones de acondicionamiento pueden tener más margen de mejora que las de producción?</li>
+    <li>¿Qué hace un secadero industrial y qué no hace?</li>
+    <li>¿Cuáles son los tres factores de un intercambiador de calor?</li>
+    <li>¿En qué diagrama se basan evaporadores y condensadores?</li>
+    <li>¿Qué tipos de condensador hay y cuál es el más extendido?</li>
+    <li>¿Diferencia entre pasteurizador y esterilizador?</li>
+    <li>¿Qué tres cosas revisa el auditor en estas máquinas?</li>
+    <li>En el caso lácteo, ¿cuánto baja el consumo eléctrico si el COP pasa de 2,4 a 3,2?</li>
+    <li>¿Cómo se calculan el ahorro en euros y las emisiones evitadas?</li>
+  </ol>
+  <details><summary>Ver respuestas</summary><div class="in"><ol class="ans">
+    <li>Velocidad y eficiencia.</li>
+    <li>Unitivo: una máquina, una forma de trabajar. Diferido: varias máquinas encadenadas; se optimiza la secundaria.</li>
+    <li>Porque cambiar una máquina de producción no siempre baja mucho el consumo, y el confort térmico y lumínico suele tener despilfarro.</li>
+    <li>Evapora la humedad retenida con aire caliente y seco. No busca calentar el producto.</li>
+    <li>Líquido refrigerante (salto térmico), caudal y dirección del flujo (contracorriente).</li>
+    <li>En el diagrama psicrométrico (saturación).</li>
+    <li>Por aire, por agua y evaporativo. El evaporativo.</li>
+    <li>Pasteurizador: 45-85 °C sin hervir y luego enfría. Esterilizador (autoclave): más de 100 °C con presión, en 15-20 min.</li>
+    <li>Mantenimiento, vida útil frente al fabricante, y observar un ciclo completo.</li>
+    <li>Un 25 %: 320 kWh de frío pasan de 133 a 100 kWh eléctricos.</li>
+    <li>€ = kWh ahorrados × precio. CO₂ = kWh ahorrados × factor de emisión (0,23 kg/kWh electricidad y 0,20 gas en la clase).</li>
+  </ol></div></details>
+
+  <h3 class="rep" id="t8-check">✅ Si mañana rindiera, debería recordar…</h3>
+  <ul class="check">
+    <li>Industria: priman velocidad y eficiencia productiva.</li>
+    <li>Producción vs acondicionamiento (este último, más margen de mejora).</li>
+    <li>Unitivo (una forma de trabajar) vs diferido (se optimiza la máquina secundaria).</li>
+    <li>Tres familias: efecto calor, efecto condensador, procesos químicos.</li>
+    <li>Hornos: cubilote, crisol, reverbero, rotativo. Siempre con extracción.</li>
+    <li>Secadero = evapora humedad, no calienta producto.</li>
+    <li>Intercambiador: carcasa y tubo / placas. Refrigerante, caudal, dirección.</li>
+    <li>Condensar = saturación = diagrama psicrométrico.</li>
+    <li>Condensador por aire, por agua, evaporativo (el más usado).</li>
+    <li>Pasteurizador 45-85 °C; esterilizador &gt; 100 °C, 15-20 min; cubas consumo largo y estable.</li>
+    <li>Auditor: mantenimiento, vida útil, un ciclo completo.</li>
+    <li>Medidas: energía primaria, sustitución, condiciones constructivas, coste.</li>
+    <li>COP 2,4 → 3,2 = −25 % de electricidad en frío.</li>
+    <li>Ahorro € = kWh × precio; CO₂ = kWh × factor.</li>
+    <li>SGE ISO 50001: línea base, KPIs (kWh/t), monitorización, formación.</li>
+  </ul>
+</section>
+
+<section class="tema" id="t9" data-tema="t9" data-name="T9 · Normativa de auditorías (RD 56/2016 y UNE-EN 16247)">
+  <p class="eyebrow">Bloque 4 · Auditoría energética</p>
+  <h2>Tema 9 · RD 56/2016, RD 564/2017 y UNE-EN 16247</h2>
+  <p class="srcline">Fuentes: Ideas clave del Tema 9 (con test) · Clase en directo «Auditamos un complejo de oficinas» + Excel del caso</p>
+  <label class="studied"><input type="checkbox" class="estudiado" data-tema="t9"> Marcar como estudiado</label>
+
+  <div class="objetivo"><strong>Objetivo del tema</strong>Saber <b>quién está obligado a auditarse</b>, <b>qué tiene que tener una auditoría para ser válida</b> (85 %, datos medidos, perfil de consumo, medidas con números), <b>cada cuánto</b> (4 años) y <b>cómo se registra</b> (90 días a la comunidad autónoma). Y conocer la norma <b>UNE-EN 16247</b>, que da el método en siete fases.</div>
+
+  <p class="mapa-label">Mapa rápido</p>
+  <div class="mapa"><b>DIRECTIVA 2012/27/UE</b> → transpuesta por <b>RD 56/2016</b> (+ <b>RD 564/2017</b>) → <b>QUIÉN</b> (no PYME: ≥ 250 trabajadores o &gt; 50 M€) → <b>QUÉ</b> (&gt; 85 % del consumo, medido; perfil; medidas con coste y amortización) → <b>CADA 4 AÑOS</b> → <b>REGISTRO</b> (escrito en 90 días → CCAA → Ministerio en 30 días) → <b>UNE-EN 16247</b> (parte 1 general, 2 edificios, 3 procesos, 4 transporte) → <b>7 FASES</b> → <b>AUDITOR y PSE</b></div>
+
+  <h3 id="t9-rd">1. El RD 56/2016 y quién está obligado</h3>
+  <p>El <b>RD 56/2016</b> (12 de febrero de 2016) <b>transpone</b> la <b>Directiva 2012/27/UE</b> de eficiencia energética en lo relativo a auditorías. El <b>RD 564/2017</b> lo modificó (nZEB, edificios exentos de certificación y exhibición de la etiqueta).</p>
+  <p class="def"><b>Auditoría energética:</b> documento que da a la empresa una foto objetiva de cómo usa la energía en sus <b>edificios, instalaciones industriales y transporte</b>, con propuestas de mejora valoradas. A diferencia de otras auditorías (financieras, de RR. HH.), <b>está regulada por norma</b> con criterios objetivos.</p>
+  <div class="tblw"><table>
+    <tr><th>Obligadas (material de UNIR)</th><th>Cómo lo planteó la clase</th></tr>
+    <tr><td>No ser PYME · ≥ 250 personas · &gt; 50 M€ de volumen de negocio</td><td>No ser PYME: <b>≥ 250 trabajadores</b>, <b>o bien</b> &gt; 50 M€ de negocio <b>y</b> &gt; 43 M€ de balance. Cada <b>4 años</b>.</td></tr>
+  </table></div>
+  <p>Las PYMES no están obligadas, pero se les <b>recomienda</b>. Plazos históricos: valen las auditorías hechas desde el 5/12/2012; las obligadas sin auditoría tuvieron hasta el <b>14/11/2016</b>; desde el <b>15/11/2016</b> deben tener una en vigor.</p>
+  <div class="ej"><p><b>Lo nuevo que trajo la clase</b> <span class="tag c">Clase</span>: la <b>Directiva (UE) 2023/1791</b> cambia el criterio de tamaño por uno de <b>consumo</b>: &gt; <b>10 TJ/año</b> → auditoría; &gt; <b>85 TJ/año</b> → sistema de gestión de la energía. En España el plazo de transposición venció el 11/10/2025 y <b>se sigue aplicando el RD 56/2016</b>.</p></div>
+  <div class="ojo"><p>Test: el RD hace sobre la Directiva una <b>transposición</b>. Afecta a empresas con <b>250 personas o más</b> (las PYMES no). Los agentes principales son <b>el cliente y el auditor</b>. La auditoría <b>no es innovadora</b>: existen procesos similares en otros campos.</p></div>
+
+  <h3 id="t9-valida">2. Qué hace válida una auditoría</h3>
+  <div class="tblw"><table>
+    <tr><th>Requisito</th><th>Detalle</th></tr>
+    <tr><td><b>&gt; 85 % del consumo de energía final</b></td><td>Medido. Incluye <b>edificios, instalaciones industriales y transporte propio</b>. Si el inmueble es alquilado o el servicio es externo, ese consumo no cuenta.</td></tr>
+    <tr><td><b>Datos medidos, verificados y actualizados</b></td><td>El auditor visita y mide. Con un equipo de medición veraz.</td></tr>
+    <tr><td><b>Perfil de consumo</b></td><td>Por vector y por uso, comprensible para la dirección</td></tr>
+    <tr><td><b>Medidas con números</b></td><td>Cada una con <b>coste, vida útil y periodo de amortización</b></td></tr>
+  </table></div>
+  <p>No hay estructura ni extensión mínima obligatoria, ni obligación de ejecutar las medidas. Si la empresa cambia mucho sus procesos o equipos, lo comunica al <b>Registro Administrativo de Auditorías Energéticas</b>. Si ya tiene un <b>sistema de gestión energética</b> certificado por un organismo independiente, puede usarlo como base.</p>
+  <div class="disc"><p><b>El material de UNIR indica</b> «sistema de gestión energética (ISO 14001)». La clase y el caso hablan de <b>ISO 50001</b>, que es la de gestión de la energía (la 14001 es de gestión ambiental). Si sale en el test, leé bien cuál piden.</p></div>
+
+  <h3 id="t9-registro">3. Vigencia y registro</h3>
+  <ol class="metodo">
+    <li>El proveedor entrega la auditoría a la empresa.</li>
+    <li>La <b>empresa</b> comunica en <b>90 días</b> un <b>escrito</b> (no la auditoría completa): conclusiones, perfil energético y cuadro de medidas. Va al <b>registro de la comunidad autónoma</b>.</li>
+    <li>La comunidad lo traslada en <b>30 días</b> al <b>Ministerio</b> (Dirección General de Política Energética y Minas).</li>
+    <li>Vigencia: <b>4 años</b>.</li>
+  </ol>
+  <div class="ej"><p>Entrega 15/12/2026 → comunicar hasta 15/03/2027 → +30 días al Ministerio → vigente hasta 15/12/2030. <span class="tag e">Ejemplo de clase</span></p></div>
+  <div class="ojo"><p>Test: la publicación es obligatoria <b>a través de los registros autonómicos</b>. La potestad de registro la tiene el <b>proveedor de servicios energéticos</b>. Vigencia: <b>cuatro años</b>. Y sí es una herramienta de control (respuesta deducida).</p></div>
+
+  <h3 id="t9-une">4. UNE-EN 16247: el método</h3>
+  <p>AENOR tiene dos normas básicas: la <b>UNE-EN 15900</b> (servicios de eficiencia energética, definiciones) y la <b>UNE-EN 16247</b> (auditorías energéticas). La 16247 tiene <b>cinco partes</b>; el tema ve las tres primeras y la clase sumó la cuarta.</p>
+  <div class="tblw"><table>
+    <tr><th>Parte</th><th>Trata</th></tr>
+    <tr><td>16247-1</td><td>Requisitos generales y método en 7 fases</td></tr>
+    <tr><td>16247-2</td><td><b>Edificios</b>: envolvente y todos los sistemas (clima, ACS, iluminación…)</td></tr>
+    <tr><td>16247-3</td><td><b>Procesos</b></td></tr>
+    <tr><td>16247-4</td><td><b>Transporte</b> (citado en clase)</td></tr>
+  </table></div>
+  <p><b>Las siete fases</b> (16247-1):</p>
+  <ol class="metodo">
+    <li>Contacto preliminar</li><li>Reunión inicial</li><li>Recopilación de datos</li><li>Trabajo de campo</li><li>Análisis</li><li>Informe</li><li>Reunión final</li>
+  </ol>
+  <p>Si en el análisis el indicador real no encaja con el teórico, <b>se vuelve a recopilar datos</b> antes de proponer medidas <span class="tag c">Clase</span>.</p>
+  <p>Ideas clave resume también <b>diez pasos</b> del informe: identificación del edificio y cliente → periodos → presentación de la empresa → definición constructiva (CTE) → auditoría constructiva → auditoría de cada elemento energético (inventario, localización, datos, gasto energético y económico) → preguntas de auditoría → conclusiones de mejora → presentación al cliente → <b>firma, validación y registro</b>.</p>
+
+  <h3 id="t9-auditor">5. El auditor y los proveedores de servicios energéticos</h3>
+  <p>El auditor puede venir de una formación técnica (ingeniería, arquitectura), de un ciclo formativo de energía o de experiencia acreditada (RD 1224/2009). A eso se suma un <b>curso específico de auditorías que acredita cada comunidad autónoma</b>.</p>
+  <p>Títulos de asociaciones (A3e, Asociación Española de Calidad): formación universitaria + curso de <b>200 h</b> + examen; con <b>20 auditorías</b>, auditor energético jefe.</p>
+  <p>Dos responsabilidades: <b>organizativa</b> (dirigir el equipo y la relación con el cliente) y <b>profesional</b> (su firma da validez legal). Personal de la propia empresa puede participar si <b>no tiene relación directa</b> con lo auditado.</p>
+  <p><b>Proveedor de servicios energéticos (PSE)</b>, según el RD y la especificación AENOR 0055, en tres ramas: <b>consultoría y auditoría</b>, <b>explotación</b> e <b>inversión</b> (las ESE). Figuran en un fichero público.</p>
+  <div class="ojo"><p>Test: el auditor debe acreditar <b>un curso específico de auditorías según la comunidad autónoma</b>. Importante en la auditoría: <b>un equipo de medición veraz y efectivo</b>.</p></div>
+
+  <h3 id="t9-porque">6. Por qué crecen poco las auditorías y qué ganan las empresas</h3>
+  <div class="cols2">
+    <div><p><b>Frenos</b></p><ul><li>Se busca la excepción (PYMES que miran plantilla y facturación).</li><li>Se ve como un gasto.</li><li>Miedo a un examen externo.</li><li>No se quieren ejecutar las recomendaciones.</li></ul></div>
+    <div><p><b>Ventajas</b></p><ul><li>Concienciación y responsabilidad social.</li><li>Impulsa inversión en innovación.</li><li>Acredita la posición de la empresa.</li><li>Profesionaliza la figura del auditor.</li></ul></div>
+  </div>
+
+  <h3 id="t9-caso">7. Caso de clase: complejo de oficinas de 25.000 m²</h3>
+  <p><span class="tag e">Ejemplo de clase</span> Tres edificios de oficinas, <b>25.000 m²</b>, 1.100 usuarios, <b>4,5 GWh/año</b>, 540.000 €/año. La dirección pregunta: ¿estamos obligados? ¿qué tiene que cubrir? ¿en qué invertimos primero?</p>
+  <ol class="metodo">
+    <li><b>¿Obligados?</b> Sí, por plantilla (1.100 trabajadores). Con el criterio nuevo también: 4.500 MWh = <b>16,2 TJ</b> &gt; 10 TJ.</li>
+    <li><b>¿Cobertura?</b> Electricidad 3.150 MWh (contadores) + gas 1.125 MWh (facturas) = <b>95 % medido</b> &gt; 85 %. Pero si hubiera una flota propia de 600 MWh sin medir, la cobertura caería a <b>83,8 %</b> y no valdría.</li>
+    <li><b>Indicador:</b> 4.500 MWh / 25.000 m² = <b>180 kWh/m²</b>; sobre 20.000 m² sobre rasante, 225 kWh/m². El indicador cambia según qué superficie uses: decilo siempre.</li>
+    <li><b>Enfriadora</b> (medida 7 días): 24.500 kWh eléctricos para 60.000 kWh de frío → <b>COP ≈ 2,45</b> (una moderna da 3,5-4). Además funciona ≈ 16,7 h/día con el edificio abierto 12 h → <b>control horario</b>.</li>
+    <li><b>Otras medidas:</b> iluminación 15 W/m² × 25.000 m² × 3.000 h = 1.125 MWh (con LED a 7 W/m², −600 MWh); consumo nocturno 95 kW × 12 h × 365 = 416 MWh (9 % del total, con el edificio vacío); bomba auxiliar 24 h → variador, −30 %.</li>
+  </ol>
+  <div class="tblw"><table>
+    <tr><th>Medida</th><th>MWh</th><th>€/año</th><th>Inversión</th><th>Retorno</th></tr>
+    <tr><td>Gestión del consumo base</td><td>219</td><td>32.850</td><td>40.000</td><td><b>1,2 años</b></td></tr>
+    <tr><td>LED</td><td>630</td><td>94.500</td><td>180.000</td><td><b>1,9 años</b></td></tr>
+    <tr><td>Climatización (HVAC)</td><td>304</td><td>45.563</td><td>250.000</td><td>5,5 años</td></tr>
+    <tr><td>Fotovoltaica</td><td>315</td><td>47.250</td><td>300.000</td><td>6,3 años</td></tr>
+  </table></div>
+  <p class="f">Retorno simple = inversión / ahorro anual · Ahorro € = MWh × 1.000 × precio (0,15 €/kWh)</p>
+  <div class="regla"><p><b>Los ahorros no se suman:</b> el LED reduce la demanda que cubriría la fotovoltaica. Orden lógico: <b>primero gestión y lo barato</b> (consumo base, LED), después climatización y <b>al final renovables, sobre la demanda ya reducida</b>. Y ojo: ajustar la potencia contratada (800 kW con máximo de 620 kW) <b>ahorra dinero, no energía</b>.</p></div>
+
+  <h3 class="rep" id="t9-preg">¿Qué debería saber responder?</h3>
+  <ol class="qs">
+    <li>¿Qué Directiva transpone el RD 56/2016?</li>
+    <li>¿Qué empresas están obligadas a auditarse y cada cuánto?</li>
+    <li>¿Qué criterio introduce la Directiva 2023/1791?</li>
+    <li>¿Qué porcentaje del consumo tiene que cubrir la auditoría y qué consumos incluye?</li>
+    <li>¿Qué debe acompañar a cada medida propuesta?</li>
+    <li>¿Qué comunica la empresa, a quién y en qué plazo?</li>
+    <li>¿Cuáles son las siete fases de la UNE-EN 16247-1?</li>
+    <li>¿Qué trata cada parte de la UNE-EN 16247?</li>
+    <li>¿Quién tiene la potestad de registro?</li>
+    <li>¿Qué tres ramas puede tener un proveedor de servicios energéticos?</li>
+    <li>En el caso de oficinas, ¿por qué la auditoría es válida y qué la habría invalidado?</li>
+    <li>¿Por qué no se pueden sumar los ahorros del LED y de la fotovoltaica?</li>
+  </ol>
+  <details><summary>Ver respuestas</summary><div class="in"><ol class="ans">
+    <li>La Directiva 2012/27/UE de eficiencia energética.</li>
+    <li>Las que no son PYME (≥ 250 trabajadores o &gt; 50 M€ de negocio). Cada 4 años.</li>
+    <li>Criterio de consumo: &gt; 10 TJ/año auditoría, &gt; 85 TJ/año sistema de gestión. En España aún no transpuesta.</li>
+    <li>Más del 85 % del consumo de energía final: edificios, procesos industriales y transporte propio.</li>
+    <li>Coste, vida útil y periodo de amortización.</li>
+    <li>Un escrito con conclusiones, perfil energético y cuadro de medidas, al registro autonómico, en 90 días. La comunidad lo pasa al Ministerio en 30 días.</li>
+    <li>Contacto preliminar, reunión inicial, recopilación de datos, trabajo de campo, análisis, informe, reunión final.</li>
+    <li>1 requisitos generales, 2 edificios, 3 procesos, 4 transporte.</li>
+    <li>El proveedor de servicios energéticos.</li>
+    <li>Consultoría y auditoría, explotación e inversión.</li>
+    <li>Midió el 95 % (&gt; 85 %). Una flota sin medir de 600 MWh la habría bajado a 83,8 %.</li>
+    <li>Porque el LED baja la demanda eléctrica que después cubriría la fotovoltaica: el segundo ahorro se calcula sobre una base menor.</li>
+  </ol></div></details>
+
+  <h3 class="rep" id="t9-check">✅ Si mañana rindiera, debería recordar…</h3>
+  <ul class="check">
+    <li>RD 56/2016 transpone la Directiva 2012/27/UE; RD 564/2017 lo modifica.</li>
+    <li>Obligadas: no PYME (≥ 250 trabajadores o &gt; 50 M€).</li>
+    <li>Nuevo criterio UE 2023/1791: 10 TJ auditoría / 85 TJ SGE (no transpuesto aún).</li>
+    <li>Válida: &gt; 85 % medido, incluido transporte; perfil de consumo; medidas con coste, vida útil y amortización.</li>
+    <li>Vigencia 4 años.</li>
+    <li>Escrito al registro autonómico en 90 días; CCAA al Ministerio en 30 días.</li>
+    <li>Registra el proveedor de servicios energéticos.</li>
+    <li>UNE-EN 15900 servicios; UNE-EN 16247 auditorías (1 general, 2 edificios, 3 procesos, 4 transporte).</li>
+    <li>7 fases: contacto, reunión inicial, datos, campo, análisis, informe, reunión final.</li>
+    <li>Auditor: curso específico acreditado por la comunidad autónoma.</li>
+    <li>PSE: consultoría y auditoría, explotación, inversión.</li>
+    <li>Indicador kWh/m²: decir sobre qué superficie.</li>
+    <li>Prioridad: gestión y LED → climatización → renovables. Los ahorros no se suman.</li>
+    <li>Potencia contratada: ahorra dinero, no energía.</li>
+  </ul>
+</section>
+
+<section class="tema" id="t10" data-tema="t10" data-name="T10 · Auditorías energéticas en edificios">
+  <p class="eyebrow">Bloque 4 · Auditoría energética</p>
+  <h2>Tema 10 · Auditorías energéticas. Edificios</h2>
+  <p class="srcline">Fuentes: Ideas clave del Tema 10 (con test) · Caso de clase 4P «Auditoría energética de una nave metalúrgica: de la factura a la decisión de inversión» + Excel de cálculos</p>
+  <label class="studied"><input type="checkbox" class="estudiado" data-tema="t10"> Marcar como estudiado</label>
+
+  <div class="objetivo"><strong>Objetivo del tema</strong>Saber <b>hacer una auditoría de principio a fin</b>: estudio previo, toma de datos, diagnóstico (reparto por usos e indicadores), medidas de mejora, <b>análisis económico</b> (retorno, beneficio/coste, rendimiento bruto) y balance. Es el tema más «de cuentas» y el que más sirve para los trabajos.</div>
+
+  <p class="mapa-label">Mapa rápido</p>
+  <div class="mapa"><b>DEFINICIÓN</b> (estudio integral técnico y económico) → <b>1 ESTUDIO PREVIO</b> (catastro, visita exterior) → <b>2 TOMA DE DATOS</b> (facturas, inventario, mediciones) → <b>3 DIAGNÓSTICO</b> (reparto por usos, indicadores absolutos y relativos) → <b>4 MEDIDAS</b> (descripción, coste, vida útil) → <b>5 ECONOMÍA</b> (PB = I/A · B/C = f·A/I · RBG) → <b>6 BALANCE E INFORME</b></div>
+
+  <h3 id="t10-def">1. Qué es una auditoría y por dónde empieza</h3>
+  <p class="def"><b>Auditoría energética</b> (Manual del EREN, Castilla y León): «estudio integral de todos los aspectos, <b>técnicos y económicos</b>, que afectan directa o indirectamente al consumo de las diferentes energías en un edificio, cuyo objetivo es establecer un conjunto racional de reformas o mejoras encaminadas a un <b>uso racional de la energía</b>».</p>
+  <p>Cada palabra se desarrolla en el tema: <b>estudio</b> (preparación previa), <b>aspectos técnicos</b> (estructura, cerramientos, instalaciones) y <b>económicos</b> (actividad, plantilla, facturación), <b>efectos</b> (lo que condiciona el consumo: ocupación, horario, clima) y <b>objetivos</b> (diagnóstico y lista justificada de medidas).</p>
+  <p><b>Primera fase: planificación previa y estudio.</b> Herramientas: <b>referencia catastral</b> (usos y superficies; define si la auditoría es total o parcial) y <b>visita exterior</b> con fotos, más Google Earth o visores como Sigpac para sombras, orientación y alturas.</p>
+  <div class="ojo"><p>Test: los procesos energéticos se dirigen a <b>medir datos objetivos y obtener resultados</b>. Primera fase: <b>planificación previa y estudio</b>. Los factores más influyentes: <b>ocupación y uso hora/día</b>.</p></div>
+
+  <h3 id="t10-datos">2. Toma de datos</h3>
+  <div class="tblw"><table>
+    <tr><th>Bloque</th><th>Qué se recoge</th></tr>
+    <tr><td><b>Datos generales</b></td><td>Código de referencia único en todos los documentos, fechas de visita y entrega, datos y firma del auditor</td></tr>
+    <tr><td><b>Edificio</b></td><td>Propiedad, uso (código de actividad), localidad y zona climática, capacidad, tareas, ocupación por horas y días, paradas</td></tr>
+    <tr><td><b>Construcción</b></td><td>Plantas, superficies, alturas (de suelo a suelo, con forjado), croquis; <b>transmitancias</b> de fachadas, medianeras, cubiertas, lucernarios, forjados y soleras; aislamiento</td></tr>
+    <tr><td><b>Suministros</b></td><td>Todas las instalaciones, aunque sean pequeñas (un split suelto también); <b>facturas</b> para conocer precios y contrato</td></tr>
+  </table></div>
+  <p>Ideas clave usa el programa <b>CE3X</b> para la parte constructiva. Las medidas se agrupan en <b>hasta tres conjuntos</b> coherentes (en el tiempo, el coste o el tipo).</p>
+  <p>En el caso de clase se pidió y midió <span class="tag c">Clase</span>: 12 facturas de electricidad y gas, <b>curvas de carga cuartohorarias</b>, planos e inventario; <b>analizador de redes</b> en el cuadro general y compresores; <b>pinza amperimétrica</b> en motores; factor de potencia; <b>termografía</b> de cubierta; perfil de temperaturas en altura (estratificación); nivel de iluminación (UNE-EN 12464-1); y el <b>compresor con la fábrica parada</b>: lo que consume en vacío son, sobre todo, fugas.</p>
+  <div class="ojo"><p>Test: el auditor debe <b>tener los conocimientos y medios para obtener datos verídicos</b>. Criterios importantes: datos del edificio, aspectos constructivos y suministros → <b>todas</b>. Se pueden usar programas, <b>pero también vale la valoración técnica</b>.</p></div>
+
+  <h3 id="t10-diag">3. Diagnóstico: reparto e indicadores</h3>
+  <p class="def"><b>Indicadores energéticos:</b> <b>absolutos</b> (superficie, ocupación, potencia instalada, consumo total, horas al año) y <b>relativos</b> (potencia o consumo por m², consumo por actividad o por producto).</p>
+  <p>Se presentan el consumo por periodos tarifarios, la previsión anual con picos y valles, gráficos claros para el cliente, y las medidas <b>de coste nulo o bajo hasta las de inversión</b>.</p>
+  <div class="regla"><p><b>Primero cuadrar los datos</b> <span class="tag c">Clase</span>: la suma de los consumos por uso tiene que dar lo que dicen las facturas antes de proponer nada. Si no cuadra, falta algo.</p></div>
+
+  <h3 id="t10-medidas">4. Cómo se presenta cada medida</h3>
+  <ul>
+    <li>Equipos a cambiar o incorporar.</li>
+    <li>Materiales y mano de obra.</li>
+    <li>Licencias o permisos.</li>
+    <li>Tiempo de instalación.</li>
+    <li>Viabilidad física (espacio, compatibilidad con lo existente).</li>
+    <li>Siempre: <b>coste de inversión, vida útil y amortización</b>.</li>
+  </ul>
+  <div class="ojo"><p>Test: la correcta aplicación de las medidas depende de <b>coste económico, amortización y vida útil</b>. ¿Existe contenido mínimo? El temario responde <b>no</b> (cada auditor decide); la profesora aclaró que la norma (RD 56/2016 y UNE-EN 16247-1) sí fija mínimos. Para el test, la del temario.</p></div>
+
+  <h3 id="t10-eco">5. Análisis económico: las tres fórmulas</h3>
+  <p class="f">Retorno simple (PB) = I / A &nbsp;·&nbsp; aceptable si PB &lt; vida útil / 2</p>
+  <p class="f">Beneficio/coste: B/C = VA / I = f · A / I &nbsp;·&nbsp; f = [1 − (1 + i)⁻ⁿ] / i &nbsp;·&nbsp; viable si B/C &gt; 1</p>
+  <p class="f">Rendimiento bruto: RBG = (A · n − I) / I &nbsp;·&nbsp; anual = RBG / n, conviene &gt; 20 %</p>
+  <p class="small">I = inversión (€) · A = ahorro anual (€) · n = vida útil (años) · i = tipo de interés · f = factor de valor actual (tabla de la figura 5 del tema).</p>
+  <div class="disc"><p><b>El material de UNIR indica</b> RBG = (I − A·n) / I. La profesora lo corrigió en clase: es <b>(A·n − I) / I</b> (si no, una medida rentable daría negativo). Los umbrales «vida útil / 2» y «20 % anual» son <b>reglas orientativas</b>, no normativas.</p></div>
+  <div class="ej"><p><b>Ejercicio de clase: LED.</b> I = 48.000 €; ahorro 108 MWh × 0,15 €/kWh → <b>A = 16.200 €/año</b>; n = 12 años; i = 5 % → f = 8,863.<br>PB = 48.000 / 16.200 ≈ <b>3,0 años</b> &lt; 6 ✔ · B/C = 8,863 × 16.200 / 48.000 ≈ <b>3,0</b> &gt; 1 ✔ · RBG = (16.200 × 12 − 48.000) / 48.000 ≈ 3,05 → ≈ <b>25 % anual</b> ✔ <span class="tag e">Ejemplo de clase</span></p></div>
+  <div class="ojo"><p>Test: el rendimiento bruto de la inversión es un factor <b>porcentual</b>. Los indicadores del estado energético son <b>absolutos y relativos</b>.</p></div>
+
+  <h3 id="t10-balance">6. Balance energético</h3>
+  <p>El material de UNIR indica que el balance es «positivo» cuando se consume menos energía de la demandada, gracias a las renovables, que se toman «a coste cero». Recomienda agrupar en capítulos los edificios parecidos de un complejo.</p>
+  <div class="disc"><p>La profesora lo precisó <span class="tag c">Clase</span>: un balance es <b>contabilidad</b>: <b>entradas = usos útiles + pérdidas</b>. Las renovables <b>reducen la energía comprada</b>, pero tienen inversión y mantenimiento. También señaló como desactualizados: «código CENAE» (es <b>CNAE-2025</b>), las transmitancias límite (el DB-HE vigente usa <b>K global</b> y <b>q<sub>sol;jul</sub></b>), la figura de tarifas de 2013 (hoy peajes <b>3.0TD / 6.xTD</b>), «Ministerio de Industria» (hoy <b>MITECO</b>), y que la auditoría no es lo mismo que el certificado: <b>las instalaciones son el núcleo, no un anexo</b>.</p></div>
+
+  <h3 id="t10-caso">7. Caso de clase: nave metalúrgica de 8.000 m²</h3>
+  <p><span class="tag e">Ejemplo de clase</span> «Pagamos 216.000 € al año de energía. Tenemos 175.000 € para invertir. ¿En qué invertimos primero?» Metalúrgica ficticia: 95 empleados, dos turnos (<b>3.600 h/año</b>), 4.000 t de producto, nave con cubierta sándwich de aislamiento básico, aerotermos de gas.</p>
+  <ol class="metodo">
+    <li><b>¿Obligada?</b> No: 95 empleados (PYME) y 6,5 TJ/año, por debajo de 10 TJ. Se audita por interés propio.</li>
+    <li><b>Facturas:</b> electricidad 1.200 MWh × 0,15 = 180.000 € (83 %); gas 600 MWh × 0,06 = 36.000 € (17 %). Total 1.800 MWh. Indicadores: <b>225 kWh/m²</b> y <b>450 kWh/t</b>.</li>
+    <li><b>Reparto por usos:</b> producción 720 MWh (medido), calefacción con gas 600, aire comprimido 50 kW × 3.600 h = <b>180</b>, iluminación 320 × 156 W × 3.600 h ≈ <b>180</b>, oficinas 120. La electricidad suma 1.200 ✔ cuadra con la factura.</li>
+    <li><b>Diagnóstico:</b> <b>fugas</b> de aire comprimido (~25 %) y presión de red alta; fluorescentes T8 sin control (ya no se fabrican para la UE desde 2023); <b>estratificación</b> del calor bajo cubierta; sin monitorización.</li>
+  </ol>
+  <div class="tblw"><table>
+    <tr><th>Medida</th><th>Ahorro</th><th>I (€)</th><th>A (€/año)</th><th>PB</th><th>Vida</th><th>B/C</th><th>Orden</th></tr>
+    <tr><td>M1 Fugas de aire y presión</td><td>−25 % de 180 = 45 MWh</td><td>4.000</td><td>6.750</td><td><b>0,6</b></td><td>5</td><td>7,3</td><td><b>1</b></td></tr>
+    <tr><td>M3 Desestratificadores y zonas</td><td>−20 % de 600 = 120 MWh gas</td><td>18.000</td><td>7.200</td><td>2,5</td><td>15</td><td>4,2</td><td>2</td></tr>
+    <tr><td>M2 LED con sensores</td><td>−60 % de 180 = 108 MWh</td><td>48.000</td><td>16.200</td><td>3,0</td><td>12</td><td>3,0</td><td>3</td></tr>
+    <tr><td>M4 FV 150 kWp</td><td>200 MWh autoconsumidos</td><td>105.000</td><td>30.000</td><td>3,5</td><td>25</td><td>4,0</td><td>4</td></tr>
+    <tr><td><b>Total</b></td><td></td><td><b>175.000</b></td><td><b>60.150</b></td><td><b>2,9</b></td><td></td><td></td><td></td></tr>
+  </table></div>
+  <p><b>Resultado:</b> ahorro del <b>27,8 %</b> del coste (60.150 de 216.000 €). Balance: la eficiencia (M1-M3) baja el consumo 273 MWh (<b>−15 %</b>); la FV no baja el consumo, baja la <b>compra</b> otros 200 MWh: de 1.800 a <b>1.327 MWh</b> comprados (−26 %).</p>
+  <div class="regla"><p>Cuatro reglas de la clase: <b>1) cuadrá los datos</b> con las facturas; <b>2) primero reducir, después generar</b>; <b>3) priorizá por retorno</b> (lo barato en servicios auxiliares, como el aire comprimido, suele ir primero); <b>4) declará las hipótesis</b> (precios, interés, vida útil).</p></div>
+
+  <h3 class="rep" id="t10-preg">¿Qué debería saber responder?</h3>
+  <ol class="qs">
+    <li>¿Cómo define el EREN la auditoría energética?</li>
+    <li>¿Cuál es la primera fase y qué herramientas usa?</li>
+    <li>¿Qué factores influyen más en el consumo de un edificio?</li>
+    <li>¿Qué se mide en el aire comprimido con la fábrica parada y para qué?</li>
+    <li>¿Qué son los indicadores absolutos y relativos? Un ejemplo de cada uno.</li>
+    <li>¿Qué debe incluir cada medida de mejora?</li>
+    <li>¿Cómo se calculan el retorno simple, el B/C y el RBG? ¿Cuándo son aceptables?</li>
+    <li>Calculá el retorno y el B/C de una medida de 48.000 € que ahorra 16.200 €/año, con f = 8,863.</li>
+    <li>¿Qué es un balance energético según la clase?</li>
+    <li>¿Por qué la fotovoltaica va última en el caso de la nave?</li>
+  </ol>
+  <details><summary>Ver respuestas</summary><div class="in"><ol class="ans">
+    <li>Estudio integral de los aspectos técnicos y económicos que afectan al consumo de energía de un edificio, para proponer mejoras hacia un uso racional.</li>
+    <li>Planificación previa y estudio: catastro, visita exterior con fotos, visores como Google Earth.</li>
+    <li>La ocupación y el uso horario.</li>
+    <li>El consumo en vacío, que son sobre todo fugas.</li>
+    <li>Absolutos: superficie, potencia, consumo total. Relativos: kWh/m², kWh/t, W/m².</li>
+    <li>Descripción, equipos, materiales, permisos, plazos, viabilidad física, y siempre inversión, vida útil y amortización.</li>
+    <li>PB = I/A (&lt; vida útil/2). B/C = f·A/I (&gt; 1). RBG = (A·n − I)/I, anual = RBG/n (&gt; 20 %).</li>
+    <li>PB ≈ 3,0 años; B/C ≈ 3,0.</li>
+    <li>Entradas = usos útiles + pérdidas.</li>
+    <li>Porque primero se reduce el consumo y después se genera; además tiene la inversión más alta y el retorno más largo.</li>
+  </ol></div></details>
+
+  <h3 class="rep" id="t10-check">✅ Si mañana rindiera, debería recordar…</h3>
+  <ul class="check">
+    <li>Auditoría = estudio integral técnico y económico (EREN).</li>
+    <li>Primera fase: planificación previa y estudio (catastro, visita exterior).</li>
+    <li>Factor más influyente: ocupación y uso hora/día.</li>
+    <li>Toma de datos: generales, edificio, construcción, suministros.</li>
+    <li>Contenido mínimo: según el temario, no lo hay.</li>
+    <li>Indicadores absolutos y relativos.</li>
+    <li>Cada medida: coste, vida útil, amortización.</li>
+    <li>PB = I/A &lt; vida/2.</li>
+    <li>B/C = f·A/I &gt; 1.</li>
+    <li>RBG = (A·n − I)/I, porcentual, anual &gt; 20 %.</li>
+    <li>La suma de usos tiene que cuadrar con las facturas.</li>
+    <li>Primero reducir, después generar. Priorizar por retorno.</li>
+    <li>Balance = entradas = usos + pérdidas.</li>
+    <li>Caso nave: 175.000 € → 60.150 €/año, 2,9 años, −26 % de compra.</li>
+  </ul>
+</section>
+
+<section class="tema" id="t11" data-tema="t11" data-name="T11 · Auditorías energéticas en la industria">
+  <p class="eyebrow">Bloque 4 · Auditoría energética</p>
+  <h2>Tema 11 · Auditorías energéticas. Industria</h2>
+  <p class="srcline">Fuentes: Ideas clave del Tema 11 (con test) · Clase práctica «Auditar una industria: del dato a la medida de mejora» · Ficha del alumno «Plan de medición»</p>
+  <label class="studied"><input type="checkbox" class="estudiado" data-tema="t11"> Marcar como estudiado</label>
+
+  <div class="objetivo"><strong>Objetivo del tema</strong>Saber <b>qué equipo de medida se usa para cada instalación</b> y <b>qué se inventaría y mide</b> en electricidad, combustibles, iluminación, calefacción, frío, ventilación, ACS, solar y motores. Y manejar los tres cálculos de la clase: <b>puntos de luxómetro y VEEI</b>, <b>rendimiento de caldera por análisis de humos</b> y <b>carga de un motor</b>.</div>
+
+  <p class="mapa-label">Mapa rápido</p>
+  <div class="mapa"><b>ANTES DE MEDIR</b> (facturas 12-24 meses, unifilares, plan, preguntas) → <b>EQUIPOS</b> (analizador de redes, de gases, luxómetro, caudalímetro, cámara termográfica, anemómetro, puerta soplante) → <b>ELECTRICIDAD Y COMBUSTIBLES</b> (línea base) → <b>ILUMINACIÓN</b> (K, puntos, VEEI) → <b>CALEFACCIÓN</b> (&gt; 100 kW, análisis de gases) → <b>FRÍO · VENTILACIÓN · ACS · SOLAR</b> → <b>MOTORES</b> (&gt; 3 kW, 4 tipos de carga) → <b>PREGUNTAS DE AUDITORÍA → MEDIDAS</b></div>
+
+  <h3 id="t11-antes">1. Antes de medir</h3>
+  <p>La clase lo resumió en una frase <span class="tag c">Clase</span>: <b>«la auditoría no consiste en medir, sino en formular las preguntas correctas a los datos»</b>. Cuatro fases previas:</p>
+  <ol class="metodo">
+    <li><b>Información previa:</b> facturas de 12 a 24 meses, potencia, reactiva, tarifas, curvas de carga y turnos reales.</li>
+    <li><b>Documentación técnica:</b> unifilares, diagramas de proceso, fichas de equipos y mantenimiento.</li>
+    <li><b>Planificación:</b> días representativos, coordinación con la planta, puntos de medida.</li>
+    <li><b>Equipos y preguntas:</b> calibración, revisión previa y preguntas clave.</li>
+  </ol>
+  <div class="ej"><p>¿Por dónde empezar en una planta metalúrgica de 5.000 m² (2,4 GWh de electricidad, 180.000 Nm³ de gas, 500 kW contratados)? Por <b>pedir facturas, unifilares e inventario</b>, no midiendo la caldera ni cambiando luminarias. Las facturas ya daban dos pistas: <b>18 % del consumo en fin de semana</b> y <b>6.500 €/año de penalización por reactiva</b>. <span class="tag e">Ejemplo de clase</span></p></div>
+
+  <h3 id="t11-equipos">2. Los equipos de medida</h3>
+  <div class="tblw"><table>
+    <tr><th>Equipo</th><th>Qué mide</th><th>Dónde</th></tr>
+    <tr><td><b>Analizador de redes</b></td><td>V, A, kW, kVA, cos φ, armónicos. Tres pinzas amperimétricas y cuatro de tensión</td><td>Cuadro general y líneas de motores, de 5 a 7 días</td></tr>
+    <tr><td><b>Analizador de gases</b></td><td>O₂, CO, NOx, SOx, temperatura de humos y ambiente; opacidad</td><td>Calderas y quemadores</td></tr>
+    <tr><td><b>Luxómetro</b></td><td>Iluminancia (lux) sobre una superficie</td><td>Naves y oficinas</td></tr>
+    <tr><td><b>Caudalímetro ultrasónico</b></td><td>Caudal de agua o aire <b>sin cortar tuberías</b></td><td>Circuitos de agua</td></tr>
+    <tr><td><b>Cámara termográfica</b></td><td>Temperatura superficial por infrarrojos</td><td>Aislamientos, puentes térmicos, fugas, cuadros</td></tr>
+    <tr><td><b>Anemómetro</b></td><td>Velocidad y caudal de aire (con sondas, T y humedad)</td><td>Rejillas, conductos, ventiladores</td></tr>
+    <tr><td><b>Medidor de infiltraciones</b></td><td>Ventilador en el hueco que presuriza y manómetros</td><td>Puertas y ventanas</td></tr>
+  </table></div>
+  <p>La termografía da una imagen <b>estática</b>: el criterio es del auditor; cuidar distancia y condiciones, y medir varios días si se puede. El auditor no hace rozas ni calas: eso es de un profesional.</p>
+  <div class="ojo"><p>Test: el auditor <b>no</b> tiene que manejar todo el instrumental; <b>es recomendable que conozca su metodología y sepa leer sus datos</b>. El luxómetro <b>certifica la iluminación y verifica el VEEI</b>. La termografía <b>no es un campo en sí mismo</b>, se incorpora a la medición.</p></div>
+
+  <h3 id="t11-elec">3. Electricidad, combustibles e iluminación</h3>
+  <p>Son los <b>tres campos con los que arranca</b> la auditoría.</p>
+  <ul>
+    <li><b>Electricidad:</b> al menos <b>12 meses</b> de consumo; foto o esquema del unifilar y del contador; <b>medición diaria de acometidas durante al menos una semana</b>.</li>
+    <li><b>Combustibles:</b> cada depósito identificado; <b>una hoja de datos por combustible</b> con 12 meses.</li>
+    <li><b>Iluminación</b> (CTE HE-3 y UNE-EN 12464-1): inventario de lámparas y luminarias (altura, tipo, potencia, equipo auxiliar), control y mantenimiento.</li>
+  </ul>
+  <p class="f">Índice del local: K = (L · A) / (H · (L + A)) &nbsp;·&nbsp; H = altura de las luminarias sobre el plano de trabajo</p>
+  <div class="tblw"><table>
+    <tr><th>K</th><th>&lt; 1</th><th>1 a 2</th><th>2 a 3</th><th>≥ 3</th></tr>
+    <tr><td>Puntos de medida</td><td>4</td><td>9</td><td>16</td><td>25</td></tr>
+  </table></div>
+  <p>Se mide a <b>0,85 m</b> en zonas de trabajo y a nivel del suelo en zonas de paso.</p>
+  <p class="f">VEEI = P · 100 / (S · Em) &nbsp;[W/m² por cada 100 lux] &nbsp;·&nbsp; P = potencia total con auxiliares (W), S = superficie (m²), Em = iluminancia media mantenida (lux)</p>
+  <div class="disc"><p><b>El material de UNIR indica</b> VEEI = (P × <b>1000</b>) / (S × Em). En la clase se usó <b>P × 100</b>, que es la que da los valores comparables con el límite del CTE (3,0 en uso administrativo). Ideas clave también escribe «si K &lt; 3 → 25 puntos»; por la secuencia, es <b>K ≥ 3</b>.</p></div>
+  <div class="ej"><p><b>Ejercicio 1.</b> a) Nave 20 × 12 m, luminarias a 4,85 m, plano a 0,85 m → H = 4,0; K = 240 / (4,0 · 32) = <b>1,88</b> → <b>9 puntos</b>. b) Oficinas de 120 m², 16 luminarias de 88 W (con balasto), 380 lux → P = 1.408 W; VEEI = 1.408 · 100 / (120 · 380) = <b>3,09</b> &gt; 3,0 del CTE, y 380 lux &lt; 500 de la UNE-EN 12464-1: <b>ineficiente e insuficiente</b>. <span class="tag e">Ejemplo de clase</span></p></div>
+
+  <h3 id="t11-clima">4. Calefacción, frío y ventilación</h3>
+  <p><b>Calefacción:</b> inventario de generadores por combustible, aplicación, material, tubos (pirotubular/acuotubular), tiro (natural/forzado), <b>rendimiento</b> (estándar, baja temperatura, condensación), encendido y <b>regulación</b> (todo/nada o modulante). También emisores, bombas y tuberías con su aislamiento. <b>Calderas de más de 100 kW: análisis de gases de combustión.</b> El confort no tiene valores objetivos: se valora según RITE, el auditor y los usuarios.</p>
+  <p class="f">Exceso de aire: λ = 21 / (21 − O₂) &nbsp;·&nbsp; Pérdidas por humos (Siegert, gas natural): qA = (Th − Ta) · (0,66 / (21 − O₂) + 0,009) &nbsp;·&nbsp; η ≈ 100 − qA</p>
+  <div class="ej"><p><b>Ejercicio 2.</b> Caldera de 250 kW: O₂ 9,5 %, humos 290 °C, ambiente 20 °C. λ = 21/11,5 = <b>1,83</b>. qA = 270 · (0,66/11,5 + 0,009) = 17,9 % → <b>η ≈ 82 %</b>. Ajustando a O₂ 3 % y humos a 180 °C: qA = 160 · (0,66/18 + 0,009) = 7,3 % → <b>η ≈ 92 %</b>. Ahorro de gas ≈ 1 − 82/92 ≈ <b>11 %</b>. <span class="tag e">Ejemplo de clase</span></p></div>
+  <p><b>Frío:</b> inventario por tipo, ciclo, fuentes, accionamiento, compresor, <b>fluido frigorígeno</b> y regulación; medir temperatura y humedad, caudal, velocidad y ruido.</p>
+  <p><b>Ventilación:</b> el aire va <b>de locales secos a húmedos</b>; extracción en cuartos húmedos y cocinas con extracción propia. Ventiladores <b>axiales o centrífugos</b>. Se comprueba el <b>caudal mínimo del RITE</b> con el anemómetro y el mantenimiento. Ideas clave da reglas de aberturas (bocas de expulsión a ≥ 3 m de las de admisión; en híbrida, expulsión en cubierta ≥ 1 m y conductos verticales de hasta 6 plantas).</p>
+
+  <h3 id="t11-acs">5. ACS, solar térmica y otros equipos</h3>
+  <p><b>ACS:</b> producción, acumulación y distribución, con croquis; si la produce una caldera de combustión, <b>dos redes separadas</b> (calefacción y ACS). Revisión anual o bianual.</p>
+  <p><b>Solar térmica</b> (CTE HE-4): estado de captadores (limpieza, estanqueidad, posición), circuito hidráulico, intercambio, acumulación, apoyo convencional y control.</p>
+  <p><b>Otros:</b> ascensores (potencia, velocidad, usuarios, plantas), ofimática si consume mucho, y electrodomésticos por su <b>etiqueta energética</b>. Su peso es <b>proporcional al tipo y consumo</b> de los equipos.</p>
+
+  <h3 id="t11-motores">6. Motores</h3>
+  <p><b>Se auditan todos los de más de 3 kW.</b> Inventario: año, tensión y fases, intensidad nominal, <b>factor de potencia</b>, potencia útil, velocidad y tipo de arranque.</p>
+  <div class="tblw"><table>
+    <tr><th>Tipo de carga</th><th>Ejemplos</th></tr>
+    <tr><td>Par constante</td><td>Ascensores, puentes grúa, cintas, compresores de pistón</td></tr>
+    <tr><td>Lineal</td><td>Rodillos, calandras, mezcladores</td></tr>
+    <tr><td><b>Cuadrática</b></td><td><b>Bombas, ventiladores, compresores centrífugos</b> → aquí el variador ahorra más</td></tr>
+    <tr><td>Potencia constante</td><td>Tornos, bobinadoras, fresadoras</td></tr>
+  </table></div>
+  <p class="f">Carga del motor ≈ potencia absorbida × rendimiento / potencia nominal</p>
+  <div class="ej"><p><b>Ejercicio 3.</b> Motor IE1 de 75 kW sin variador en un extractor; absorbe 35 kW con η 90 % → carga ≈ 35 × 0,90 / 75 ≈ <b>42 %</b>: sobredimensionado. Carga cuadrática: con variador, −20 % de velocidad → potencia ≈ 0,8³ ≈ <b>51 %</b>. Medida: variador y, al renovar, IE3/IE4 bien dimensionado. <span class="tag e">Ejemplo de clase</span></p></div>
+
+  <h3 id="t11-caso">7. Caso de clase: de las preguntas a las medidas</h3>
+  <p><span class="tag e">Ejemplo de clase</span> Planta metalúrgica. La campaña de medición dio: <b>motores 55 %</b>, iluminación 18 %, ventilación 15 %, resto 12 %; <b>factor de potencia 0,82</b>; demanda máxima 450 kW; carga base nocturna significativa.</p>
+  <div class="tblw"><table>
+    <tr><th>Pregunta de auditoría</th><th>Medida</th></tr>
+    <tr><td>¿Hay consumos fuera de horario?</td><td>Control horario de la carga base</td></tr>
+    <tr><td>¿Los motores trabajan a carga parcial?</td><td>M3 Variador o redimensionar el motor de 75 kW</td></tr>
+    <tr><td>¿Se hace mantenimiento preventivo?</td><td>M1 Ajuste y regulación de la caldera (≈ −11 % de gas)</td></tr>
+    <tr><td>¿La iluminación cumple la UNE-EN 12464-1?</td><td>M2 LED industrial (280 lux medidos en producción frente a 500)</td></tr>
+    <tr><td>¿Hay pérdidas térmicas visibles?</td><td>M5 Aislar tuberías, regular ventiladores</td></tr>
+    <tr><td>(factura)</td><td>M4 Batería de condensadores: elimina 6.500 €/año de reactiva</td></tr>
+  </table></div>
+  <div class="regla"><p><b>Primero información y línea base, después medición planificada. Cada medida responde a una pregunta de auditoría. Cada mejora se cuantifica: energía, euros e inversión.</b> (Cierre de la clase)</p></div>
+
+  <h3 class="rep" id="t11-preg">¿Qué debería saber responder?</h3>
+  <ol class="qs">
+    <li>¿Tiene el auditor que saber usar todo el instrumental?</li>
+    <li>¿Qué mide un analizador de redes y cuánto tiempo se deja?</li>
+    <li>¿Qué mide el analizador de gases y en qué calderas es obligatorio?</li>
+    <li>¿Qué ventaja tiene el caudalímetro ultrasónico?</li>
+    <li>¿Cuáles son los tres primeros campos de medición?</li>
+    <li>¿Cómo se calcula cuántos puntos medir con el luxómetro?</li>
+    <li>¿Qué es el VEEI y cómo se calcula?</li>
+    <li>Con O₂ = 9,5 % y humos a 290 °C (ambiente 20 °C), ¿qué rendimiento tiene la caldera?</li>
+    <li>¿Desde qué potencia se auditan los motores y qué tipos de carga hay?</li>
+    <li>¿Qué son las «preguntas de auditoría»?</li>
+  </ol>
+  <details><summary>Ver respuestas</summary><div class="in"><ol class="ans">
+    <li>No: conviene conocer su metodología y saber leer sus datos.</li>
+    <li>Tensión, intensidad, potencias, cos φ y armónicos. De 5 a 7 días.</li>
+    <li>O₂, CO, NOx, SOx y temperaturas. En calderas de más de 100 kW.</li>
+    <li>Mide sin cortar la tubería ni parar la instalación.</li>
+    <li>Instalaciones eléctricas, almacenamiento de combustibles e iluminación.</li>
+    <li>K = L·A / (H·(L+A)): &lt; 1 → 4; 1-2 → 9; 2-3 → 16; ≥ 3 → 25.</li>
+    <li>Valor de eficiencia energética de la instalación de iluminación: W/m² por cada 100 lux = P·100/(S·Em).</li>
+    <li>λ = 1,83; pérdidas 17,9 % → η ≈ 82 %.</li>
+    <li>Más de 3 kW. Par constante, lineal, cuadrática y potencia constante.</li>
+    <li>Los puntos clave que la auditoría tiene que analizar y que se convierten en medidas.</li>
+  </ol></div></details>
+
+  <h3 class="rep" id="t11-check">✅ Si mañana rindiera, debería recordar…</h3>
+  <ul class="check">
+    <li>La auditoría es formular preguntas a los datos.</li>
+    <li>Antes de medir: facturas 12-24 meses, unifilares, plan.</li>
+    <li>Auditor: conocer metodología y leer datos, no manejar todo.</li>
+    <li>Analizador de redes (5-7 días), de gases, luxómetro, caudalímetro ultrasónico, termografía, anemómetro.</li>
+    <li>Primeros campos: electricidad, combustibles, iluminación.</li>
+    <li>Electricidad: 12 meses + una semana de mediciones diarias.</li>
+    <li>K = L·A / (H(L+A)) → 4, 9, 16, 25 puntos; medir a 0,85 m.</li>
+    <li>VEEI = P·100/(S·Em); límite administrativo 3,0.</li>
+    <li>Calderas &gt; 100 kW: análisis de gases. λ = 21/(21 − O₂).</li>
+    <li>Ventilación: de secos a húmedos; caudal mínimo RITE.</li>
+    <li>ACS con caldera: dos redes separadas.</li>
+    <li>Motores &gt; 3 kW; carga cuadrática = bombas y ventiladores.</li>
+    <li>Mantenimiento en todas las mediciones donde aplique.</li>
+    <li>Factor de potencia bajo → batería de condensadores.</li>
+  </ul>
+</section>
+
+<section class="tema" id="t12" data-tema="t12" data-name="T12 · Auditorías de alumbrado público">
+  <p class="eyebrow">Bloque 4 · Auditoría energética</p>
+  <h2>Tema 12 · Auditorías energéticas. Alumbrado público</h2>
+  <p class="srcline">Fuentes: Ideas clave del Tema 12 (con test) · Caso práctico «Auditoría energética del centro de mando CM-07» + calculadora de alumbrado (Excel)</p>
+  <label class="studied"><input type="checkbox" class="estudiado" data-tema="t12"> Marcar como estudiado</label>
+
+  <div class="objetivo"><strong>Objetivo del tema</strong>Entender por qué el alumbrado público se audita aparte (extensión, horas, dinero público), qué tiene un sistema de alumbrado (<b>fuente de luz, luminaria, equipo auxiliar</b>), cómo se audita y, con el caso de clase, cómo se comprueba el reglamento: <b>primero niveles, después eficiencia y etiqueta</b>.</div>
+
+  <p class="mapa-label">Mapa rápido</p>
+  <div class="mapa"><b>POR QUÉ</b> (extensión, horas, potencia, seguridad) → <b>FUNCIONAL / AMBIENTAL</b> → criterios de diseño (<b>estética, ubicación, color</b>) → sistema = <b>fuente + luminaria + equipo auxiliar</b> → mejoras (LED, balasto electrónico, regulación, difusor/reflector/opaco, gestión) → <b>AUDITORÍA</b> (datos, inventario, análisis funcional, energético y de mantenimiento) → medidas por plazo (&lt; 1, 1-3, &gt; 3 años) → <b>ε = S·Em/P</b> → reglamento (ITC-EA-01 a 04)</div>
+
+  <h3 id="t12-que">1. Por qué auditar el alumbrado público</h3>
+  <ul>
+    <li>Se reparte por una <b>gran extensión geográfica</b>.</li>
+    <li>Funciona <b>muchas horas</b>.</li>
+    <li>Tiene potencias y consumos importantes.</li>
+    <li>Su calidad afecta a la <b>seguridad</b> y la movilidad.</li>
+    <li>Lo pagan los contribuyentes: el cliente es el <b>ayuntamiento</b>.</li>
+  </ul>
+  <div class="tblw"><table>
+    <tr><th>Funcional</th><th>Ambiental</th></tr>
+    <tr><td>Para el tráfico (postes, balizas, autopistas, semáforos). Prima la <b>seguridad</b> y el funcionamiento ininterrumpido. Luminarias a <b>más de 7 m</b>.</td><td>Crea ambiente (fuentes, plazas, edificios singulares). Prima el diseño; su riesgo es <b>no estar dimensionado por demanda</b>. Luminarias a <b>menos de 6 m</b>. Balizamiento, &lt; 1 m.</td></tr>
+  </table></div>
+  <p><b>Criterios de diseño:</b> <b>estética</b> (alturas), <b>ubicación</b> de los puntos de luz (altura, disposición unilateral o bilateral) y <b>color de la luz</b>.</p>
+  <div class="tblw"><table>
+    <tr><th>Luz</th><th>Tecnología</th><th>Uso según el material de UNIR</th></tr>
+    <tr><td>Amarilla</td><td>Vapor de sodio</td><td>Carreteras y autopistas (uniformidad, potencia)</td></tr>
+    <tr><td>Blanca</td><td>Halogenuros metálicos</td><td>Zonas lúdicas; alta eficacia en lm/W</td></tr>
+    <tr><td>LED</td><td>LED</td><td>Donde más invierte hoy lo público; muy barata en €/W y regulable</td></tr>
+  </table></div>
+  <div class="ojo"><p>Test: el alumbrado destaca por <b>la extensión geográfica</b>. Dos grupos: <b>funcionales y ambientales</b>. Criterios de diseño: <b>estética, ubicación y cromatismo</b>. La auditoría interviene sobre <b>fuente de luz, luminaria y equipo auxiliar</b>.</p></div>
+
+  <h3 id="t12-mejoras">2. Medidas de mejora</h3>
+  <p><b>Balasto electrónico:</b> regula el paso de la corriente. Permite <b>regular la intensidad</b> (sensores, horarios), mejora el factor de potencia, arranca más rápido y no zumba ni parpadea. Ahorro de <b>hasta un 20 %</b>, pero es más caro.</p>
+  <p><b>Fluorescentes compactas:</b> −80 % de consumo frente a incandescentes. <b>LED:</b> la tecnología donde más se invierte.</p>
+  <p><b>La luminaria</b> no solo la lámpara: <b>difusor</b> (amplía el área iluminada), <b>reflector</b> (dirige la luz) y <b>opaco</b> (evita que la luz se pierda hacia donde no hace falta, por ejemplo al cielo).</p>
+  <p><b>Gestión y mantenimiento:</b> difícil por la extensión (una autopista de 200 km con farolas cada 50 m). Un fallo en un punto afecta al sistema. La gestión informatizada da <b>10-30 % de ahorro</b>, menos averías y más vida útil.</p>
+  <div class="ojo"><p>Test: el balasto electrónico sirve <b>para regular el paso de la corriente</b>. Una luminaria tiene <b>sistema difusor y reflector</b> (A y B). El mantenimiento importa <b>por extensión, seguridad y eficiencia del gasto</b>.</p></div>
+
+  <h3 id="t12-audit">3. Cómo se audita</h3>
+  <ol class="metodo">
+    <li><b>Toma de datos:</b> pedir al ayuntamiento la documentación (planos, potencias, horas). Visita con registradores, pinza amperimétrica y luxómetro: tensiones, corriente por fase, potencia activa y reactiva, factor de potencia, flujo y niveles de iluminación.</li>
+    <li><b>Inventario</b> de cada punto de luz.</li>
+    <li><b>Análisis funcional:</b> tipo de vía, niveles, flujo hemisférico, calidad, cumplimiento del <b>REBT ITC-BT-09</b>.</li>
+    <li><b>Análisis energético:</b> potencias, control y reducción de potencia, protecciones, índices de eficiencia.</li>
+    <li><b>Mantenimiento y gestión:</b> régimen normal y reducido, horarios, consumo anual.</li>
+    <li><b>Resultados:</b> evaluación técnica, propuestas con amortización <b>&lt; 1 año, de 1 a 3 años y &gt; 3 años</b>, esquema del sistema, conclusiones. Se entrega en papel y digital al ayuntamiento.</li>
+  </ol>
+  <p>Tiene <b>la misma estructura de datos</b> que la auditoría de edificios. La diferencia: cambiar un criterio implica cambiar <b>muchas unidades a la vez</b>, y el consumo se relaciona con la <b>actividad</b> de cada vía (no es lo mismo una plaza que una avenida).</p>
+  <p class="f">Eficiencia energética: ε = S · Em / P &nbsp;[m²·lux/W] &nbsp;·&nbsp; S = superficie iluminada, Em = iluminancia media en servicio, P = potencia activa (con auxiliares)</p>
+  <p>El <b>nivel de iluminación</b> se clasifica con letras según el tipo de vía y la velocidad del tráfico (el material de UNIR dice que el 80 % de las clases son de vías de vehículos); relaciona <b>la superficie a iluminar y el rendimiento</b>.</p>
+  <div class="ojo"><p>Test: auditoría de alumbrado y de edificación <b>mantienen la misma estructura de datos</b>. El nivel de iluminación relaciona <b>superficie y rendimiento del equipo</b>. En el resultado final: <b>relacionar el sistema con la actividad</b> (respuesta deducida).</p></div>
+
+  <h3 id="t12-regl">4. Lo que pide el reglamento (clase)</h3>
+  <p><span class="tag c">Clase</span> El <b>RD 1890/2008</b> (instrucciones ITC-EA-01 a 07) sigue vigente; la seguridad eléctrica va por el REBT (ITC-BT-09) y la medida por la serie UNE-EN 13201. Hay un nuevo reglamento en tramitación y normas autonómicas: <b>comprobar la vigencia antes de auditar</b>.</p>
+  <div class="tblw"><table>
+    <tr><th>ITC</th><th>Comprueba</th></tr>
+    <tr><td><b>EA-02 Niveles</b></td><td>Em de referencia por clase, <b>sin superarla más de un 20 %</b>, y uniformidad mínima (Uo o Emin)</td></tr>
+    <tr><td><b>EA-01 Eficiencia</b></td><td>ε ≥ εmín; índice Iε = ε/εR y etiqueta de A a G (ICE = 1/Iε)</td></tr>
+    <tr><td><b>EA-03 Resplandor</b></td><td>Flujo hemisférico superior (FHS) según zona; zona urbana E3 ≤ 15 %</td></tr>
+    <tr><td><b>EA-04 Régimen</b></td><td>Encendido y regulación a lo largo de la noche</td></tr>
+  </table></div>
+  <p class="f">Em = media de la malla · Uo = Emin / Em · Flujo necesario: Φ = Em · S / (n · CU · fm) · Energía con regulación: E = P · [h − h_red · (1 − 0,5)]</p>
+
+  <h3 id="t12-caso">5. Caso de clase: centro de mando CM-07</h3>
+  <p><span class="tag e">Ejemplo de clase</span> Municipio de 25.000 habitantes. Quejas contradictorias: la calle residencial está «oscura» y el paseo «deslumbra». Una oferta propone «cambiar todo a LED y listo». Coste actual 8.325 €/año. 82 puntos, 10,75 kW, 4.250 h/año con fotocélula, 15 kW contratados.</p>
+  <div class="tblw"><table>
+    <tr><th>Tramo</th><th>Clase</th><th>Tecnología</th><th>Em medida</th><th>Diagnóstico</th><th>Letra</th></tr>
+    <tr><td>T1 Avenida</td><td>CE2 (20 lx)</td><td>Sodio 150 W (172 W con balasto)</td><td>27 lx (+35 %)</td><td>Sobreiluminada y poco uniforme</td><td>C</td></tr>
+    <tr><td>T2 Residencial</td><td>S2 (10 lx)</td><td>Sodio 100 W</td><td>8 lx (−20 %)</td><td><b>No llega al nivel ni a la uniformidad</b></td><td><b>A</b></td></tr>
+    <tr><td>T3 Paseo</td><td>S3 (7,5 lx)</td><td>Halogenuros 70 W, globo</td><td>12 lx (+60 %)</td><td>Sobreiluminado; <b>FHS 25 %</b> (luz al cielo)</td><td>B</td></tr>
+  </table></div>
+  <div class="ej"><p><b>Cálculo en T2:</b> 30 lecturas suman 240 lx → Em = <b>8,0 lx</b>; Emin = 2,0 → Uo = 0,25. ε = 4.800 m² × 8 / 3.450 W ≈ <b>11,1 m²·lx/W</b> → Iε 1,50 → <b>letra A</b>. <span class="tag e">Ejemplo de clase</span></p></div>
+  <div class="regla"><p><b>La trampa de T2:</b> ilumina menos de lo exigido, por eso consume poco por m² y lux y saca una A. <b>Primero se verifican los niveles (ITC-EA-02) y solo después se interpreta la eficiencia.</b> La etiqueta no dice si la calle está bien iluminada.</p></div>
+  <p><b>Rediseño:</b> se elige el <b>flujo</b> que da la luz exigida, no la potencia que había. Para T2, entre 10 y 12 lx → flujo entre 4.183 y 5.020 lm → modelo de 4.600 lm (31 W) → 11 lx. Resultado del conjunto: <b>10.754 W → 2.918 W (−73 %)</b>, todos dentro de rango, FHS 0 % y 3000 K; las tres letras pasan a A.</p>
+  <div class="tblw"><table>
+    <tr><th>Medida</th><th>Inversión</th><th>€/año</th><th>Retorno</th><th>Plazo</th></tr>
+    <tr><td>M1 Bajar potencia contratada de 15 a 11 kW</td><td>0 €</td><td>120</td><td>Inmediato</td><td>&lt; 1 año</td></tr>
+    <tr><td>M2 Reloj astronómico (4.250 → 4.100 h)</td><td>450 €</td><td>226</td><td>2,0 años</td><td>1-3 años</td></tr>
+    <tr><td>M3 LED por nivel + regulación al 50 % de 0 a 6 h + 4 kW</td><td>30.880 €</td><td>6.221</td><td>5,0 años</td><td>&gt; 3 años</td></tr>
+    <tr><td><b>Conjunto</b></td><td><b>31.330 €</b></td><td><b>6.567</b></td><td><b>4,8 años</b></td><td></td></tr>
+  </table></div>
+  <p>Indicadores para el pleno: <b>−80,8 % de energía</b> (45.705 → 8.769 kWh/año), VAN 47.067 € a 15 años y 3 %, TIR 19,5 %, <b>3,8 t CO₂/año</b>. Las medidas se calculan <b>en orden</b> (M3 parte de las horas que deja M2): sumarlas por separado sobrestima. Con otro factor de emisión (0,36 t/MWh) saldrían 13 t: <b>el factor también se audita</b>.</p>
+  <div class="regla"><p>Tres ideas de cierre: <b>1) primero niveles</b>; <b>2) diseño por nivel</b> (flujo, no potencia); <b>3) cifras con origen</b> (horas, precio, factor de emisión).</p></div>
+
+  <h3 class="rep" id="t12-preg">¿Qué debería saber responder?</h3>
+  <ol class="qs">
+    <li>¿Por qué el alumbrado público merece una auditoría propia?</li>
+    <li>¿Qué diferencia el alumbrado funcional del ambiental?</li>
+    <li>¿Cuáles son los tres criterios de diseño?</li>
+    <li>¿Qué tres elementos forman un sistema de alumbrado?</li>
+    <li>¿Para qué sirve un balasto electrónico y cuánto ahorra?</li>
+    <li>¿Qué hacen el difusor, el reflector y el elemento opaco?</li>
+    <li>¿Qué plazos de amortización se usan para clasificar las propuestas?</li>
+    <li>¿Cómo se calcula la eficiencia ε de una instalación?</li>
+    <li>¿Qué comprueban las ITC-EA-01, 02, 03 y 04?</li>
+    <li>¿Por qué la calle residencial del caso saca una A y aun así está mal?</li>
+  </ol>
+  <details><summary>Ver respuestas</summary><div class="in"><ol class="ans">
+    <li>Por su extensión, sus muchas horas de uso, su consumo, su impacto en la seguridad y porque lo paga el dinero público.</li>
+    <li>Funcional: tráfico y seguridad, &gt; 7 m. Ambiental: diseño y ambiente, &lt; 6 m.</li>
+    <li>Estética, ubicación y cromatismo (color de la luz).</li>
+    <li>Fuente de luz, luminaria y equipo auxiliar.</li>
+    <li>Regula el paso de la corriente y permite regular la intensidad. Hasta un 20 %.</li>
+    <li>Difusor: amplía la zona iluminada. Reflector: dirige la luz. Opaco: evita pérdidas de luz hacia donde no sirve.</li>
+    <li>Menos de un año, de uno a tres años y más de tres años.</li>
+    <li>ε = S · Em / P (m²·lux/W).</li>
+    <li>01 eficiencia y etiqueta; 02 niveles (máx. +20 %) y uniformidad; 03 resplandor (FHS); 04 régimen de encendido y regulación.</li>
+    <li>Porque ilumina menos de lo exigido: consume poco y la eficiencia sale alta. Primero hay que verificar los niveles.</li>
+  </ol></div></details>
+
+  <h3 class="rep" id="t12-check">✅ Si mañana rindiera, debería recordar…</h3>
+  <ul class="check">
+    <li>Alumbrado público: extensión, horas, consumo, seguridad, dinero público.</li>
+    <li>Funcional (&gt; 7 m, seguridad) vs ambiental (&lt; 6 m, diseño).</li>
+    <li>Diseño: estética, ubicación, cromatismo.</li>
+    <li>Sodio = amarilla (carreteras); halogenuros = blanca; LED = inversión actual.</li>
+    <li>Sistema: fuente + luminaria + equipo auxiliar.</li>
+    <li>Balasto electrónico: regula corriente; hasta −20 %.</li>
+    <li>Luminaria: difusor, reflector, opaco.</li>
+    <li>Gestión informatizada: 10-30 % de ahorro.</li>
+    <li>Misma estructura de datos que edificios; cliente = ayuntamiento.</li>
+    <li>Propuestas por plazo: &lt; 1, 1-3, &gt; 3 años.</li>
+    <li>ε = S·Em/P.</li>
+    <li>RD 1890/2008: niveles (+20 % máx.), eficiencia y etiqueta, FHS, régimen.</li>
+    <li>Primero niveles, después etiqueta. Diseñar por flujo.</li>
+    <li>Caso CM-07: −73 % de potencia, −80,8 % de energía, retorno 4,8 años.</li>
+  </ul>
+</section>
+
+<section class="tema" id="t13" data-tema="t13" data-name="T13 · Eficiencia energética en la movilidad">
+  <p class="eyebrow">Bloque 5 · Transporte y servicios</p>
+  <h2>Tema 13 · Eficiencia energética en la movilidad</h2>
+  <p class="srcline">Fuentes: Ideas clave del Tema 13 (con test de 11 preguntas) · Presentación de la Actividad 3 «Plan de movilidad sostenible para EcoCelulosa S.A.»</p>
+  <label class="studied"><input type="checkbox" class="estudiado" data-tema="t13"> Marcar como estudiado</label>
+
+  <div class="objetivo"><strong>Objetivo del tema</strong>Tener una visión de la <b>movilidad sostenible</b>: conducción eficiente, <b>etiquetado</b> de vehículos, los <b>tipos de vehículo eléctrico</b> (BEV, PHEV, HEV…), el papel que el material da al <b>gas natural</b> y, sobre todo, <b>qué es un plan de movilidad</b> y su pirámide de prioridades. Es la base del TP3.</div>
+
+  <p class="mapa-label">Mapa rápido</p>
+  <div class="mapa"><b>TRANSPORTE = 25 % del CO₂ de la UE</b> → innovaciones (<b>compartida</b>, activa, servificación) → combustibles (bio tradicionales, avanzados, <b>e-fuels</b>) → <b>CONDUCCIÓN EFICIENTE</b> → <b>ETIQUETA IDAE ≠ DISTINTIVO DGT</b> → <b>ELÉCTRICOS</b> (BEV, REEV, HEV, PHEV, MHEV, FCEV, HICEV) → <b>GAS NATURAL</b> (GNC/GNL, biometano, H₂) → <b>PLANES DE MOVILIDAD</b> (pirámide: peatón → bici → público → mercancías → compartido → coche) → <b>PMUS</b></div>
+
+  <h3 id="t13-sost">1. Movilidad sostenible</h3>
+  <p>El transporte es responsable del <b>25 % de las emisiones de CO₂ de la UE</b>. Según IDAE (citado en el tema), en España es el <b>40 % de la demanda de energía</b> y el <b>95,9 %</b> de lo que consume sale del petróleo (2,8 % renovables, 1,3 % electricidad).</p>
+  <p class="def"><b>Movilidad sostenible:</b> la que minimiza emisiones e impacto ambiental y es accesible y asequible para todos.</p>
+  <ul>
+    <li><b>Movilidad compartida:</b> se paga por uso (coches, patinetes, bicis). <b>Ventaja clave</b> en el uso racional.</li>
+    <li><b>Movilidad activa</b> (soft mobility): andar, bici, patines.</li>
+    <li><b>Servificación:</b> pasar de tener el vehículo a usar un servicio (carsharing).</li>
+    <li>Mercancías: grandes volúmenes en vehículos de gran formato.</li>
+  </ul>
+  <div class="tblw"><table>
+    <tr><th>Combustible alternativo</th><th>De dónde sale</th></tr>
+    <tr><td>Biocombustible tradicional</td><td>Cultivos (azúcar, maíz, trigo)</td></tr>
+    <tr><td>Biocombustible avanzado</td><td>Desechos agrícolas o urbanos; no compite con alimentos</td></tr>
+    <tr><td><b>E-fuel</b> (sintético)</td><td><b>Hidrógeno + CO₂</b></td></tr>
+  </table></div>
+  <p>Orden de eficiencia según el material: <b>eléctrico &gt; térmico &gt; híbrido &gt; combustión convencional</b>.</p>
+  <div class="ojo"><p>Test: el transporte es el <b>25 %</b> de las emisiones de la UE. La estrategia con ventajas significativas: <b>la movilidad compartida</b>.</p></div>
+
+  <h3 id="t13-cond">2. Conducción eficiente y etiquetas</h3>
+  <p class="def"><b>Conducción eficiente:</b> forma de conducir que busca <b>bajo consumo y menos contaminación</b>, con más confort y seguridad. Es una metodología aplicable a vehículos de transporte por carretera; se basa en <b>formar al conductor</b>.</p>
+  <ul>
+    <li>Velocidad <b>estable y correcta</b>.</li>
+    <li>Aire acondicionado a <b>21-22 °C</b>.</li>
+    <li><b>Carga y equipaje</b> optimizados.</li>
+    <li><b>Mantenimiento</b> (motor, neumáticos).</li>
+    <li><b>Antigüedad</b>: renovar flotas.</li>
+  </ul>
+  <div class="tblw"><table>
+    <tr><th>Etiqueta energética (IDAE)</th><th>Distintivo ambiental (DGT)</th></tr>
+    <tr><td>Eficiencia: consumo frente a la media de coches. Regulada por el <b>RD 837/2002</b> (consumo y CO₂ de turismos nuevos). Informa en la compra.</td><td><b>Cero, Eco, C y B</b>: norma de emisiones que cumple (Euro 4, 5…), tipo de combustible y año.</td></tr>
+  </table></div>
+  <div class="ojo"><p>Test: conducción eficiente = <b>metodología aplicable a vehículos de carretera</b>; factores: velocidad, mantenimiento, carga → <b>todas</b>. La pregunta 5 del test repite por error el enunciado de la 6; por las opciones, lo que <b>no</b> es buena práctica es <b>llevar las ventanillas bajadas</b>.</p></div>
+
+  <h3 id="t13-elec">3. Movilidad eléctrica</h3>
+  <div class="tblw"><table>
+    <tr><th>Sigla</th><th>Qué es</th><th>¿Se enchufa?</th></tr>
+    <tr><td><b>BEV</b></td><td>100 % eléctrico de batería; recarga en red y frenada regenerativa</td><td>Sí</td></tr>
+    <tr><td><b>REEV / EREV</b></td><td>Eléctrico con motor de gasolina que <b>solo genera electricidad</b>, no mueve las ruedas</td><td>Sí (y reposta)</td></tr>
+    <tr><td><b>HEV</b></td><td>Híbrido convencional: manda el térmico; batería que se carga frenando o con el motor</td><td><b>No</b></td></tr>
+    <tr><td><b>PHEV</b></td><td>Híbrido enchufable: motor eléctrico y batería más grandes; <b>50-60 km en eléctrico</b></td><td>Sí</td></tr>
+    <tr><td><b>MHEV</b></td><td>Microhíbrido de <b>48 V</b>: apoyo puntual (arranque, pendientes)</td><td>No</td></tr>
+    <tr><td><b>FCEV</b></td><td>Pila de combustible de hidrógeno; solo emite vapor de agua → cero emisiones</td><td>Reposta H₂</td></tr>
+    <tr><td><b>HICEV</b></td><td>Motor de combustión que quema hidrógeno; puede emitir NOx → <b>no</b> es cero emisiones</td><td>Reposta H₂</td></tr>
+  </table></div>
+  <p>En logística: camiones eléctricos pesados en serie (Volvo con Amazon, MAN, Scania con 600-800 km), la <b>eHighway</b> de Siemens (catenaria en autopista). La mayoría de camiones europeos hace menos de 800 km al día, dentro de la autonomía si recargan en los descansos obligatorios.</p>
+  <div class="ojo"><p>Test: la movilidad eléctrica en logística es <b>una realidad con resultados prometedores a corto plazo</b>. Lo propio de los híbridos enchufables: <b>el tipo de conexión y las características del motor de apoyo</b> (deducida).</p></div>
+
+  <h3 id="t13-gas">4. Gas natural y gases renovables</h3>
+  <div class="disc"><p><b>El material de UNIR indica</b> que el <b>gas natural (GNC y GNL)</b> es «la única alternativa real en la actualidad» para reducir CO₂ en transporte pesado y marítimo: hasta −50 % de CO₂ y −80 % de NOx frente a gasolina o gasóleo, −20-30 % de costes operativos en camiones, −50 % de ruido, repostaje en 1-2 minutos, y camino hacia <b>biometano, hidrógeno y e-gas</b>. Es una postura del texto; en la clase la profesora lo planteó como pregunta abierta para el TP3 («¿encaja en camiones de larga distancia?»).</p></div>
+  <ul>
+    <li><b>GNC:</b> ligeros, furgonetas, camiones de corta distancia. <b>GNL:</b> camiones y autobuses de media y larga distancia, barcos.</li>
+    <li><b>Ferrocarril:</b> el medio más eficiente; ~33 % electrificado en el mundo.</li>
+    <li><b>Marítimo:</b> objetivo de la OMI, −70 % de CO₂ en 2050 respecto a 2008; GNL −21 % (hasta −40 % con gases renovables).</li>
+  </ul>
+  <div class="ojo"><p>Test: el gas natural es efectivo en carretera, ferrocarril y marítimo → <b>todas</b>. Se lo considera la única solución viable <b>por sus parámetros de reducción</b> (deducida).</p></div>
+
+  <h3 id="t13-plan">5. Planes de movilidad sostenible</h3>
+  <p class="def"><b>Plan de movilidad sostenible:</b> instrumento para <b>mejorar todo tipo de movilidad con criterios de sostenibilidad</b>, equilibrando necesidades de movilidad, medio ambiente, cohesión social y economía. Pone <b>a las personas en el centro</b>.</p>
+  <p><b>Pirámide invertida de prioridades</b> (de más a menos prioridad; el impacto crece al bajar):</p>
+  <ol class="metodo">
+    <li><b>Peatones:</b> el modo más universal, vulnerable y eficiente.</li>
+    <li><b>Bicicleta:</b> ideal hasta <b>8-10 km</b>.</li>
+    <li><b>Transporte colectivo:</b> bus, metro, cercanías; intermodalidad.</li>
+    <li><b>Mercancías y servicios:</b> carga y descarga regulada en horario y espacio.</li>
+    <li><b>Vehículo compartido:</b> car pooling y car sharing (un coche privado está aparcado el <b>96 %</b> del tiempo).</li>
+    <li><b>Vehículo privado individual:</b> el último. Aparcamientos disuasorios en la periferia.</li>
+  </ol>
+  <div class="cols2">
+    <div><p><b>Plan de movilidad de empresa</b></p><p>Reconduce los desplazamientos <b>al trabajo</b>. Objetivos: menos coche individual, menos impacto, menos energía, menos congestión. Medidas: modos no motorizados, pasar a transporte público, coche compartido. Ganan los trabajadores (calidad de vida, ahorro) y la empresa (puntualidad, menos absentismo, imagen).</p></div>
+    <div><p><b>PMUS (urbano)</b></p><p>Conjunto de actuaciones de una ciudad para caminar, pedalear y usar transporte público. Local o metropolitano, todos los modos, personas y mercancías. <b>No es un plan de circulación</b>: añade calidad ambiental y de vida. Participación pública durante todo el proceso.</p></div>
+  </div>
+  <div class="ej"><p><b>Novedad que dio la clase</b> <span class="tag c">Clase</span>: la <b>Ley 9/2025 de Movilidad Sostenible</b> hace obligatorios los planes de movilidad al trabajo en centros de <b>más de 200 trabajadores o 100 por turno</b>. También citó la Directiva 2014/94/UE y el Reglamento (UE) 2023/1804 (AFIR) sobre infraestructura de combustibles alternativos.</p></div>
+  <div class="ojo"><p>Test: un plan de movilidad sirve <b>para mejorar las condiciones de todo tipo de movilidad, vinculadas a parámetros de sostenibilidad</b>.</p></div>
+
+  <h3 id="t13-caso">6. Caso de clase: EcoCelulosa (Actividad 3)</h3>
+  <p><span class="tag e">Ejemplo de clase</span> Papelera de celulosa en Vegadeo (Asturias): 342.000 t/año, 200 empleados. Tres flujos: <b>trabajadores</b> (120 van a pie, 80 en coche), <b>materia prima</b> (2 camiones propios) y <b>distribución</b> (Reparto Rápido S.L. + un turismo comercial). Total: <b>10.400 l/mes</b>.</p>
+  <div class="regla"><p>El dato que ordena todo el plan: <b>el 40 % de la plantilla que va en coche genera el 78 % del combustible</b> (8.100 de 10.400 l/mes). Y el 60 % que ya camina es una fortaleza a proteger. Pasos: litros → kWh → t CO₂ con factores citados; l/100 km; medidas cuantificadas por flujo; KPIs con línea base y meta.</p></div>
+  <p>El desarrollo completo está en <a href="#/act3">Act. 3 · Movilidad</a>.</p>
+
+  <h3 class="rep" id="t13-preg">¿Qué debería saber responder?</h3>
+  <ol class="qs">
+    <li>¿Qué porcentaje de las emisiones de CO₂ de la UE es del transporte?</li>
+    <li>¿Diferencia entre biocombustible tradicional, avanzado y e-fuel?</li>
+    <li>¿Qué es la conducción eficiente y en qué se basa?</li>
+    <li>¿Qué diferencia hay entre la etiqueta energética IDAE y el distintivo DGT?</li>
+    <li>¿Qué diferencia un HEV de un PHEV?</li>
+    <li>¿Por qué un FCEV es cero emisiones y un HICEV no?</li>
+    <li>¿Qué papel da el material al gas natural?</li>
+    <li>Ordená la pirámide de la movilidad.</li>
+    <li>¿Qué objetivos tiene un plan de movilidad de empresa?</li>
+    <li>¿Qué diferencia un PMUS de un plan de circulación?</li>
+    <li>¿Qué obliga la Ley 9/2025?</li>
+  </ol>
+  <details><summary>Ver respuestas</summary><div class="in"><ol class="ans">
+    <li>El 25 %.</li>
+    <li>Tradicional: de cultivos. Avanzado: de desechos, sin afectar a alimentos. E-fuel: hidrógeno + CO₂.</li>
+    <li>Conducir buscando bajo consumo y menos contaminación. Se basa en formar al conductor y usar bien el vehículo.</li>
+    <li>IDAE: eficiencia, consumo y CO₂ (RD 837/2002). DGT: norma de emisiones, combustible y año (Cero, Eco, C, B).</li>
+    <li>El HEV no se enchufa y su motor eléctrico es pequeño; el PHEV se enchufa y recorre 50-60 km en eléctrico.</li>
+    <li>El FCEV solo emite vapor de agua; el HICEV quema hidrógeno en aire y puede emitir NOx.</li>
+    <li>La única alternativa real hoy para el transporte pesado y marítimo, y el puente hacia los gases renovables.</li>
+    <li>Peatón, bicicleta, transporte colectivo, mercancías, vehículo compartido, vehículo privado.</li>
+    <li>Reducir el coche individual, el impacto ambiental, el consumo de energía y la congestión.</li>
+    <li>El plan de circulación solo mira la capacidad física de la red; el PMUS suma calidad ambiental y de vida y todos los modos.</li>
+    <li>Planes de movilidad al trabajo en centros de más de 200 trabajadores o 100 por turno.</li>
+  </ol></div></details>
+
+  <h3 class="rep" id="t13-check">✅ Si mañana rindiera, debería recordar…</h3>
+  <ul class="check">
+    <li>Transporte: 25 % del CO₂ de la UE; 40 % de la energía en España; 95,9 % petróleo.</li>
+    <li>Movilidad compartida, activa, servificación.</li>
+    <li>E-fuel = H₂ + CO₂; avanzados = desechos.</li>
+    <li>Conducción eficiente: velocidad estable, A/A 21-22 °C, carga, mantenimiento, antigüedad.</li>
+    <li>Etiqueta IDAE (RD 837/2002) ≠ distintivo DGT (Cero, Eco, C, B).</li>
+    <li>BEV, REEV, HEV (no enchufa), PHEV (50-60 km), MHEV (48 V), FCEV (cero), HICEV (NOx).</li>
+    <li>Gas natural: GNC ligeros, GNL pesados; el texto lo ve como única alternativa real hoy.</li>
+    <li>OMI: −70 % CO₂ marítimo en 2050 vs 2008.</li>
+    <li>Pirámide: peatón → bici → colectivo → mercancías → compartido → coche.</li>
+    <li>Bici hasta 8-10 km; coche aparcado el 96 % del tiempo.</li>
+    <li>Plan de empresa: desplazamientos al trabajo.</li>
+    <li>PMUS ≠ plan de circulación; participación pública siempre.</li>
+    <li>Ley 9/2025: plan obligatorio con &gt; 200 trabajadores o 100 por turno.</li>
+    <li>EcoCelulosa: 40 % en coche = 78 % del combustible.</li>
+  </ul>
+</section>
+
+<section class="tema" id="t14" data-tema="t14" data-name="T14 · La energía en el sector servicios">
+  <p class="eyebrow">Bloque 5 · Transporte y servicios</p>
+  <h2>Tema 14 · La energía en el sector servicios</h2>
+  <p class="srcline">Fuentes: Ideas clave del Tema 14 (con test) · Calculadora de clase «Auditoría de un edificio de oficinas» (Excel)</p>
+  <label class="studied"><input type="checkbox" class="estudiado" data-tema="t14"> Marcar como estudiado</label>
+
+  <div class="objetivo"><strong>Objetivo del tema</strong>Conocer el peso del <b>sector terciario</b> en la energía y las medidas de ahorro por ámbito: <b>climatización, ventilación, iluminación, instalaciones eléctricas</b> (variadores, SAI, grupos electrógenos, transformadores) y <b>monitorización</b>. El caso de clase junta todo en una auditoría de oficinas con presupuesto.</div>
+
+  <p class="mapa-label">Mapa rápido</p>
+  <div class="mapa"><b>TERCIARIO</b> (68 % del empleo, 66 % del PIB, 37,9 % del consumo final) → <b>CLIMATIZACIÓN</b> (cargas parciales, zonificación) → <b>VENTILACIÓN</b> (modular caudales; +1 °C = +5-7 %) → <b>ILUMINACIÓN</b> (hasta &gt; 50 % de la electricidad; LED, VEEI) → <b>ELÉCTRICO</b> (condensadores, armónicos, variadores 20-80 %, SAI, grupo electrógeno, transformadores) → <b>MONITORIZACIÓN</b> → <b>EL SECTOR SERVICIOS EN EL MERCADO ENERGÉTICO</b></div>
+
+  <h3 id="t14-datos">1. El sector servicios en cifras</h3>
+  <p>Según el material: el terciario ocupa al <b>68 %</b> de la población activa y aporta el <b>66 %</b> del PIB (en otro apartado, con datos del INE, dice ~75 %). Consumo de energía final en 2019 (AleaSoft): <b>servicios 37,9 %</b>; residencial en España 17 % frente a 24 % europeo. España depende del petróleo <b>14 puntos por encima</b> de la media europea, aunque tiene más renovables.</p>
+  <p>La primera medida en el sector es tener una <b>estrategia de mejora continua y reducción de costes</b>, entre los que está la energía.</p>
+  <div class="ojo"><p>Test: el ahorro en servicios se garantiza con <b>una estrategia de mejora continua y reducción de costes</b> (no solo en las empresas grandes, no solo con subvenciones).</p></div>
+
+  <h3 id="t14-clima">2. Climatización y ventilación</h3>
+  <p>La climatización nace de la necesidad de <b>confort térmico</b> (temperatura, humedad y calidad del aire). Recomendaciones:</p>
+  <ul>
+    <li>Sistemas con <b>buen rendimiento a cargas parciales</b>; mejor centralizados.</li>
+    <li>Calor más eficiente: <b>bomba de calor geotérmica</b> y calderas de <b>baja temperatura o condensación</b>.</li>
+    <li><b>Zonificar</b>, con medición y control por zona.</li>
+    <li>Protección solar (toldos, persianas) y lámparas eficientes para bajar la carga interna.</li>
+    <li>Aislar paramentos y conductos.</li>
+    <li>Aprovechar el aire exterior (free cooling) y recuperar energía del aire renovado.</li>
+  </ul>
+  <p><b>Ventilación:</b> renovar el aire interior por otro exterior mejor. Estrategias: <b>modular los caudales</b> según ocupación y actividad, y adaptarlos al exterior (moderar en horas de calor, ventilar más de noche y a primera hora).</p>
+  <div class="regla"><p><b>+1 °C en la consigna puede subir el consumo térmico entre un 5 y un 7 %.</b> Control por zonas y sondas de temperatura y calidad de aire para meter solo el aire exterior que hace falta.</p></div>
+  <div class="ojo"><p>Test: la climatización es fundamental <b>por su definición, basada en las condiciones de confort</b> (deducida). El control de la ventilación importa <b>por la variación en el coste del consumo</b> (deducida).</p></div>
+
+  <h3 id="t14-ilum">3. Iluminación</h3>
+  <p>Puede ser <b>más del 50 % del consumo eléctrico</b> de un edificio. Un alumbrado eficiente reduce consumo <b>sin bajar calidad, confort ni nivel</b>.</p>
+  <ul>
+    <li>Diseñar según las necesidades de cada estancia.</li>
+    <li><b>LED</b>: 80-100 lm/W, vida útil ≥ 25.000 h.</li>
+    <li>Balastos electrónicos de regulación.</li>
+    <li>Gestión, control y mantenimiento.</li>
+  </ul>
+  <p class="f">VEEI = P · 100 / (S · Em) &nbsp;[W/m² por cada 100 lux] &nbsp;·&nbsp; 1 lux = 1 lumen/m²</p>
+  <div class="ojo"><p>Test: la eficiencia en iluminación se garantiza con <b>equipos eficientes + regulación y control adecuados al local</b> (no «todo a LED»). Un alumbrado terciario reduce consumos con <b>equilibrio entre confort y uso racional</b>.</p></div>
+
+  <h3 id="t14-elec">4. Instalaciones eléctricas</h3>
+  <ul>
+    <li>Distribuir al <b>mayor voltaje</b> posible; cables sin sobrecarga (la termografía detecta puntos calientes).</li>
+    <li>Transformadores no demasiado ajustados (el material dice ~50 % de la potencia media demandada).</li>
+    <li><b>Baterías de condensadores</b> contra la energía reactiva; <b>filtros de armónicos</b>; motores no sobredimensionados; protecciones cerca de la máquina.</li>
+  </ul>
+  <div class="tblw"><table>
+    <tr><th>Inspección eléctrica obligatoria por organismo autorizado</th></tr>
+    <tr><td><b>Inicial:</b> industrias con proyecto &gt; 100 kW · alumbrado exterior &gt; 5 kW · piscinas &gt; 10 kW · locales con riesgo de incendio o explosión (salvo garajes &lt; 25 plazas) · locales mojados &gt; 25 kW</td></tr>
+    <tr><td><b>Periódica:</b> cada <b>5 años</b> las anteriores; cada <b>10 años</b> edificios de viviendas &gt; 100 kW</td></tr>
+  </table></div>
+  <p><b>Variadores de frecuencia:</b> en máquinas con arranques y paradas o velocidades variables, desde <b>1 kW</b>. Ahorro <b>10-30 %</b>. Conviene si el motor trabaja entre el <b>20 y el 80 %</b> de su capacidad.</p>
+  <div class="tblw"><table>
+    <tr><th>SAI (Sistema de Alimentación Ininterrumpida)</th><th>Cómo funciona</th><th>Uso</th></tr>
+    <tr><td>Offline</td><td>Red directa; el SAI entra solo si falla. Hay un corte de conmutación</td><td>Doméstico</td></tr>
+    <tr><td>In-line (line-interactive)</td><td>Como el offline, con filtros que estabilizan la tensión</td><td>Pequeños comercios</td></tr>
+    <tr><td>On-line</td><td>Alimenta siempre desde baterías con onda perfecta; <b>sin conmutación</b></td><td>Servidores, equipos médicos</td></tr>
+  </table></div>
+  <p><b>Grupo electrógeno:</b> motor de combustión + alternador. Para zonas sin red, emergencias o picos de producción. Elegir el de menor consumo por kWh y que trabaje cerca de su potencia nominal. <b>No es un paradigma de eficiencia</b>: sigue quemando combustible fósil.</p>
+  <p><b>Transformadores:</b> cambiar los viejos por otros de menos pérdidas, desconectar los que están en vacío, ajustar los que trabajan en paralelo y corregir el factor de potencia.</p>
+  <div class="ojo"><p>Test: inspección obligatoria → <b>todas las opciones</b>. SAI = <b>Sistema de Alimentación Ininterrumpida</b>. Grupos electrógenos: <b>no</b>, dependen de combustibles fósiles.</p></div>
+
+  <h3 id="t14-monit">5. Monitorización energética</h3>
+  <p>Herramienta informática para seguir los consumos in situ o a distancia. Sirve para: consumos específicos, <b>coste energético por unidad de producto</b>, eficiencia de equipos, detectar desajustes, controlar la reactiva, ver la <b>curva de carga y los picos</b> (para negociar o bajar la potencia contratada).</p>
+  <p>Niveles de inversión: monitorizar el <b>contador de la compañía</b> (barato) → <b>submetering</b> → <b>telecontrol</b> (SCADA, BMS). Se considera <b>una inversión, no un coste</b>: el ahorro suele superar su precio.</p>
+  <div class="ojo"><p>Test: aplicaciones de la monitorización: supervisión, registro estadístico y actuación remota → <b>todas</b>.</p></div>
+
+  <h3 id="t14-mercado">6. El sector servicios en el mercado energético</h3>
+  <p>El terciario <b>distribuye, comercializa y presta servicios</b> de energía (consultoría, gestión, ESE). Según el material, ~15 % de los empleos en España se relacionan con la energía, y las medidas de las empresas de servicios ahorraron más de 10 millones de t CO₂. Las consultoras ayudan a diversificar la matriz y reducir la dependencia fósil.</p>
+  <div class="ojo"><p>Test: el consumo de energía final del transporte en España está <b>por encima de los niveles europeos</b> (deducida: la figura del material no se conserva).</p></div>
+
+  <h3 id="t14-caso">7. Caso de clase: oficinas de 8.500 m² en Madrid</h3>
+  <p><span class="tag e">Ejemplo de clase</span> 450 trabajadores (315 de media real). Electricidad 1.250 MWh, gas 320 MWh → <b>185 kWh/m²·año</b> (típico de oficina sin rehabilitar; una eficiente, 90-120). Presupuesto: <b>250.000 €</b>.</p>
+  <div class="tblw"><table>
+    <tr><th>Diagnóstico</th><th>Dato</th></tr>
+    <tr><td>Línea base eléctrica</td><td>Clima VRV 28 % · iluminación 23 % · ofimática y CPD 18 % · auxiliares 6 % · ventiladores 5 % (la suma cuadra con la factura)</td></tr>
+    <tr><td>Iluminación</td><td>VEEI 2,8 (cumple el 3,0), pero 14 W/m² frente a 10 W/m² máximo</td></tr>
+    <tr><td>Ventilación</td><td>6,75 m³/s constantes frente a 5,6 exigidos (IDA 2, 12,5 dm³/s·persona): <b>sobreventila</b>, 750 h sin nadie, <b>sin recuperador</b></td></tr>
+    <tr><td>Reactiva</td><td>cos φ 0,87 → tan φ 0,57 &gt; 0,33 → ≈ 12.300 €/año de recargo</td></tr>
+  </table></div>
+  <div class="tblw"><table>
+    <tr><th>Medida (en orden)</th><th>Inversión</th><th>€/año</th><th>Retorno</th></tr>
+    <tr><td>M4 Batería de condensadores</td><td>9.500</td><td>12.296</td><td><b>0,8 años</b></td></tr>
+    <tr><td>M3 Horarios y zonificación en el BMS</td><td>25.000</td><td>14.239</td><td><b>1,8 años</b></td></tr>
+    <tr><td>M1 LED con detección y luz natural</td><td>187.000</td><td>36.816</td><td>5,1 años</td></tr>
+    <tr><td>M2 Ventilación por CO₂ con recuperador</td><td>95.000</td><td>14.277</td><td>6,7 años</td></tr>
+    <tr><td>M5 Cambiar el VRV</td><td>765.000</td><td>21.897</td><td>34,9 años</td></tr>
+  </table></div>
+  <p><b>Paquete dentro del presupuesto</b> (M4 + M3 + M1): <b>221.500 €</b>, 63.351 €/año, <b>retorno 3,5 años</b>, −22,8 % de consumo (a 143 kWh/m²), −40 t CO₂/año. M5 queda fuera: retorno mayor que su vida útil.</p>
+  <div class="regla"><p>Igual que en todos los casos del curso: <b>cuadrar la línea base con las facturas</b>, calcular las medidas <b>en secuencia</b> (cada una parte de lo que deja la anterior) y elegir el paquete por <b>retorno y presupuesto</b>. Lo barato y de gestión (reactiva, horarios) va primero.</p></div>
+
+  <h3 class="rep" id="t14-preg">¿Qué debería saber responder?</h3>
+  <ol class="qs">
+    <li>¿Qué peso tiene el sector servicios en empleo, PIB y consumo final?</li>
+    <li>¿Qué recomienda el tema para la climatización?</li>
+    <li>¿Cuánto sube el consumo térmico por cada grado más en la consigna?</li>
+    <li>¿Cuánto puede pesar la iluminación y cómo se garantiza su eficiencia?</li>
+    <li>¿Qué instalaciones eléctricas necesitan inspección inicial y cada cuánto la periódica?</li>
+    <li>¿Cuándo conviene un variador de frecuencia y cuánto ahorra?</li>
+    <li>¿Qué tipos de SAI hay y cuál no tiene tiempo de conmutación?</li>
+    <li>¿Es eficiente un grupo electrógeno? ¿Por qué?</li>
+    <li>¿Qué cuatro medidas mejoran los transformadores?</li>
+    <li>¿Para qué sirve la monitorización energética?</li>
+  </ol>
+  <details><summary>Ver respuestas</summary><div class="in"><ol class="ans">
+    <li>68 % del empleo, 66 % del PIB (75 % según INE en otro apartado), 37,9 % del consumo final.</li>
+    <li>Buen rendimiento a cargas parciales, geotermia o calderas de baja temperatura o condensación, zonificar, protección solar, aislar y aprovechar el aire exterior.</li>
+    <li>Entre un 5 y un 7 %.</li>
+    <li>Más del 50 % de la electricidad. Con equipos eficientes y regulación y control adecuados.</li>
+    <li>Industrias &gt; 100 kW, alumbrado exterior &gt; 5 kW, piscinas &gt; 10 kW, locales con riesgo de incendio o explosión, locales mojados &gt; 25 kW. Periódica cada 5 años.</li>
+    <li>Con arranques y paradas o velocidad variable, motores desde 1 kW trabajando entre el 20 y el 80 %. Ahorra 10-30 %.</li>
+    <li>Offline, in-line y on-line. El on-line.</li>
+    <li>No: sigue quemando combustibles fósiles.</li>
+    <li>Cambiar los viejos, desconectar los que están en vacío, ajustar los de paralelo y corregir el factor de potencia.</li>
+    <li>Ver consumos y costes por producto, detectar desajustes, controlar la reactiva y los picos, decidir medidas.</li>
+  </ol></div></details>
+
+  <h3 class="rep" id="t14-check">✅ Si mañana rindiera, debería recordar…</h3>
+  <ul class="check">
+    <li>Terciario: 68 % empleo, 66 % PIB, 37,9 % del consumo final.</li>
+    <li>Ahorro = estrategia de mejora continua y reducción de costes.</li>
+    <li>Clima: cargas parciales, zonificar, geotermia o condensación.</li>
+    <li>+1 °C de consigna = +5-7 % de consumo.</li>
+    <li>Ventilación: modular caudales según ocupación y exterior.</li>
+    <li>Iluminación: puede ser &gt; 50 %; LED 80-100 lm/W, 25.000 h.</li>
+    <li>VEEI = P·100/(S·Em).</li>
+    <li>Condensadores (reactiva), filtros (armónicos).</li>
+    <li>Inspección: inicial + cada 5 años; viviendas &gt; 100 kW cada 10.</li>
+    <li>Variador: &gt; 1 kW, régimen 20-80 %, ahorro 10-30 %.</li>
+    <li>SAI offline, in-line, on-line (sin conmutación).</li>
+    <li>Grupo electrógeno: no es eficiente (fósil).</li>
+    <li>Monitorización = inversión, no coste.</li>
+    <li>Caso oficinas: reactiva y horarios primero; paquete de 221.500 €, retorno 3,5 años.</li>
+  </ul>
+</section>
+
 <section class="part" id="tp">
   <p class="eyebrow">Aplicación práctica</p>
   <h2>Qué aprender de los trabajos prácticos</h2>
@@ -1291,7 +2414,7 @@ mark{background:var(--yellow);color:inherit;border-radius:4px;padding:0 2px}
 
 </div>
 
-<script id="testdata" type="application/json">[{"tema": 1, "n": 1, "q": "A raíz de la definición, ¿cómo definirías la eficiencia energética?", "o": ["Una disciplina que se encarga de la investigación y regulación del uso y consumo racional de la energía.", "Un conjunto de conocimientos constatados científicamente mediante la aplicación de las directivas europeas y la legislación de cada país.", "Una rama específica de la física aplicada en los criterios de las edificaciones y la industria.", "Ninguna de las anteriores."], "a": 0, "x": "Definición literal de Ideas clave."}, {"tema": 1, "n": 2, "q": "Conforme a lo explicado en la asignatura, el proceso de producción y consumo de la energía es:", "o": ["Exponencial (crece de manera desorbitada en cada fase).", "Unidireccional (sigue un proceso lógico de desarrollo creciente lineal).", "Cíclico (se repite una y otra vez).", "Ninguna de las anteriores."], "a": 1, "x": "«El ciclo de producción y difusión es esencialmente unidireccional»."}, {"tema": 1, "n": 3, "q": "¿Qué elementos de la energía han propiciado la creación de las diferentes directivas europeas y sus transposiciones?", "o": ["El aumento desmedido de su precio de producción y consumo.", "El crecimiento demográfico, conllevando un aumento de la demanda.", "Los costes de producción, derivados de la reducción de recursos naturales en el planeta.", "Ninguna de las anteriores."], "a": 2, "x": "Deducida: el temario habla del coste económico de producción y del coste ambiental. Dudosa."}, {"tema": 1, "n": 4, "q": "¿Qué novedad aporta la normativa 20102018/31844/UE?", "o": ["Se trata de una transposición que no modifica aspectos esenciales de la Directiva 2010/31/UE de aplicación hasta el momento.", "La regularización de los cánones de aplicación para edificaciones y corporaciones relativas a la producción industrial.", "La definición de nuevos objetivos temporales, concretando cuantitativamente los objetivos a cumplir.", "La reducción drástica del volumen de emisiones de gases de efecto invernadero."], "a": 2, "x": "Corre los objetivos a 2030/2050 y los hace cuantitativos."}, {"tema": 1, "n": 5, "q": "¿Sobre qué energías establecen restricciones las directivas europeas 2010 y 2018?", "o": ["Energías renovables, Iluminación, calefacción, agua caliente sanitaria y aire acondicionado.", "Iluminación, energías renovables, ventilación y agua caliente.", "Reciclaje de aguas pluviales, energías renovables e instalaciones térmicas.", "Coste energético de construcción, factura energética y energías renovables."], "a": 0, "x": "Calefacción, ACS, aire acondicionado, iluminación y renovables."}, {"tema": 1, "n": 6, "q": "¿Cuál es el objeto principal del RD 235/2013 y su transposición en el RD 564/2017?", "o": ["La elaboración del Plan Nacional conforme a la directiva UE.", "El procedimiento de certificación energética de edificios.", "La aprobación de los cánones de reducción 20/20/20.", "La unificación de criterios energéticos a nivel nacional."], "a": 1, "x": ""}, {"tema": 1, "n": 7, "q": "La ley 7/2021 de Transición Energética y Cambio Climático ¿afecta de manera directa al ámbito de la edificación y la industria?", "o": ["Sí, ya que identifica las tipologías edificatorias dentro de este marco, que no se hacía hasta la fecha.", "No afecta de manera concreta, ya que es una Ley orientada al incentivo de las energías renovables.", "Sí, ya que es la ley más actualizada y, por tanto, la única que tiene validez de cumplimiento desde su entrada en vigor.", "Sí, pero de manera concreta en la movilidad sostenible, la huella de carbono en la construcción y la consecución de objetivos a largo plazo."], "a": 3, "x": "Movilidad (recarga), huella de carbono en construcción y objetivos 2050."}, {"tema": 1, "n": 8, "q": "¿Qué aporta una certificación energética en un proceso energético?", "o": ["Es un documento informativo.", "Es un documento de control legal.", "Establece una relación contractual entre vendedor y comprador.", "Es una pegatina acreditativa."], "a": 0, "x": "Documento de carácter descriptivo-informativo."}, {"tema": 1, "n": 9, "q": "El nivel de consumo de energía por medio de electricidad y combustibles fósiles se categoriza como:", "o": ["Demanda básica de producción global.", "Consumos de primera necesidad.", "Consumos no sostenibles.", "No tiene categorización, únicamente es una variable cuantitativa."], "a": 1, "x": "Deducida: el temario separa instalaciones de primera y segunda necesidad (eléctricas y fósiles). Dudosa."}, {"tema": 1, "n": 10, "q": "Señala, de los que vienen a continuación, el aspecto fundamental de la eficiencia energética:", "o": ["Abaratamiento de los costes.", "Racionalidad de uso.", "Aplicación de políticas energéticas.", "Reducción de la huella ambiental."], "a": 1, "x": "La definición habla de uso y consumo racional."}, {"tema": 2, "n": 1, "q": "¿Qué documento básico del Código Técnico de la Edificación se aplica para el estudio de la eficiencia energética?", "o": ["CTE DB – HR.", "CTE DB – AE.", "CTE DB – HE.", "Todos los documentos básicos tienen aplicaciones de eficiencia energética."], "a": 2, "x": "DB-HE, Ahorro de energía."}, {"tema": 2, "n": 2, "q": "¿Recogen las exigencias básicas la aplicación de energías renovables de algún tipo?", "o": ["Sí, concretamente para la obtención de ACS y producción eléctrica.", "Sí, la aplicación de energías renovables en el ámbito de la iluminación.", "No, estos criterios se definen en otros documentos más específicos.", "No, solo se limitan a definiciones constructivas."], "a": 0, "x": "HE4 (ACS) y HE5 (electricidad)."}, {"tema": 2, "n": 3, "q": "¿En qué criterio de eficiencia energética basa el RITE la aplicación de su contenido?", "o": ["En la mejora de la calidad del aire.", "En la reducción del consumo energético a nivel nacional.", "En la modernidad de las máquinas e instalaciones.", "En el cumplimiento de prestaciones y objetivos relativos a la calidad de ocupación de una edificación."], "a": 3, "x": "Deducida: el RITE persigue el cumplimiento de prestaciones y objetivos (incluida la calidad del aire). Dudosa frente a la A."}, {"tema": 2, "n": 4, "q": "¿En qué procesos interviene y es el responsable el director de una instalación térmica?", "o": ["En los últimos procesos de verificación y certificación.", "En la recepción, instalación, verificación y certificación.", "Solo en la recepción y la certificación.", "Ninguna de las anteriores es correcta."], "a": 1, "x": "Recepción, instalación, verificación y certificado."}, {"tema": 2, "n": 5, "q": "¿Qué función y objetivo tienen las asociaciones de mantenimiento integral?", "o": ["Monopolizar el mercado de las instalaciones térmicas.", "Unificar las empresas especializadas en el mantenimiento.", "Desarrollar un proceso formativo integral para mantenedores.", "Ninguna de las anteriores."], "a": 1, "x": "El Tema 4 lo confirma: las AMI nacen para unificar las empresas especializadas."}, {"tema": 2, "n": 6, "q": "La certificación energética es un proceso:", "o": ["Cualitativo de conclusiones cuantitativas.", "Cuantitativo de conclusiones cuantitativas.", "Cualitativo de conclusiones cualitativas.", "Cuantitativo de conclusiones cualitativas."], "a": 3, "x": "Medición cuantitativa con resolución cualitativa."}, {"tema": 2, "n": 7, "q": "¿Qué elemento diferencial tienen las edificaciones industriales y terciarias de cara a la certificación?", "o": ["Su tamaño o escala.", "Su ubicación geográfica.", "El número de edificaciones que existen.", "La igualdad en el estudio de todos sus procesos."], "a": 0, "x": "Tamaño o escala."}, {"tema": 2, "n": 8, "q": "La certificación energética es un comienzo para:", "o": ["El análisis económico de una empresa.", "Mejorar la concienciación ambiental.", "El desarrollo de un sistema de gestión o auditoría energética.", "El desarrollo de una subempresa especializada para el cumplimiento de los criterios energéticos."], "a": 2, "x": "Base para un sistema de gestión o una auditoría."}, {"tema": 2, "n": 9, "q": "HULC es una herramienta de certificación energética que basa su funcionamiento en:", "o": ["La posibilidad de incorporar el modelado tridimensional del edificio.", "La obtención de resultados infalibles.", "La correcta formación de su usuario.", "Que todos sus resultados son positivos y eficientes."], "a": 0, "x": "Modelado 3D."}, {"tema": 2, "n": 10, "q": "¿Por qué un usuario elegiría la aplicación CE3X en detrimento de la HULC?", "o": ["Porque es más barata.", "Porque CE3X es solo para edificaciones industriales.", "Por su facilidad de uso e intuición.", "Ninguna de las anteriores."], "a": 2, "x": "Facilidad e intuición."}, {"tema": 3, "n": 1, "q": "¿Qué tipo de consideraciones se deben llevar a cabo en edificación?", "o": ["Consideraciones energéticas.", "Consideraciones económicas.", "A y B son correctas.", "Ninguna de las anteriores."], "a": 2, "x": ""}, {"tema": 3, "n": 2, "q": "¿Cuál es la energía predominante en un sistema de instalaciones de edificación?", "o": ["Energía primaria.", "Energía de constitución.", "Energía latente.", "La energía de menor coste."], "a": 0, "x": "La política energética se basa en el consumo de energías primarias."}, {"tema": 3, "n": 3, "q": "¿Qué aspecto aporta el condicionante económico a un sistema energético?", "o": ["La previsión de fondos económicos.", "El coste de las medidas aportadas.", "No aporta un valor diferencial.", "La incertidumbre."], "a": 3, "x": "Deducida: lo económico es lo más volátil y se decide con precios previstos. Dudosa."}, {"tema": 3, "n": 4, "q": "¿Qué factores equilibran la toma de decisiones del ámbito energético?", "o": ["Eficiencia y economía.", "Eficiencia y vida útil.", "Economía y coste.", "Impacto ambiental y emisiones."], "a": 0, "x": ""}, {"tema": 3, "n": 5, "q": "¿Cuál de los siguientes no se considera un criterio básico de diseño energético?", "o": ["La definición de instalaciones y equipos.", "El tiempo de construcción.", "Determinación de estrategias pasivas.", "El estudio climático y la ubicación."], "a": 1, "x": ""}, {"tema": 3, "n": 6, "q": "¿Qué factores se relacionan en el consumo energético?", "o": ["El rendimiento y el tipo de energía.", "La demanda y el rendimiento.", "El tiempo de funcionamiento y el coste.", "El volumen de ocupación y el coste económico."], "a": 1, "x": "Consumo = demanda / rendimiento."}, {"tema": 3, "n": 7, "q": "¿Qué factores encontramos en la ubicación como elementos de diseño?", "o": ["Factores de geografía y ubicación.", "Condiciones de contorno y definición material.", "Elementos estructurales y portantes.", "Condiciones microclimáticas y macroclimáticas."], "a": 3, "x": "Deducida: el estudio climático de la ubicación (variables térmicas, sol, humedad). Dudosa frente a la A."}, {"tema": 3, "n": 8, "q": "¿Todas las orientaciones aportan la misma carga energética?", "o": ["Sí, no presentan variación en este factor.", "Solo aquellas en las que haya huecos.", "No, cada fachada modifica sus valores en verano e invierno.", "Todas las anteriores son correctas."], "a": 2, "x": ""}, {"tema": 3, "n": 9, "q": "¿Cuáles de los siguientes factores no son tenidos en cuenta como calidad material?", "o": ["El aislamiento en fachada.", "Color y material del marco de los vidrios y ventanas.", "Tipo de vidrio.", "Encuentros, sellados y puentes térmicos."], "a": 1, "x": "Deducida: el temario habla de aislamiento, vidrios, huecos y encuentros; no del color del marco. Dudosa."}, {"tema": 3, "n": 10, "q": "¿Cuál es el mejor sistema de ventilación como ayuda a la demanda de energía frigorífica?", "o": ["La ventilación sencilla.", "La ventilación mecanizada.", "El light cooling.", "La ventilación cruzada."], "a": 3, "x": "Corriente pasante entre fachadas opuestas."}, {"tema": 4, "n": 1, "q": "¿Cuáles son los cuatro ámbitos principales de la eficiencia energética?", "o": ["Eficiencia, rendimiento, desarrollo e innovación.", "Rehabilitación, reforma, implantación e innovación.", "Rehabilitación, análisis, investigación e instalación.", "Análisis, certificación, ahorro e instalación."], "a": 2, "x": ""}, {"tema": 4, "n": 2, "q": "¿Cuál de las siguientes no es una empresa relacionada con la eficiencia energética?", "o": ["Empresas de rendimientos energéticos.", "Empresas de servicios energéticos.", "Empresas de eficiencia energética.", "Empresas de mantenimiento integral de servicios energéticos."], "a": 0, "x": "«Empresas de rendimientos energéticos» no es una categoría."}, {"tema": 4, "n": 3, "q": "¿Para qué surgen las Asociaciones de Mantenimiento Integral?", "o": ["Para regularizar el ámbito laboral de la energía.", "Para ofrecer servicios de mantenimiento al mejor precio.", "Para obtener ventajas fiscales en la creación de empresas de este tipo.", "Para unificar las empresas especializadas."], "a": 3, "x": ""}, {"tema": 4, "n": 4, "q": "¿Cuál es el servicio principal que ofrecen las asociaciones de EMISE al usuario potencial?", "o": ["Garantizar la formación de todos sus profesionales.", "Una especialización por sectores para una búsqueda acertada de empresas.", "Los honorarios más equilibrados conforme a la función que desempeñan.", "Informar del crecimiento del ámbito energético a nivel nacional."], "a": 1, "x": ""}, {"tema": 4, "n": 5, "q": "¿Qué es una empresa de servicios energéticos?", "o": ["Las empresas de instalación de todo tipo de equipos destinados al confort térmico.", "Aquellas que proporcionan servicios y herramientas de mejora de la eficiencia energética de las instalaciones o locales.", "Aquellas que garantizan el correcto funcionamiento de las instalaciones de un edificio.", "Ninguna de las anteriores."], "a": 1, "x": "Definición del RD 56/2016."}, {"tema": 4, "n": 6, "q": "¿Qué novedad ofrecen en sus procesos las ESE?", "o": ["La auditoría energética.", "La generación de un proyecto energético.", "El planteamiento de soluciones energéticas.", "La gestión y contratación de servicios y productos asociados al consumo energético."], "a": 3, "x": "Deducida: lo propio de la ESE es la gestión y contratación (contratos de rendimiento). (dudosa)"}, {"tema": 4, "n": 7, "q": "¿Qué tipos de relaciones contractuales existen en el ámbito de las empresas energéticas?", "o": ["Ahorros garantizados, ahorros compartidos y gestión de la energía.", "Ahorros consensuados, ahorros colaborativos y gestión de la energía.", "Ahorros garantizados, ahorros previstos y gestión de la energía.", "Ahorros garantizados, ahorros compartidos y distribución de la energía."], "a": 0, "x": ""}, {"tema": 4, "n": 8, "q": "¿Cuál es el componente deontológico fundamental de las empresas energéticas?", "o": ["El mantenimiento.", "La información.", "El cliente.", "La transparencia."], "a": 2, "x": "El código deontológico gira en torno al cliente."}, {"tema": 4, "n": 9, "q": "El desarrollo del sector energético como ámbito profesional ha impulsado el desarrollo, a través de la información directa con:", "o": ["La economía.", "La certificación de edificios.", "La construcción de nuevos edificios eficientes.", "Los clientes y usuarios."], "a": 3, "x": ""}, {"tema": 4, "n": 10, "q": "¿A qué nivel afecta el desarrollo de la eficiencia energética?", "o": ["Microeconómico.", "Macroeconómico.", "Ambas.", "Ninguna de las anteriores."], "a": 2, "x": ""}, {"tema": 5, "n": 1, "q": "¿Qué es la demanda energética?", "o": ["El volumen energético de consumo de cada individuo.", "La energía útil necesaria en el interior de una edificación.", "El coste energético de producción de cada vivienda.", "El valor asignado a cada usuario energético en función de sus costumbres."], "a": 1, "x": ""}, {"tema": 5, "n": 2, "q": "El alto nivel de ocupación de una edificación:", "o": ["Reduce la demanda energética.", "No afecta al nivel de demanda energética.", "Aumenta la demanda energética.", "Solo es condicionante en edificaciones terciarias."], "a": 2, "x": ""}, {"tema": 5, "n": 3, "q": "El factor de forma es un criterio energético:", "o": ["Geométrico.", "Analítico.", "Estadístico.", "Estético."], "a": 0, "x": ""}, {"tema": 5, "n": 4, "q": "Entre las diferentes energías renovables de aplicación a la industria, el CTE hace mención especial de aplicación a:", "o": ["Energía geotérmica.", "Energía eólica.", "Biomasa y pellets.", "Energía solar térmica y fotovoltaica."], "a": 3, "x": "El CTE establece la captación solar para la contribución mínima."}, {"tema": 5, "n": 5, "q": "El impacto ambiental de las instalaciones térmicas está relacionado con:", "o": ["Su alto tiempo de consumo y funcionamiento.", "El precio energético de su producción.", "El nivel de mantenimiento de las instalaciones.", "Ninguna de las anteriores es correcta."], "a": 0, "x": "Deducida: el tiempo de funcionamiento multiplica el impacto de consumo y de producción. (dudosa)"}, {"tema": 5, "n": 6, "q": "¿Qué criterios sirven para medir la calidad energética del espacio en su conjunto?", "o": ["La tipología edificatoria.", "El tiempo de reacción de las instalaciones.", "La energía primaria seleccionada.", "La ocupación del espacio construido."], "a": 1, "x": ""}, {"tema": 5, "n": 7, "q": "¿Qué es el VEEI?", "o": ["Valor de energía específica de industria.", "Volumen de energía y establecimientos de incidencia.", "Valor de eficiencia energética de iluminación.", "Valor de eficiencia energética de inmuebles."], "a": 2, "x": ""}, {"tema": 5, "n": 8, "q": "¿Qué herramientas propone el CTE de afección directa a la energía y calidad lumínicas?", "o": ["Los pulsadores temporizados.", "Los cebadores.", "Las bombillas incandescentes.", "Los sensores automáticos de presencia."], "a": 3, "x": ""}, {"tema": 5, "n": 9, "q": "¿Qué factores geométricos influyen en la iluminación natural?", "o": ["Volumen.", "Patios interiores.", "Distancias.", "Todas son correctas."], "a": 3, "x": ""}, {"tema": 5, "n": 10, "q": "¿Qué organismo se encarga de la estandarización de criterios aplicables a la eficiencia energética?", "o": ["El Ministerio de Industria.", "AENOR.", "El Ministerio para Transición Ecológica.", "Código Normativo Regulador de Edificaciones."], "a": 1, "x": ""}, {"tema": 6, "n": 1, "q": "¿Cuál es el objetivo final de las medidas de ejecución bioclimáticas?", "o": ["Mejorar el medio ambiente.", "Reducir las emisiones de CO2.", "La mejora de las condiciones del usuario final.", "Obtener un rendimiento económico de la aplicación bioclimática."], "a": 2, "x": ""}, {"tema": 6, "n": 2, "q": "La aplicación de procesos bioclimáticos de un edificio persigue:", "o": ["Generar y garantizar por sí mismo las condiciones habitables.", "Aplicar medidas objetivas a todas las edificaciones.", "Modernizar las instalaciones de una edificación.", "Integrar, en la fase proyectual, estrategias bioclimáticas."], "a": 0, "x": ""}, {"tema": 6, "n": 3, "q": "El usuario de una edificación bioclimática debe:", "o": ["Actuar como agente real de eficiencia energética.", "Utilizar su vivienda o edificio como ejemplo de buena praxis.", "Solicitar ayudas económicas gubernamentales.", "Multiplicar el ingreso para reducir las facturas."], "a": 0, "x": ""}, {"tema": 6, "n": 4, "q": "El principio de las passive house es basa en:", "o": ["La autoproducción de energías de consumo domésticas.", "La automatización de los procesos energéticos de la vivienda.", "Convertir las viviendas en invernaderos energéticos.", "La consecución de un impacto ambiental nulo en la vivienda."], "a": 3, "x": "Deducida a partir del texto de Ideas clave. (dudosa)"}, {"tema": 6, "n": 5, "q": "Cuando hablamos del diseño de envolventes, sus criterios afectan a:", "o": ["Geometría, cromatismo y materialidad.", "Escala y edad material de la envolvente.", "Estética y visibilidad de la envolvente.", "Todas las anteriores son correctas."], "a": 0, "x": ""}, {"tema": 6, "n": 6, "q": "¿Cuáles son los procesos a los que prestar atención en envolventes?", "o": ["Infiltración, ventilación y conducción.", "Puentes térmicos, ventilación y convección.", "Convección, conducción y radiación.", "Reflexión, producción y radiación."], "a": 2, "x": ""}, {"tema": 6, "n": 7, "q": "Según el CTE, las envolventes afectan a los espacios:", "o": ["Habitables bajo cubierta.", "No habitables sobre rasante.", "No habitables bajo cubierta.", "Todas las anteriores son correctas."], "a": 3, "x": ""}, {"tema": 6, "n": 8, "q": "Los criterios de diseño de estructuras en edificaciones bioclimáticas afectan a:", "o": ["Únicamente a los elementos en contacto con el terreno.", "Cimentación, forjados, pilares y cubiertas.", "Únicamente a los elementos en contacto con el aire.", "Todas son correctas."], "a": 1, "x": ""}, {"tema": 6, "n": 9, "q": "En la selección y diseño de acabados se pretende:", "o": ["La mejor inversión en relación coste-eficiencia de los productos.", "La selección únicamente de materiales reciclados.", "Los materiales de coste enérgico nulo.", "Únicamente los que cuenten con el sello de la CEE en materia energética."], "a": 0, "x": ""}, {"tema": 6, "n": 10, "q": "¿Es la edificación bioclimática la única viable en eficiencia energética?", "o": ["Sí, y se debe abogar por la ayuda económica para estos proyectos.", "No, ya que con una inversión en equipos e instalaciones es suficiente.", "Sí, la edificación bioclimática y la prefabricación son las alternativas más efectivas.", "No, pero incide en una gran cantidad de aspectos de la edificación."], "a": 3, "x": ""}]</script>
+<script id="testdata" type="application/json">[{"tema": 1, "n": 1, "q": "A raíz de la definición, ¿cómo definirías la eficiencia energética?", "o": ["Una disciplina que se encarga de la investigación y regulación del uso y consumo racional de la energía.", "Un conjunto de conocimientos constatados científicamente mediante la aplicación de las directivas europeas y la legislación de cada país.", "Una rama específica de la física aplicada en los criterios de las edificaciones y la industria.", "Ninguna de las anteriores."], "a": 0, "x": "Definición literal de Ideas clave."}, {"tema": 1, "n": 2, "q": "Conforme a lo explicado en la asignatura, el proceso de producción y consumo de la energía es:", "o": ["Exponencial (crece de manera desorbitada en cada fase).", "Unidireccional (sigue un proceso lógico de desarrollo creciente lineal).", "Cíclico (se repite una y otra vez).", "Ninguna de las anteriores."], "a": 1, "x": "«El ciclo de producción y difusión es esencialmente unidireccional»."}, {"tema": 1, "n": 3, "q": "¿Qué elementos de la energía han propiciado la creación de las diferentes directivas europeas y sus transposiciones?", "o": ["El aumento desmedido de su precio de producción y consumo.", "El crecimiento demográfico, conllevando un aumento de la demanda.", "Los costes de producción, derivados de la reducción de recursos naturales en el planeta.", "Ninguna de las anteriores."], "a": 2, "x": "Deducida: el temario habla del coste económico de producción y del coste ambiental. Dudosa."}, {"tema": 1, "n": 4, "q": "¿Qué novedad aporta la normativa 20102018/31844/UE?", "o": ["Se trata de una transposición que no modifica aspectos esenciales de la Directiva 2010/31/UE de aplicación hasta el momento.", "La regularización de los cánones de aplicación para edificaciones y corporaciones relativas a la producción industrial.", "La definición de nuevos objetivos temporales, concretando cuantitativamente los objetivos a cumplir.", "La reducción drástica del volumen de emisiones de gases de efecto invernadero."], "a": 2, "x": "Corre los objetivos a 2030/2050 y los hace cuantitativos."}, {"tema": 1, "n": 5, "q": "¿Sobre qué energías establecen restricciones las directivas europeas 2010 y 2018?", "o": ["Energías renovables, Iluminación, calefacción, agua caliente sanitaria y aire acondicionado.", "Iluminación, energías renovables, ventilación y agua caliente.", "Reciclaje de aguas pluviales, energías renovables e instalaciones térmicas.", "Coste energético de construcción, factura energética y energías renovables."], "a": 0, "x": "Calefacción, ACS, aire acondicionado, iluminación y renovables."}, {"tema": 1, "n": 6, "q": "¿Cuál es el objeto principal del RD 235/2013 y su transposición en el RD 564/2017?", "o": ["La elaboración del Plan Nacional conforme a la directiva UE.", "El procedimiento de certificación energética de edificios.", "La aprobación de los cánones de reducción 20/20/20.", "La unificación de criterios energéticos a nivel nacional."], "a": 1, "x": ""}, {"tema": 1, "n": 7, "q": "La ley 7/2021 de Transición Energética y Cambio Climático ¿afecta de manera directa al ámbito de la edificación y la industria?", "o": ["Sí, ya que identifica las tipologías edificatorias dentro de este marco, que no se hacía hasta la fecha.", "No afecta de manera concreta, ya que es una Ley orientada al incentivo de las energías renovables.", "Sí, ya que es la ley más actualizada y, por tanto, la única que tiene validez de cumplimiento desde su entrada en vigor.", "Sí, pero de manera concreta en la movilidad sostenible, la huella de carbono en la construcción y la consecución de objetivos a largo plazo."], "a": 3, "x": "Movilidad (recarga), huella de carbono en construcción y objetivos 2050."}, {"tema": 1, "n": 8, "q": "¿Qué aporta una certificación energética en un proceso energético?", "o": ["Es un documento informativo.", "Es un documento de control legal.", "Establece una relación contractual entre vendedor y comprador.", "Es una pegatina acreditativa."], "a": 0, "x": "Documento de carácter descriptivo-informativo."}, {"tema": 1, "n": 9, "q": "El nivel de consumo de energía por medio de electricidad y combustibles fósiles se categoriza como:", "o": ["Demanda básica de producción global.", "Consumos de primera necesidad.", "Consumos no sostenibles.", "No tiene categorización, únicamente es una variable cuantitativa."], "a": 1, "x": "Deducida: el temario separa instalaciones de primera y segunda necesidad (eléctricas y fósiles). Dudosa."}, {"tema": 1, "n": 10, "q": "Señala, de los que vienen a continuación, el aspecto fundamental de la eficiencia energética:", "o": ["Abaratamiento de los costes.", "Racionalidad de uso.", "Aplicación de políticas energéticas.", "Reducción de la huella ambiental."], "a": 1, "x": "La definición habla de uso y consumo racional."}, {"tema": 2, "n": 1, "q": "¿Qué documento básico del Código Técnico de la Edificación se aplica para el estudio de la eficiencia energética?", "o": ["CTE DB – HR.", "CTE DB – AE.", "CTE DB – HE.", "Todos los documentos básicos tienen aplicaciones de eficiencia energética."], "a": 2, "x": "DB-HE, Ahorro de energía."}, {"tema": 2, "n": 2, "q": "¿Recogen las exigencias básicas la aplicación de energías renovables de algún tipo?", "o": ["Sí, concretamente para la obtención de ACS y producción eléctrica.", "Sí, la aplicación de energías renovables en el ámbito de la iluminación.", "No, estos criterios se definen en otros documentos más específicos.", "No, solo se limitan a definiciones constructivas."], "a": 0, "x": "HE4 (ACS) y HE5 (electricidad)."}, {"tema": 2, "n": 3, "q": "¿En qué criterio de eficiencia energética basa el RITE la aplicación de su contenido?", "o": ["En la mejora de la calidad del aire.", "En la reducción del consumo energético a nivel nacional.", "En la modernidad de las máquinas e instalaciones.", "En el cumplimiento de prestaciones y objetivos relativos a la calidad de ocupación de una edificación."], "a": 3, "x": "Deducida: el RITE persigue el cumplimiento de prestaciones y objetivos (incluida la calidad del aire). Dudosa frente a la A."}, {"tema": 2, "n": 4, "q": "¿En qué procesos interviene y es el responsable el director de una instalación térmica?", "o": ["En los últimos procesos de verificación y certificación.", "En la recepción, instalación, verificación y certificación.", "Solo en la recepción y la certificación.", "Ninguna de las anteriores es correcta."], "a": 1, "x": "Recepción, instalación, verificación y certificado."}, {"tema": 2, "n": 5, "q": "¿Qué función y objetivo tienen las asociaciones de mantenimiento integral?", "o": ["Monopolizar el mercado de las instalaciones térmicas.", "Unificar las empresas especializadas en el mantenimiento.", "Desarrollar un proceso formativo integral para mantenedores.", "Ninguna de las anteriores."], "a": 1, "x": "El Tema 4 lo confirma: las AMI nacen para unificar las empresas especializadas."}, {"tema": 2, "n": 6, "q": "La certificación energética es un proceso:", "o": ["Cualitativo de conclusiones cuantitativas.", "Cuantitativo de conclusiones cuantitativas.", "Cualitativo de conclusiones cualitativas.", "Cuantitativo de conclusiones cualitativas."], "a": 3, "x": "Medición cuantitativa con resolución cualitativa."}, {"tema": 2, "n": 7, "q": "¿Qué elemento diferencial tienen las edificaciones industriales y terciarias de cara a la certificación?", "o": ["Su tamaño o escala.", "Su ubicación geográfica.", "El número de edificaciones que existen.", "La igualdad en el estudio de todos sus procesos."], "a": 0, "x": "Tamaño o escala."}, {"tema": 2, "n": 8, "q": "La certificación energética es un comienzo para:", "o": ["El análisis económico de una empresa.", "Mejorar la concienciación ambiental.", "El desarrollo de un sistema de gestión o auditoría energética.", "El desarrollo de una subempresa especializada para el cumplimiento de los criterios energéticos."], "a": 2, "x": "Base para un sistema de gestión o una auditoría."}, {"tema": 2, "n": 9, "q": "HULC es una herramienta de certificación energética que basa su funcionamiento en:", "o": ["La posibilidad de incorporar el modelado tridimensional del edificio.", "La obtención de resultados infalibles.", "La correcta formación de su usuario.", "Que todos sus resultados son positivos y eficientes."], "a": 0, "x": "Modelado 3D."}, {"tema": 2, "n": 10, "q": "¿Por qué un usuario elegiría la aplicación CE3X en detrimento de la HULC?", "o": ["Porque es más barata.", "Porque CE3X es solo para edificaciones industriales.", "Por su facilidad de uso e intuición.", "Ninguna de las anteriores."], "a": 2, "x": "Facilidad e intuición."}, {"tema": 3, "n": 1, "q": "¿Qué tipo de consideraciones se deben llevar a cabo en edificación?", "o": ["Consideraciones energéticas.", "Consideraciones económicas.", "A y B son correctas.", "Ninguna de las anteriores."], "a": 2, "x": ""}, {"tema": 3, "n": 2, "q": "¿Cuál es la energía predominante en un sistema de instalaciones de edificación?", "o": ["Energía primaria.", "Energía de constitución.", "Energía latente.", "La energía de menor coste."], "a": 0, "x": "La política energética se basa en el consumo de energías primarias."}, {"tema": 3, "n": 3, "q": "¿Qué aspecto aporta el condicionante económico a un sistema energético?", "o": ["La previsión de fondos económicos.", "El coste de las medidas aportadas.", "No aporta un valor diferencial.", "La incertidumbre."], "a": 3, "x": "Deducida: lo económico es lo más volátil y se decide con precios previstos. Dudosa."}, {"tema": 3, "n": 4, "q": "¿Qué factores equilibran la toma de decisiones del ámbito energético?", "o": ["Eficiencia y economía.", "Eficiencia y vida útil.", "Economía y coste.", "Impacto ambiental y emisiones."], "a": 0, "x": ""}, {"tema": 3, "n": 5, "q": "¿Cuál de los siguientes no se considera un criterio básico de diseño energético?", "o": ["La definición de instalaciones y equipos.", "El tiempo de construcción.", "Determinación de estrategias pasivas.", "El estudio climático y la ubicación."], "a": 1, "x": ""}, {"tema": 3, "n": 6, "q": "¿Qué factores se relacionan en el consumo energético?", "o": ["El rendimiento y el tipo de energía.", "La demanda y el rendimiento.", "El tiempo de funcionamiento y el coste.", "El volumen de ocupación y el coste económico."], "a": 1, "x": "Consumo = demanda / rendimiento."}, {"tema": 3, "n": 7, "q": "¿Qué factores encontramos en la ubicación como elementos de diseño?", "o": ["Factores de geografía y ubicación.", "Condiciones de contorno y definición material.", "Elementos estructurales y portantes.", "Condiciones microclimáticas y macroclimáticas."], "a": 3, "x": "Deducida: el estudio climático de la ubicación (variables térmicas, sol, humedad). Dudosa frente a la A."}, {"tema": 3, "n": 8, "q": "¿Todas las orientaciones aportan la misma carga energética?", "o": ["Sí, no presentan variación en este factor.", "Solo aquellas en las que haya huecos.", "No, cada fachada modifica sus valores en verano e invierno.", "Todas las anteriores son correctas."], "a": 2, "x": ""}, {"tema": 3, "n": 9, "q": "¿Cuáles de los siguientes factores no son tenidos en cuenta como calidad material?", "o": ["El aislamiento en fachada.", "Color y material del marco de los vidrios y ventanas.", "Tipo de vidrio.", "Encuentros, sellados y puentes térmicos."], "a": 1, "x": "Deducida: el temario habla de aislamiento, vidrios, huecos y encuentros; no del color del marco. Dudosa."}, {"tema": 3, "n": 10, "q": "¿Cuál es el mejor sistema de ventilación como ayuda a la demanda de energía frigorífica?", "o": ["La ventilación sencilla.", "La ventilación mecanizada.", "El light cooling.", "La ventilación cruzada."], "a": 3, "x": "Corriente pasante entre fachadas opuestas."}, {"tema": 4, "n": 1, "q": "¿Cuáles son los cuatro ámbitos principales de la eficiencia energética?", "o": ["Eficiencia, rendimiento, desarrollo e innovación.", "Rehabilitación, reforma, implantación e innovación.", "Rehabilitación, análisis, investigación e instalación.", "Análisis, certificación, ahorro e instalación."], "a": 2, "x": ""}, {"tema": 4, "n": 2, "q": "¿Cuál de las siguientes no es una empresa relacionada con la eficiencia energética?", "o": ["Empresas de rendimientos energéticos.", "Empresas de servicios energéticos.", "Empresas de eficiencia energética.", "Empresas de mantenimiento integral de servicios energéticos."], "a": 0, "x": "«Empresas de rendimientos energéticos» no es una categoría."}, {"tema": 4, "n": 3, "q": "¿Para qué surgen las Asociaciones de Mantenimiento Integral?", "o": ["Para regularizar el ámbito laboral de la energía.", "Para ofrecer servicios de mantenimiento al mejor precio.", "Para obtener ventajas fiscales en la creación de empresas de este tipo.", "Para unificar las empresas especializadas."], "a": 3, "x": ""}, {"tema": 4, "n": 4, "q": "¿Cuál es el servicio principal que ofrecen las asociaciones de EMISE al usuario potencial?", "o": ["Garantizar la formación de todos sus profesionales.", "Una especialización por sectores para una búsqueda acertada de empresas.", "Los honorarios más equilibrados conforme a la función que desempeñan.", "Informar del crecimiento del ámbito energético a nivel nacional."], "a": 1, "x": ""}, {"tema": 4, "n": 5, "q": "¿Qué es una empresa de servicios energéticos?", "o": ["Las empresas de instalación de todo tipo de equipos destinados al confort térmico.", "Aquellas que proporcionan servicios y herramientas de mejora de la eficiencia energética de las instalaciones o locales.", "Aquellas que garantizan el correcto funcionamiento de las instalaciones de un edificio.", "Ninguna de las anteriores."], "a": 1, "x": "Definición del RD 56/2016."}, {"tema": 4, "n": 6, "q": "¿Qué novedad ofrecen en sus procesos las ESE?", "o": ["La auditoría energética.", "La generación de un proyecto energético.", "El planteamiento de soluciones energéticas.", "La gestión y contratación de servicios y productos asociados al consumo energético."], "a": 3, "x": "Deducida: lo propio de la ESE es la gestión y contratación (contratos de rendimiento). (dudosa)"}, {"tema": 4, "n": 7, "q": "¿Qué tipos de relaciones contractuales existen en el ámbito de las empresas energéticas?", "o": ["Ahorros garantizados, ahorros compartidos y gestión de la energía.", "Ahorros consensuados, ahorros colaborativos y gestión de la energía.", "Ahorros garantizados, ahorros previstos y gestión de la energía.", "Ahorros garantizados, ahorros compartidos y distribución de la energía."], "a": 0, "x": ""}, {"tema": 4, "n": 8, "q": "¿Cuál es el componente deontológico fundamental de las empresas energéticas?", "o": ["El mantenimiento.", "La información.", "El cliente.", "La transparencia."], "a": 2, "x": "El código deontológico gira en torno al cliente."}, {"tema": 4, "n": 9, "q": "El desarrollo del sector energético como ámbito profesional ha impulsado el desarrollo, a través de la información directa con:", "o": ["La economía.", "La certificación de edificios.", "La construcción de nuevos edificios eficientes.", "Los clientes y usuarios."], "a": 3, "x": ""}, {"tema": 4, "n": 10, "q": "¿A qué nivel afecta el desarrollo de la eficiencia energética?", "o": ["Microeconómico.", "Macroeconómico.", "Ambas.", "Ninguna de las anteriores."], "a": 2, "x": ""}, {"tema": 5, "n": 1, "q": "¿Qué es la demanda energética?", "o": ["El volumen energético de consumo de cada individuo.", "La energía útil necesaria en el interior de una edificación.", "El coste energético de producción de cada vivienda.", "El valor asignado a cada usuario energético en función de sus costumbres."], "a": 1, "x": ""}, {"tema": 5, "n": 2, "q": "El alto nivel de ocupación de una edificación:", "o": ["Reduce la demanda energética.", "No afecta al nivel de demanda energética.", "Aumenta la demanda energética.", "Solo es condicionante en edificaciones terciarias."], "a": 2, "x": ""}, {"tema": 5, "n": 3, "q": "El factor de forma es un criterio energético:", "o": ["Geométrico.", "Analítico.", "Estadístico.", "Estético."], "a": 0, "x": ""}, {"tema": 5, "n": 4, "q": "Entre las diferentes energías renovables de aplicación a la industria, el CTE hace mención especial de aplicación a:", "o": ["Energía geotérmica.", "Energía eólica.", "Biomasa y pellets.", "Energía solar térmica y fotovoltaica."], "a": 3, "x": "El CTE establece la captación solar para la contribución mínima."}, {"tema": 5, "n": 5, "q": "El impacto ambiental de las instalaciones térmicas está relacionado con:", "o": ["Su alto tiempo de consumo y funcionamiento.", "El precio energético de su producción.", "El nivel de mantenimiento de las instalaciones.", "Ninguna de las anteriores es correcta."], "a": 0, "x": "Deducida: el tiempo de funcionamiento multiplica el impacto de consumo y de producción. (dudosa)"}, {"tema": 5, "n": 6, "q": "¿Qué criterios sirven para medir la calidad energética del espacio en su conjunto?", "o": ["La tipología edificatoria.", "El tiempo de reacción de las instalaciones.", "La energía primaria seleccionada.", "La ocupación del espacio construido."], "a": 1, "x": ""}, {"tema": 5, "n": 7, "q": "¿Qué es el VEEI?", "o": ["Valor de energía específica de industria.", "Volumen de energía y establecimientos de incidencia.", "Valor de eficiencia energética de iluminación.", "Valor de eficiencia energética de inmuebles."], "a": 2, "x": ""}, {"tema": 5, "n": 8, "q": "¿Qué herramientas propone el CTE de afección directa a la energía y calidad lumínicas?", "o": ["Los pulsadores temporizados.", "Los cebadores.", "Las bombillas incandescentes.", "Los sensores automáticos de presencia."], "a": 3, "x": ""}, {"tema": 5, "n": 9, "q": "¿Qué factores geométricos influyen en la iluminación natural?", "o": ["Volumen.", "Patios interiores.", "Distancias.", "Todas son correctas."], "a": 3, "x": ""}, {"tema": 5, "n": 10, "q": "¿Qué organismo se encarga de la estandarización de criterios aplicables a la eficiencia energética?", "o": ["El Ministerio de Industria.", "AENOR.", "El Ministerio para Transición Ecológica.", "Código Normativo Regulador de Edificaciones."], "a": 1, "x": ""}, {"tema": 6, "n": 1, "q": "¿Cuál es el objetivo final de las medidas de ejecución bioclimáticas?", "o": ["Mejorar el medio ambiente.", "Reducir las emisiones de CO2.", "La mejora de las condiciones del usuario final.", "Obtener un rendimiento económico de la aplicación bioclimática."], "a": 2, "x": ""}, {"tema": 6, "n": 2, "q": "La aplicación de procesos bioclimáticos de un edificio persigue:", "o": ["Generar y garantizar por sí mismo las condiciones habitables.", "Aplicar medidas objetivas a todas las edificaciones.", "Modernizar las instalaciones de una edificación.", "Integrar, en la fase proyectual, estrategias bioclimáticas."], "a": 0, "x": ""}, {"tema": 6, "n": 3, "q": "El usuario de una edificación bioclimática debe:", "o": ["Actuar como agente real de eficiencia energética.", "Utilizar su vivienda o edificio como ejemplo de buena praxis.", "Solicitar ayudas económicas gubernamentales.", "Multiplicar el ingreso para reducir las facturas."], "a": 0, "x": ""}, {"tema": 6, "n": 4, "q": "El principio de las passive house es basa en:", "o": ["La autoproducción de energías de consumo domésticas.", "La automatización de los procesos energéticos de la vivienda.", "Convertir las viviendas en invernaderos energéticos.", "La consecución de un impacto ambiental nulo en la vivienda."], "a": 3, "x": "Deducida a partir del texto de Ideas clave. (dudosa)"}, {"tema": 6, "n": 5, "q": "Cuando hablamos del diseño de envolventes, sus criterios afectan a:", "o": ["Geometría, cromatismo y materialidad.", "Escala y edad material de la envolvente.", "Estética y visibilidad de la envolvente.", "Todas las anteriores son correctas."], "a": 0, "x": ""}, {"tema": 6, "n": 6, "q": "¿Cuáles son los procesos a los que prestar atención en envolventes?", "o": ["Infiltración, ventilación y conducción.", "Puentes térmicos, ventilación y convección.", "Convección, conducción y radiación.", "Reflexión, producción y radiación."], "a": 2, "x": ""}, {"tema": 6, "n": 7, "q": "Según el CTE, las envolventes afectan a los espacios:", "o": ["Habitables bajo cubierta.", "No habitables sobre rasante.", "No habitables bajo cubierta.", "Todas las anteriores son correctas."], "a": 3, "x": ""}, {"tema": 6, "n": 8, "q": "Los criterios de diseño de estructuras en edificaciones bioclimáticas afectan a:", "o": ["Únicamente a los elementos en contacto con el terreno.", "Cimentación, forjados, pilares y cubiertas.", "Únicamente a los elementos en contacto con el aire.", "Todas son correctas."], "a": 1, "x": ""}, {"tema": 6, "n": 9, "q": "En la selección y diseño de acabados se pretende:", "o": ["La mejor inversión en relación coste-eficiencia de los productos.", "La selección únicamente de materiales reciclados.", "Los materiales de coste enérgico nulo.", "Únicamente los que cuenten con el sello de la CEE en materia energética."], "a": 0, "x": ""}, {"tema": 6, "n": 10, "q": "¿Es la edificación bioclimática la única viable en eficiencia energética?", "o": ["Sí, y se debe abogar por la ayuda económica para estos proyectos.", "No, ya que con una inversión en equipos e instalaciones es suficiente.", "Sí, la edificación bioclimática y la prefabricación son las alternativas más efectivas.", "No, pero incide en una gran cantidad de aspectos de la edificación."], "a": 3, "x": ""}, {"tema": 7, "n": 1, "q": "¿Para qué se emplean las instalaciones de frío?", "o": ["Para evitar las condiciones de calor en verano.", "Se emplean específicamente para refrigerar los elementos constructivos.", "Para dotar de las condiciones de baja temperatura aplicables a un espacio o su uso concreto.", "No existen las instalaciones de frío, sino de climatización."], "a": 2, "x": ""}, {"tema": 7, "n": 2, "q": "¿Cuál de los siguientes conceptos no se asocia al frío industrial?", "o": ["Difusores de aire congelado.", "Equipos frigoríficos.", "Centrales de frío y equipos dispensadores.", "Sistemas de enfriamiento."], "a": 0, "x": "No aparece en la lista de Ideas clave."}, {"tema": 7, "n": 3, "q": "¿Cuál es la función principal de un transformador eléctrico?", "o": ["Transformar la energía recibida en alta tensión a baja tensión para su consumo.", "Abaratar los costes en la transformación y reducción del voltaje.", "Convertir la energía eléctrica en energía verde.", "Transformar los circuitos de recepción y almacenamiento del sistema."], "a": 0, "x": ""}, {"tema": 7, "n": 4, "q": "¿Qué criterios son importantes en la evaluación de los motores eléctricos?", "o": ["Verificación de la potencia nominal del motor.", "Comprobación del estado de mantenimiento y revisiones.", "Año de puesta en funcionamiento.", "Todas las anteriores son correctas."], "a": 3, "x": ""}, {"tema": 7, "n": 5, "q": "¿Es eficiente el uso de la extracción mecánica en el uso industrial?", "o": ["Sí, pero únicamente en los espacios configurados para uso estancial.", "No, la ventilación forzada solo se aplica a edificios residenciales.", "Sí, pero dependiendo de la localización geográfica del inmueble.", "Sí, ya que la renovación de aire viene establecida en el RITE."], "a": 3, "x": "Deducida: el RITE regula la renovación de aire. (dudosa)"}, {"tema": 7, "n": 6, "q": "En las calderas y calentadores, la eficiencia energética relaciona:", "o": ["El aporte de las energías renovables.", "La ausencia de consumo de combustibles fósiles.", "La energía primaria con el volumen de energía producida.", "La transformación de la energía secundaria."], "a": 2, "x": ""}, {"tema": 7, "n": 7, "q": "¿Por qué las calderas de vapor de agua son relevantes a nivel energético?", "o": ["Porque son las más innovadoras y actuales.", "Porque son las primeras que funcionan en caso de fallo de suministro.", "Porque sustituyen el flujo caloportador por vapor de agua, mejorando la eficiencia.", "Porque evita el consumo de combustibles fósiles."], "a": 2, "x": ""}, {"tema": 7, "n": 8, "q": "Los fluidos térmicos son componentes empleados a nivel energético:", "o": ["Para sustituir a los combustibles fósiles.", "Para mejorar el rendimiento de difusión de la energía.", "Como almacenaje y reciclaje energético.", "Solo si están formados por agua."], "a": 1, "x": ""}, {"tema": 7, "n": 9, "q": "¿A qué temperatura pueden llegar a funcionar fluidos como las sales minerales y los metales fundidos?", "o": ["Hasta los 350 °C.", "Están limitados a 100 °C.", "Entre 200 °C y 350 °C.", "Hasta 64 °K."], "a": 0, "x": "Deducida: el texto dice de 350 °C hasta 550-600 °C; ninguna opción coincide del todo. (dudosa)"}, {"tema": 7, "n": 10, "q": "Las mejoras aplicables en la eficiencia energética tienen que ver con:", "o": ["La aprobación de las conclusiones derivadas de la Cumbre del clima.", "El crecimiento de las empresas de servicios energéticos.", "La aprobación de incentivos y ayudas.", "La innovación y la investigación en este campo."], "a": 3, "x": ""}, {"tema": 8, "n": 1, "q": "¿Cómo influyen los procesos formativos en la inserción de la eficiencia energética en las empresas?", "o": ["Solo influye si se aplica a profesionales energéticos cualificados.", "Aumentan proporcionalmente el salario de los empleados al mejorar su formación.", "Mejorando el desarrollo curricular de los empleados y la aplicación de criterios energéticos válidos.", "Reducen la posibilidad de que las empresas sean multadas."], "a": 2, "x": ""}, {"tema": 8, "n": 2, "q": "Los criterios que priman en el proceso de la producción a nivel industrial son:", "o": ["Velocidad y eficiencia.", "Reducción de costes y velocidad.", "Energía primaria y coste económico.", "Durabilidad y mantenimiento."], "a": 0, "x": ""}, {"tema": 8, "n": 3, "q": "¿Qué caracteriza a los procesos unitivos en el ámbito de la maquinaria industrial?", "o": ["Están configurados para trabajar de una sola manera, obteniendo resultados eficientes.", "Solo se aplican a industrias de consumo ambiental.", "Se dan en sistemas de calefacción y refrigeración.", "Cada conjunto de procesos se realiza de manera secuencial."], "a": 0, "x": ""}, {"tema": 8, "n": 4, "q": "Los hornos industriales basan su eficiencia de funcionamiento en:", "o": ["La tipología de resistencia eléctrica que tenga.", "El tipo de energía primaria que lo alimente.", "El año de fabricación.", "La correcta estanqueidad de la cámara y el tiempo de calentamiento."], "a": 3, "x": "Deducida: cámara estanca y tiempos de calentamiento. (dudosa)"}, {"tema": 8, "n": 5, "q": "El secadero industrial encuentra su principal factor de eficiencia energética en:", "o": ["El volumen y la materialidad de su cámara de secado.", "La capacidad térmica de extracción del equipo disipador de la cámara.", "El objeto que se encuentre en el interior de la cámara.", "Ninguna de las anteriores es correcta."], "a": 1, "x": "Deducida: el secadero lleva asociada la extracción de humedad. (dudosa)"}, {"tema": 8, "n": 6, "q": "Los intercambiadores de temperatura y calor más convencionales son:", "o": ["De volumen estanco.", "De plaquetas de intercambio.", "De carcasa y tubo.", "Todas las anteriores son correctas."], "a": 2, "x": "Deducida: el texto cita carcasa y tubo, y placas. (dudosa)"}, {"tema": 8, "n": 7, "q": "Los sistemas intercambiadores de energía se componen esencialmente de:", "o": ["Sistema de transformación, dirección y volumen.", "Líquido refrigerante, materialidad y consumo.", "Líquido refrigerante, caudal y dirección.", "Todas las anteriores son correctas."], "a": 2, "x": ""}, {"tema": 8, "n": 8, "q": "Los evaporadores y condensadores basan su rendimiento energético según:", "o": ["La capacidad de almacenamiento de agua.", "El diagrama psicrométrico.", "La potencia nominal.", "El líquido refrigerante."], "a": 1, "x": ""}, {"tema": 8, "n": 9, "q": "¿Cuáles de los siguientes son tipos de evaporadores industriales?", "o": ["Todas son correctas.", "De plafón.", "De agua.", "Centrífugos."], "a": 0, "x": ""}, {"tema": 8, "n": 10, "q": "¿Qué componente determina la potencia energética de un condensador?", "o": ["El material de su carcasa.", "El tamaño que ocupa en la estancia.", "La energía primaria de alimentación.", "El serpentín."], "a": 3, "x": "Deducida: el serpentín es el elemento de intercambio del condensador. (dudosa)"}, {"tema": 9, "n": 1, "q": "El Real Decreto 56/2016 y su actualización 564/2017 realizan sobre la Directiva Europea vigente una:", "o": ["Disposición transitoria.", "Transposición.", "Anulación.", "Actualización."], "a": 1, "x": ""}, {"tema": 9, "n": 2, "q": "¿Cuál de las siguientes características empresariales sí afectan al cumplimiento del RD?", "o": ["Empresas catalogadas como PYMES.", "Empresas con capital humano igual o superior a 250 personas.", "Empresas con un volumen de negocio de cinco millones de euros.", "Todas las anteriores son correctas."], "a": 1, "x": ""}, {"tema": 9, "n": 3, "q": "¿Es la auditoría energética un proceso innovador en el mercado empresarial?", "o": ["Sí, y no solo es innovador, sino pionero a nivel europeo.", "No, pues no se considera a la energía como parte del mercado empresarial.", "Sí, y tiene carácter retroactivo en el cumplimiento de los plazos.", "No, y existen otros tipos de procesos similares en diversos campos."], "a": 3, "x": ""}, {"tema": 9, "n": 4, "q": "¿Cuáles son los agentes principales de la auditoría energética?", "o": ["El cliente y el auditor energético.", "El cliente y el departamento de administración.", "El Ministerio de Industria y el auditor energético.", "El Ministerio de Industria y el cliente."], "a": 0, "x": ""}, {"tema": 9, "n": 5, "q": "El auditor energético debe acreditar en su formación:", "o": ["El título oficial de auditor y su carné acreditativo.", "Una formación posuniversitaria con categoría de máster.", "La realización de un curso específico de auditorías energéticas, según la comunidad autónoma de ejercicio.", "Ninguna de las anteriores."], "a": 2, "x": ""}, {"tema": 9, "n": 6, "q": "¿El Real Decreto obliga a la publicación de las auditorías energéticas?", "o": ["Sí, a través de los registros autonómicos.", "No es obligatorio, pero sí aconsejable.", "Únicamente al cliente que ha solicitado la auditoría.", "Es obligatorio presentarlo en el Ministerio de Industria para su visado."], "a": 0, "x": ""}, {"tema": 9, "n": 7, "q": "¿Quién tiene la potestad de registro de auditorías energéticas según el Real Decreto 56/2016, la actualización del Real Decreto 564/2017 y la norma EN 16427?", "o": ["El cliente.", "El auditor como persona física.", "La empresa de gestión energética del cliente.", "El proveedor de servicios energéticos."], "a": 3, "x": ""}, {"tema": 9, "n": 8, "q": "En la realización de la auditoría es importante:", "o": ["Realizarla toda el mismo día.", "Publicar los resultados en formato digital.", "Contar con un equipo de medición veraz y efectivo.", "Conocer las anécdotas del cliente durante la visita."], "a": 2, "x": ""}, {"tema": 9, "n": 9, "q": "¿Cuál es el período de vigencia de una auditoría energética?", "o": ["Seis meses.", "Cuatro años.", "Un año.", "Dos años."], "a": 1, "x": ""}, {"tema": 9, "n": 10, "q": "¿Se considera la auditoría energética una herramienta de control empresarial?", "o": ["No, pero favorece la actualización del registro empresarial.", "No, solo como un documento estimativo.", "Sí, y la ausencia de esta implicará sanciones a las empresas.", "Ninguna de las anteriores."], "a": 2, "x": "Deducida: el tema la presenta como herramienta de control con registro obligatorio. (dudosa)"}, {"tema": 10, "n": 1, "q": "¿Cuáles son los objetivos finales a los que se dirigen todos los procesos energéticos?", "o": ["La medición de datos objetivos y la obtención de resultados.", "La definición de los costes de la energía.", "La creación de certificados energéticos.", "Conocer el marco político de la energía."], "a": 0, "x": ""}, {"tema": 10, "n": 2, "q": "¿Cuál es la primera fase de una auditoría energética?", "o": ["La reunión con el cliente.", "La toma de datos.", "El presupuesto económico de honorarios.", "La planificación previa y el estudio."], "a": 3, "x": "Confirmada en clase."}, {"tema": 10, "n": 3, "q": "¿Existe un contenido mínimo para auditorías energéticas?", "o": ["Sí, y deben basarse en documentos básicos y plantillas.", "No, cada auditor deberá reflejar los datos que considere oportunos en función del grado de contratación.", "Sí, al igual que un contenido máximo.", "Ninguna de las anteriores es correcta."], "a": 1, "x": "Respuesta del temario (confirmada en clase); la norma sí fija mínimos."}, {"tema": 10, "n": 4, "q": "De los elementos de afección energética, ¿cuáles son los más influyentes?", "o": ["El volumen edificatorio.", "La ocupación y el uso hora/día.", "El sistema estructural y constructivo.", "El año de construcción del inmueble."], "a": 1, "x": "Confirmada en clase."}, {"tema": 10, "n": 5, "q": "Para la elaboración y obtención de objetivos, ¿se pueden emplear sistemas informáticos?", "o": ["Sí, y los objetivos serán los únicos válidos para la auditoría.", "Sí, pero solo como herramienta de ayuda, sin validez legal.", "Sí, aunque no solo sus resultados serán considerados. La valoración técnica también se puede presentar.", "Ninguna de las anteriores."], "a": 2, "x": ""}, {"tema": 10, "n": 6, "q": "¿Qué relación debe tener el auditor con los equipos de medición técnica?", "o": ["Debe subcontratar a los profesionales de medición de datos.", "No requiere de ninguna formación en el manejo de herramientas.", "Tener los conocimientos y medios necesarios para obtener datos verídicos.", "Debe poder emplear un 40 % de la maquinaria técnica."], "a": 2, "x": ""}, {"tema": 10, "n": 7, "q": "¿Qué criterios son importantes a considerar en la auditoría energética?", "o": ["Mediciones y datos de la edificación.", "Aspectos constructivos de la edificación.", "Estudio de suministros energéticos.", "Todas las anteriores son correctas."], "a": 3, "x": ""}, {"tema": 10, "n": 8, "q": "¿De qué factores depende la correcta aplicación de las medidas de mejora?", "o": ["De la reducción de emisiones en el consumo energético.", "Del coste económico, la amortización y la vida útil de la propuesta.", "Del presupuesto facilitado por el cliente.", "De la normativa aplicable en cada caso."], "a": 1, "x": "Confirmada en clase."}, {"tema": 10, "n": 9, "q": "¿Qué factores o indicadores se emplean para conocer el estado energético actual de una edificación?", "o": ["Los absolutos y relativos.", "Los relativos y constructivos.", "Los que tienen que ver con el precio de la energía primaria.", "Todas las anteriores son correctas."], "a": 0, "x": ""}, {"tema": 10, "n": 10, "q": "El criterio de rendimiento bruto de la inversión es un factor:", "o": ["Cuantitativo.", "Porcentual.", "Numérico.", "Cualitativo."], "a": 1, "x": "Confirmada en clase."}, {"tema": 11, "n": 1, "q": "¿Tiene el auditor que manejar todo el instrumental de medición energética para una auditoría?", "o": ["Sí; si no, no se le puede considerar auditor energético.", "No al completo, pero sí debe realizar todas las mediciones.", "Sí, y acreditar el manejo de estas con certificados de calidad y formación.", "No. Es recomendable que conozcan sus metodologías de uso y la lectura de sus datos."], "a": 3, "x": "Confirmada en clase."}, {"tema": 11, "n": 2, "q": "El luxómetro es una herramienta de medición:", "o": ["Que dimensiona la potencia eléctrica de los equipos.", "Que certifica valores de iluminación superficial y verifica la VEEI.", "Que mide la temperatura y el color de la luz.", "Todas las anteriores."], "a": 1, "x": ""}, {"tema": 11, "n": 3, "q": "¿Es la termografía un campo de estudio en sí mismo?", "o": ["No, ya que funciona como parte de la auditoría energética.", "Solo en la medición de componentes no edificatorios.", "No, aunque se incorpora a las laborales de medición de eficiencia energética.", "Sí, ya que sirve para la medición de fluidos térmicos e instalaciones."], "a": 2, "x": ""}, {"tema": 11, "n": 4, "q": "¿Qué tres campos de medición son los más relevantes en el inicio de la auditoría energética?", "o": ["Iluminación, potencia eléctrica y energías renovables.", "Biocombustibles, energías renovables y precio de la energía primaria.", "Instalaciones eléctricas, de almacenamiento de combustibles e iluminación.", "Instalaciones de refrigeración, de iluminación y de consumo instantáneo."], "a": 2, "x": ""}, {"tema": 11, "n": 5, "q": "¿Deben aparecer valores de mantenimiento en la auditoría energética?", "o": ["Sí, en todas las mediciones que sean plausibles de su aplicación (equipos y sistemas).", "Solo en las instalaciones de refrigeración.", "Solo en las instalaciones de eficiencia energética.", "Ninguna de las anteriores es correcta."], "a": 0, "x": ""}, {"tema": 11, "n": 6, "q": "En el estudio de la demanda de calefacción:", "o": ["Dependen de los equipos de medición y la climatología.", "Se ceñirán a los valores aportados por el RITE y el CTE.", "Se validarán con la normativa europea en vigor.", "Todas las anteriores son correctas."], "a": 1, "x": "Deducida: la calidad se valora conforme a RITE (y CTE). (dudosa)"}, {"tema": 11, "n": 7, "q": "¿Por qué se deben incorporar los costes de los suministros combustibles?", "o": ["Para prever la modificación del mercado energético en base a las propuestas.", "Para dimensionar las instalaciones en función de las emisiones calculadas.", "Como herramienta de control de emisiones en el interior de los edificios.", "Para garantizar la instalación de sistemas de energías renovables."], "a": 0, "x": "Deducida. (dudosa)"}, {"tema": 11, "n": 8, "q": "De todos los componentes energéticos a valorar en la auditoría, ¿cuál es el más importante?", "o": ["La energía eléctrica.", "Los de mayor consumo.", "Todas por igual.", "Las de los sistemas de mayor gasto energético."], "a": 2, "x": "Deducida: todas deben reflejarse en la auditoría. (dudosa)"}, {"tema": 11, "n": 9, "q": "¿A qué nos referimos cuándo se habla de las preguntas de la auditoría?", "o": ["Al diálogo entre el cliente y el auditor durante la toma de datos.", "A las soluciones aportadas por el auditor para mejorar la eficiencia energética.", "A los puntos clave que se deben analizar en toda autoría energética.", "Todas las anteriores son correctas."], "a": 2, "x": "Deducida: son los puntos clave que se convierten en medidas. (dudosa)"}, {"tema": 11, "n": 10, "q": "¿Qué importancia tienen los otros equipamientos a la hora de realizar la auditoría?", "o": ["La parte proporcional en función de la tipología y consumo de los equipos instalados.", "Depende de la cuantía de aparatos.", "Suponen la resolución positiva o negativa de la auditoría.", "Pueden ignorarse sin problema."], "a": 0, "x": ""}, {"tema": 12, "n": 1, "q": "A nivel de estudio energético, los equipos de alumbrado público destacan por:", "o": ["La originalidad de sus diseños.", "La extensión geográfica de su distribución.", "Su consumo no se mide igual que otras instalaciones.", "Solo existe un tipo de alumbrado público."], "a": 1, "x": ""}, {"tema": 12, "n": 2, "q": "¿Cuáles son los dos grandes grupos de luminarias?", "o": ["De halogenuros y LED.", "De energía solar y energía eólica.", "Funcionales y ambientales.", "Todas las anteriores son correctas."], "a": 2, "x": ""}, {"tema": 12, "n": 3, "q": "¿Qué criterios se han de seguir en el diseño de un sistema de alumbrado público?", "o": ["Superficie de instalación, dotación y consumo.", "Estética, ubicación y cromatismo.", "Períodos de encendido y coste energético.", "Tipo de bombilla, tamaño de bombilla y duración de la bombilla."], "a": 1, "x": ""}, {"tema": 12, "n": 4, "q": "¿Sobre cuál de los siguientes elementos interviene la auditoría?", "o": ["Fuente de luz, luminaria y equipo auxiliar.", "Solo la fuente de luz.", "Solo el equipo auxiliar.", "Depende del tipo de luminaria auditada."], "a": 0, "x": ""}, {"tema": 12, "n": 5, "q": "¿Para qué se emplea un balasto electrónico?", "o": ["Es un elemento obligatorio en las luminarias de tráfico.", "Para controlar el color de la luz.", "Para reducir el consumo energético por unidad de tiempo.", "Para regular el paso de la corriente en un elemento de sistema."], "a": 3, "x": ""}, {"tema": 12, "n": 6, "q": "¿Qué sistemas se pueden encontrar en una luminaria?", "o": ["Sistema difusor.", "Sistema reflector.", "A y B son correctas.", "Sistema de almacenaje."], "a": 2, "x": ""}, {"tema": 12, "n": 7, "q": "¿Por qué es importante el mantenimiento y la gestión de estos equipos?", "o": ["Por razones de extensión, seguridad y eficiencia del gasto.", "Para evitar su sustitución periódica.", "No requieren de un mantenimiento especial.", "Para conseguir igualar el mayor número de luminarias en un ámbito."], "a": 0, "x": ""}, {"tema": 12, "n": 8, "q": "¿Las auditorías de estos equipos son diferentes a las de edificación?", "o": ["Son radicalmente distintas.", "Mantienen la misma estructura de datos.", "Son exactamente iguales.", "Todas las anteriores son correctas."], "a": 1, "x": ""}, {"tema": 12, "n": 9, "q": "En el resultado final de la auditoría se debe:", "o": ["Presentar un catálogo de luminarias para su sustitución.", "Identificar el coste por luminaria en un año.", "Indicar el período de amortización del sistema auditado.", "Relacionar el sistema auditado con la actividad realizada."], "a": 3, "x": "Deducida: el temario pide relacionar el consumo con la actividad de cada sistema. (dudosa)"}, {"tema": 12, "n": 10, "q": "El nivel de iluminación relaciona:", "o": ["El coste energético por unidad de tiempo.", "La cantidad de luces por metro cuadrado en horario nocturno.", "El ámbito de afección del foco lumínico.", "La superficie por iluminar y el rendimiento del equipo."], "a": 3, "x": ""}, {"tema": 13, "n": 1, "q": "¿Qué porcentaje de emisiones representa en la actualidad el sector del transporte y la movilidad en la Unión Europea?", "o": ["El 35 %.", "El 20 %.", "El 50 %.", "El 25 %."], "a": 3, "x": ""}, {"tema": 13, "n": 2, "q": "¿Cuál de las siguientes estrategias ofrece ventajas significativas en la optimización del uso racional de la movilidad y el transporte?", "o": ["La movilidad compartida.", "La movilidad subarrendada.", "La movilidad verde.", "La movilidad con vehículos con captación solar."], "a": 0, "x": ""}, {"tema": 13, "n": 3, "q": "¿Cómo podríamos definir, de manera sencilla, el concepto de conducción eficiente?", "o": ["Es un tipo de conducción que solo se puede aplicar a vehículos automáticos.", "Es la que llevan a cabo aquellos transportistas profesionales con más de diez años de experiencia.", "Se trata de una metodología de conducción, aplicable a vehículos de transporte por carretera.", "Todas las opciones son correctas."], "a": 2, "x": ""}, {"tema": 13, "n": 4, "q": "¿Qué factores de la conducción apoyan a una conducción eficiente?", "o": ["El uso de una velocidad coherente y estable.", "Garantizar el estado de mantenimiento del vehículo.", "Optimizar los niveles de carga y el equipaje", "Todas las opciones son correctas"], "a": 3, "x": ""}, {"tema": 13, "n": 5, "q": "¿Qué diferencia existe entre el etiquetado energético de vehículos, y el etiquetado de emisiones ambientales?", "o": ["Uso del aire acondicionado", "Llevar las ventanillas bajadas", "La carga y el equipaje", "Mantenimiento del vehículo y antigüedad."], "a": 1, "x": "El enunciado está repetido por error en el material; por las opciones, la mala práctica es llevar las ventanillas bajadas. (dudosa)"}, {"tema": 13, "n": 6, "q": "¿Qué diferencia existe entre el etiquetado energético de vehículos, y el etiquetado de emisiones ambientales?", "o": ["La etiqueta energética refleja los niveles de consumo energético por unidad de potencia del motor.", "La etiqueta ambiental recoge el valor de las emisiones de CO2.", "Las dos respuestas son correctas.", "Ninguna respuesta es correcta."], "a": 3, "x": "Deducida: la etiqueta IDAE recoge consumo y CO₂; la de la DGT, norma Euro, combustible y año. Ninguna opción lo dice bien. (dudosa)"}, {"tema": 13, "n": 7, "q": "¿Es la movilidad eléctrica una realidad para el sector del transporte logístico?", "o": ["Sí, con visos a conseguir resultados muy prometedores a corto plazo.", "Sí, pero faltan todavía varias décadas para conseguir resultados eficientes.", "No, la movilidad eléctrica solo es aplicable al transporte individual.", "No, las mercancías no pueden transportarse mediante vehículos eléctricos por ley."], "a": 0, "x": ""}, {"tema": 13, "n": 8, "q": "¿Qué caracteriza particularmente a los vehículos híbridos enchufables?", "o": ["Su tiempo de recarga inferior a sesenta minutos.", "Tienen su potencia limitada a 25 kW.", "El tipo de conexión y las características de su motor de apoyo.", "Son vehículos solo para dos ocupantes."], "a": 2, "x": "Deducida. (dudosa)"}, {"tema": 13, "n": 9, "q": "¿Por qué el gas natural se considera la única solución viable para el cumplimiento de los objetivos de reducción de consumo energético?", "o": ["Por el reducido valor de su precio unitario.", "Porque se puede vincular a las energías renovables.", "Porque el gas natural no genera residuos ambientales.", "Por sus parámetros de reducción determinados."], "a": 3, "x": "Deducida: el texto la llama la única tecnología capaz de cumplir el objetivo de reducción de la OMI. (dudosa)"}, {"tema": 13, "n": 10, "q": "¿En qué disciplinas la aplicación del gas natural es efectiva?", "o": ["Todas las opciones son correctas", "Movilidad por carretera", "Movilidad ferroviaria", "Movilidad marítima"], "a": 0, "x": ""}, {"tema": 13, "n": 11, "q": "¿Para qué sirve un plan de movilidad sostenible?", "o": ["Para eliminar el transporte de vehículos de combustión.", "Para mejorar las condiciones de todo tipo de movilidad, vinculados a parámetros de sostenibilidad.", "Para incentivar la inversión en movilidad eléctrica.", "Para incrementar el número de puestos de recarga eléctrica para vehículos, alimentados con energías renovables."], "a": 1, "x": ""}, {"tema": 14, "n": 1, "q": "¿Cómo ayudaríamos a garantizar un ahorro energético en el sector servicios?", "o": ["Garantizando una estrategia de mejora continua y de reducción de costes, entre los que se encuentra la energía.", "Garantizando que las empresas que más gastan lo implanten, las pequeñas gastan poco, no sería necesaria.", "Implementando un conjunto de ayudas económicas y subvenciones.", "Ninguna de las opciones es correcta."], "a": 0, "x": ""}, {"tema": 14, "n": 2, "q": "¿Cómo podemos garantizar la eficiencia teniendo en cuenta la iluminación?", "o": ["A través de la modificación de todos los tipos de iluminación con luminarias LED.", "Por medio de la instalación de balastos electrónicos.", "Mediante el empleo de equipos eficientes, unido al uso de sistemas de regulación y control adecuados a las necesidades del local a iluminar.", "No se puede garantizar la eficiencia con la iluminación ya que representa una parte muy pequeña del consumo."], "a": 2, "x": ""}, {"tema": 14, "n": 3, "q": "¿Cuáles son las principales aplicaciones de los sistemas de monitorización energética?", "o": ["Supervisión y control de toda la instalación.", "Registro de datos estadísticos.", "Posibilidad de actuar con rapidez e incluso a distancia.", "Todas las anteriores son correctas."], "a": 3, "x": ""}, {"tema": 14, "n": 4, "q": "¿Cuándo es de obligado cumplimiento la verificación e inspección de la instalación eléctrica, por un organismo autorizado?", "o": ["Instalaciones industriales que precisen proyecto con una potencia instalada superior a 100kW.", "Piscinas con potencia instalada superior a 10 kW.", "Locales con riesgo de incendio o explosión, excepto garajes con una capacidad inferior a veinticinco plazas.", "Todas las opciones son correctas"], "a": 3, "x": ""}, {"tema": 14, "n": 5, "q": "¿Qué tipo de equipamiento energético es un SAI?", "o": ["Equipo de superposición de alimentación intermitente.", "Sistema de alimentación Ininterrumpida.", "Subsistema de Aplicación Inmunoeléctrica.", "Secuencia de Aproximación a la Implementación eléctrica."], "a": 1, "x": ""}, {"tema": 14, "n": 6, "q": "¿Son los grupos electrógenos un paradigma de eficiencia en el consumo sostenible?", "o": ["Sí, de hecho, son los únicos componentes que funcionan con energía 100 % limpia.", "Sí, son los equipos más eficientes, aunque presentan un alto coste económico.", "No, ya que en esencia siguen dependiendo de un elemento de producción basado en el consumo de combustibles fósiles.", "No, ninguna de las opciones planteadas es correcta."], "a": 2, "x": ""}, {"tema": 14, "n": 7, "q": "¿Cómo puede un sistema de alumbrado en una edificación terciaria reducir sus consumos?", "o": ["A través un equilibrio entre los parámetros de confort y de uso racional de la energía.", "Implementado un suministro 100 % proveniente de EERR.", "A través de la inteligencia artificial programada.", "Mediante el cambio del sistema a luminarias LED."], "a": 0, "x": ""}, {"tema": 14, "n": 8, "q": "El consumo de energía final en el sector del transporte en España está:", "o": ["Por debajo de los niveles europeos.", "En los mismos niveles que en la UE.", "Ninguna de las opciones es correcta.", "Por encima de los niveles europeos."], "a": 3, "x": "Deducida: la figura del material no se conserva. (dudosa)"}, {"tema": 14, "n": 9, "q": "¿Por qué consideramos el ámbito de la climatización fundamental para alcanzar valores de reducción en el consumo energético?", "o": ["Por su definición, basada en aspectos económicos.", "Por su definición, basada en las condiciones de confort.", "Por su definición, basada en la viabilidad de integración de energías renovables.", "Por su definición, ya que es el factor de mayor peso en el consumo energético de una edificación."], "a": 1, "x": "Deducida: el texto la define por el confort. (dudosa)"}, {"tema": 14, "n": 10, "q": "¿Por qué los sistemas de control y regulación son importantes en las instalaciones de ventilación de las edificaciones?", "o": ["Por la implicación que conlleva la variación en el coste de consumo.", "Porque la ventilación es la genera las condiciones de salubridad del aire interior.", "Porque la ventilación es imposible de parametrizar, y por tanto solo se puede utilizar con estos sistemas.", "La premisa es incorrecta, la ventilación no se debe controlar ni regular."], "a": 0, "x": "Deducida: +1 °C de consigna sube el consumo un 5-7 %. (dudosa)"}]</script>
 <script>
 (function(){
 "use strict";
