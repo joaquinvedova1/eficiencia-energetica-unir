@@ -257,7 +257,7 @@ mark{background:var(--yellow);color:inherit;border-radius:4px;padding:0 2px}
 </div>
 <div class="app">
 <aside id="side" aria-label="Índice">
-  <div class="brand"><div class="logo">EE</div><div><h1>Eficiencia Energética</h1><small>Edificación, Industria, Transporte y Servicios · UNIR</small><small class="ver" title="Versión del apunte">v0.1 · 13/12/2026</small></div></div>
+  <div class="brand"><div class="logo">EE</div><div><h1>Eficiencia Energética</h1><small>Edificación, Industria, Transporte y Servicios · UNIR</small><small class="ver" title="Versión del apunte">v0.2 · 13/12/2026</small></div></div>
   <div class="searchbox"><span>🔎</span><input id="search" type="search" autocomplete="off" placeholder="Buscar concepto, norma, tema, TP…" aria-label="Buscar en el apunte"></div>
   <div class="progressbox"><b>Progreso</b><div class="bar"><span id="progbar"></span></div><div class="mini" id="progtext">0/14 temas vistos · 0 %</div></div>
   <div class="side-title">Estudio</div>
@@ -667,6 +667,575 @@ mark{background:var(--yellow);color:inherit;border-radius:4px;padding:0 2px}
   </ul>
 </section>
 
+<section class="tema" id="t3" data-tema="t3" data-name="T3 · Diseño energético">
+  <p class="eyebrow">Bloque 2 · Edificación</p>
+  <h2>Tema 3 · El diseño energético</h2>
+  <p class="srcline">Fuentes: Ideas clave del Tema 3 (con test) · Clase del Tema 3 (transcripción) · Caso práctico de clase (planta alimentaria, «un día como auditor»)</p>
+  <label class="studied"><input type="checkbox" class="estudiado" data-tema="t3"> Marcar como estudiado</label>
+
+  <div class="objetivo"><strong>Objetivo del tema</strong>Entender la relación <b>consumo = demanda / rendimiento</b> y lo que se desprende de ella: para consumir menos hay que pedir menos energía (demanda) o producirla mejor (rendimiento). Conocer las medidas pasivas para calefacción, refrigeración e iluminación, el benchmarking (UNE-EN 16231) y el camino hacia el edificio de energía cero.</div>
+
+  <p class="mapa-label">Mapa rápido</p>
+  <div class="mapa"><b>MEDIR</b> (energía · coste · emisiones) → <b>DIRECCIÓN REVISA</b> (SGE) → <b>CONSUMO = DEMANDA / η</b> → <b>PASIVAS</b> (sol, protecciones, ventilación, free cooling, luz natural) → <b>COMPARAR</b> (benchmarking UNE-EN 16231) → <b>5 CRITERIOS DE DISEÑO</b> → <b>ENERGÍA CERO</b> (minimizar demanda → maximizar producción → balance anual)</div>
+
+  <h3 id="t3-balance">1. El balance energético: qué se mide antes de decidir</h3>
+  <p>Un <b>sistema de gestión energética (SGE)</b> lo impulsa la <b>alta dirección</b> (a diferencia de la auditoría) y obliga a revisar decisiones en el tiempo. Para decidir, la dirección necesita <b>tres valores</b>:</p>
+  <ul>
+    <li><b>Medición temporal del consumo:</b> kWh netos, de la facturación, en períodos cortos o largos y relacionados con los procesos.</li>
+    <li><b>Evaluación económica:</b> evolución del precio de la energía, seguida a diario o semanalmente.</li>
+    <li><b>Índice de emisiones (huella):</b> t CO₂ a partir de la energía consumida.</li>
+  </ul>
+  <p>Con eso se produce la <b>revisión por la dirección</b>: valida datos → aprueba plazos, equipos y personas → propone cambios → resultados medibles.</p>
+  <div class="ej"><p>En el caso de clase la dirección pregunta exactamente eso: ¿cuánto consumimos? <b>2.310.000 kWh</b>; ¿cuánto cuesta? <b>308.700 €</b>; ¿cuánto emitimos? <b>571 t CO₂</b>. <span class="tag e">Ejemplo de clase</span></p></div>
+
+  <h3 id="t3-consumo">2. Demanda, rendimiento y consumo</h3>
+  <div class="f">Consumo = Demanda / Rendimiento<small>Demanda: la energía que el edificio necesita para sus funciones. Rendimiento: relación entre lo que produce el equipo y lo que consume. Ningún sistema tiene rendimiento perfecto.</small></div>
+  <p><b>Dos formas de bajar el consumo:</b></p>
+  <ol>
+    <li><b>Reducir la demanda</b> (y con ella el consumo).</li>
+    <li><b>Aumentar el rendimiento</b> de los sistemas.</li>
+  </ol>
+  <p>El temario dice que, como subir rendimientos es difícil, <b>lo más adecuado es reducir primero la demanda</b>.</p>
+  <div class="ej"><p>Las cámaras frigoríficas del caso necesitan 2.646.000 kWh de frío al año. Con una central de COP 2,8 consumen 2.646.000 / 2,8 = <b>945.000 kWh</b> eléctricos. Si se sube el COP a 3,5: 756.000 kWh → ahorro de <b>189.000 kWh/año</b>. <span class="tag e">Ejemplo de clase</span></p></div>
+  <p>Demandas principales a cubrir: <b>térmica</b> (ACS, calefacción, refrigeración), <b>luminosa</b> y <b>eléctrica</b>. Se cubren con energía eléctrica o térmica, que viene de una energía primaria (fósil, nuclear o renovable).</p>
+  <div class="ojo"><p>Test: los factores que se relacionan en el consumo son <b>la demanda y el rendimiento</b>. La energía predominante en las instalaciones es la <b>energía primaria</b>.</p></div>
+
+  <h3 id="t3-calor">3. Medidas pasivas para la calefacción</h3>
+  <p>La idea: que el <b>sol</b> (gratis y sostenido) entre lo más posible y que no se pierda. Fachadas al <b>sur</b>.</p>
+  <ul>
+    <li><b>Captación directa:</b> el sol entra por el vidrio y calienta las superficies interiores. El vidrio deja pasar ~<b>80 %</b> y refleja ~<b>20 %</b>; lo que entra se reemite con onda larga y el vidrio ya no lo deja salir (efecto invernadero). Hay que equilibrar ganancia y pérdidas, y evitar el sobrecalentamiento en verano.</li>
+    <li><b>Captación indirecta:</b> un elemento intermedio almacena el calor y lo devuelve cuando no hay sol (muros oscuros, vidrios bajo emisivos, invernaderos adosados).</li>
+  </ul>
+  <p>La radiación solar no depende de la temperatura exterior: en un día frío y soleado el vidrio capta igual.</p>
+
+  <h3 id="t3-frio">4. Medidas pasivas para la refrigeración</h3>
+  <p>Objetivo: reducir el exceso de radiación y aprovechar la ventilación.</p>
+  <div class="tblw"><table>
+    <tr><th>Medida</th><th>Cómo se aplica</th></tr>
+    <tr><td><b>Protecciones horizontales</b> (voladizos, pérgolas)</td><td>Fachadas <b>sur</b></td></tr>
+    <tr><td><b>Protecciones verticales</b> (lamas)</td><td>Fachadas <b>este y oeste</b> (sol bajo)</td></tr>
+    <tr><td>Protecciones móviles (toldos, lonas)</td><td>Automatizadas, despliegue rápido</td></tr>
+    <tr><td><b>Vegetación caduca</b></td><td>Sombra en verano, sol en invierno</td></tr>
+  </table></div>
+  <p><b>Ventilación:</b></p>
+  <ul>
+    <li><b>Simple:</b> huecos en una sola fachada. Sin corriente pasante, la menos eficiente: mejor varios huecos chicos que uno grande.</li>
+    <li><b>Cruzada:</b> huecos en fachadas opuestas, genera corriente pasante. La más convencional y la mejor ayuda para la demanda de frío.</li>
+    <li><b>Mecánica:</b> para zonas sin ventilación natural o con aire viciado (aseos, almacenes, salas de instalaciones).</li>
+  </ul>
+  <p>Las <b>infiltraciones</b> aparecen donde se juntan materiales con transmitancias muy distintas: ahí nacen puentes térmicos y condensaciones.</p>
+  <p class="def"><b>Enfriamiento gratuito (free cooling):</b> usar aire exterior fresco para enfriar, comparando entalpías y abriendo compuertas. El <b>RITE lo exige</b> en sistemas de refrigeración que funcionan <b>más de 1.000 h/año</b>.</p>
+  <div class="ojo"><p>Free cooling → obligatorio por RITE <b>&gt; 1.000 h/año</b>. Protecciones: <b>horizontal al sur, vertical al este-oeste</b>. Mejor ventilación para el frío: <b>cruzada</b>.</p></div>
+
+  <h3 id="t3-luz">5. Iluminación: natural primero, LED después</h3>
+  <p>Desde el CTE, el proyectista tiene que maximizar la <b>luz natural</b> (profundidad de estancias, tamaño de ventanas, acabados claros, orientación). La artificial la regula el CTE HE3.</p>
+  <p class="def"><b>VEE (Valor de Eficiencia Energética de la instalación):</b> vatios por m² por cada 100 lux (W/m²·100 lx). Cuanto más bajo, más eficiente.</p>
+  <p>Un sistema de iluminación tiene <b>cuatro piezas</b>: fuente de luz (lámpara), equipo auxiliar (balasto), luminaria y sistema de regulación y control (sensores de presencia, regulación por luz natural).</p>
+  <div class="ej"><p>Planta del caso: 18 W/m² frente a 10 W/m² del sector. (18 − 10) × 5.000 m² × 4.000 h / 1.000 = <b>160.000 kWh/año</b> de ahorro. Bonus: menos luz en las cámaras = menos calor que enfriar. <span class="tag e">Ejemplo de clase</span></p></div>
+  <div class="regla"><p>La eficiencia nunca puede romper la habitabilidad. El temario lo dice claro: <b>lo energético es secundario a la funcionalidad del edificio</b>. Un edificio A que no sirve para lo que se hizo es un mal diseño.</p></div>
+
+  <h3 id="t3-bench">6. Comparar para decidir: benchmarking (UNE-EN 16231)</h3>
+  <p class="def"><b>Benchmarking energético:</b> estudio comparativo de eficiencia entre empresas del <b>mismo sector, actividad e instalaciones</b>. Lo regula la <b>UNE-EN 16231:2013</b>.</p>
+  <p><b>Fases:</b> propósito y planificación → recogida y verificación de datos → análisis y resultados → informe → seguimiento y acciones (opcional, solo si los resultados lo piden).</p>
+  <p>La <b>certificación</b> da los datos comparables; la <b>auditoría</b> pormenoriza. Dos plantas con la misma letra pueden necesitar auditorías completamente distintas (una falla por la envolvente, otra por el mantenimiento).</p>
+  <p>Lo económico es lo más <b>volátil</b>: el precio de la energía primaria cambia con subastas diarias y crisis. Cambiar de energía primaria es la decisión más difícil porque se calcula la amortización con <b>precios previstos</b>, no actuales.</p>
+  <div class="ej"><p>Planta frente al sector: electricidad 450 vs 320 kWh/t (+41 %), térmica 60 vs 45 kWh/t (+33 %), COP 2,8 vs 3,5 (−20 %), iluminación 18 vs 10 W/m² (+80 %). Peor en los cuatro: hay margen. <span class="tag e">Ejemplo de clase</span></p></div>
+
+  <h3 id="t3-criterios">7. Los cinco criterios de diseño energético</h3>
+  <ol class="metodo">
+    <li><b>Estudio climático de la ubicación:</b> temperaturas, recorrido del sol, humedad, lluvias, orientación.</li>
+    <li><b>Distribución de los programas interiores:</b> qué va dónde según orientación, volumen y ocupación.</li>
+    <li><b>Estrategias pasivas:</b> espesores, materiales, ventilación, edificios pasantes, huecos.</li>
+    <li><b>Instalaciones:</b> caudales y consumos, empezando por ventilación y climatización.</li>
+    <li><b>Energías alternativas</b> (renovables) que cubran lo que queda.</li>
+  </ol>
+  <p>Factores que pesan en la demanda: <b>orientación</b> (favorecer el sur, evitar exceso de este y oeste), <b>factor de forma</b> (volumen compacto, sin recovecos) y <b>composición material y de huecos</b> (el punto más frágil).</p>
+  <div class="ojo"><p>Test: el «tiempo de construcción» <b>no</b> es un criterio de diseño energético. Y no todas las orientaciones aportan lo mismo: <b>cada fachada cambia en verano e invierno</b>.</p></div>
+
+  <h3 id="t3-cero">8. Hacia el edificio de energía cero</h3>
+  <p class="def"><b>Edificio de energía cero:</b> aquel cuya demanda anual queda <b>totalmente cubierta</b> por generadores ubicados en el propio edificio.</p>
+  <ol>
+    <li><b>Minimizar la demanda</b> (siempre primero; no significa austeridad).</li>
+    <li><b>Maximizar la producción</b> renovable: solar térmica y fotovoltaica, baterías, geotermia.</li>
+    <li><b>Acreditación Net Zero:</b> balance de <b>12 meses</b> en equilibrio entre demanda y producción.</li>
+  </ol>
+  <h4>Renovables más aplicables a la construcción</h4>
+  <div class="tblw"><table>
+    <tr><th>Tecnología</th><th>Por qué</th></tr>
+    <tr><td><b>Geotermia</b> (tierra-aire o tierra-agua)</td><td>De las más usadas y eficientes; climatización por aire y suelo radiante; estable y duradera</td></tr>
+    <tr><td><b>Calderas de condensación y de pellets</b></td><td>Combustible reciclado, menos residuos, buen precio</td></tr>
+    <tr><td><b>Minieólica</b></td><td>Ventilación de bajo consumo, radiadores mixtos</td></tr>
+    <tr><td><b>Solar fotovoltaica</b></td><td>Cubiertas y fachadas; electricidad y climatización</td></tr>
+  </table></div>
+
+  <h3 id="t3-caso">9. Caso de clase: un día como auditor en una planta alimentaria</h3>
+  <p><span class="tag e">Ejemplo de clase</span> Planta de 5.000 m², cámaras que no paran nunca, 2,1 GWh de electricidad + 210 MWh de gas al año, 308 k€ de factura. Restricción: <b>la cadena de frío no se toca</b>. La dirección pregunta: ¿por dónde empezamos?</p>
+  <ol class="metodo">
+    <li><b>Reunión:</b> energía, coste y emisiones (coste = 2,1 GWh × 0,14 €/kWh + 210 MWh × 0,07 €/kWh; CO₂ = kWh × factor / 1.000).</li>
+    <li><b>Recorrido:</b> kWh = potencia × horas × factor de carga por equipo; la suma tiene que cerrar a <b>menos del 5 %</b> de la factura. Resultado: refrigeración 44 %, proceso 21 %, iluminación 17 %.</li>
+    <li><b>Foco (ISO 50001):</b> usos significativos = ≥ 10 % de la energía o dentro del 80 % acumulado. Cinco usos concentran el <b>86 %</b>.</li>
+    <li><b>Comparación</b> con el sector (UNE-EN 16231): peor en los cuatro indicadores.</li>
+    <li><b>Propuestas</b> en orden: clima → distribución → pasivas → instalaciones → renovables. Frío (COP y cerrar cámaras), luz (LED + sensores), calor (recuperar el calor de los condensadores para ACS: 45 % del gas), motores IE3/IE4 y variadores.</li>
+    <li><b>Comité:</b> 9 medidas, 415.500 € de inversión, 140.500 €/año de ahorro, retorno de <b>3 años</b>. Si solo aprueban 150.000 €, se eligen medidas por amortización o VAN, sobre usos significativos y sin tocar la cadena de frío.</li>
+    <li><b>Futuro:</b> −27 % de compra con eficiencia, −45 % sumando 300 kWp de fotovoltaica. Para cubrir toda la electricidad harían falta ~1.050 kWp.</li>
+  </ol>
+  <div class="regla"><p>El orden de una auditoría: <b>medir → saber dónde se va la energía → elegir los usos significativos → comparar → proponer (primero pedir menos, después producir mejor, al final producir propio) → priorizar por retorno</b>. Cada medida se cierra con ahorro, inversión y amortización.</p></div>
+  <div class="disc"><p>Las cifras del caso (COP 2,8, 0,14 €/kWh, 450 kWh/t…) son datos de un ejemplo de clase, no del temario. Lo que hay que llevarse es el método.</p></div>
+
+  <h3 class="rep" id="t3-preg">¿Qué debería saber responder?</h3>
+  <ol class="qs">
+    <li>¿Qué relación hay entre demanda, rendimiento y consumo?</li>
+    <li>¿Cuáles son las dos formas de reducir el consumo y cuál prioriza el temario?</li>
+    <li>¿Qué tres datos necesita la dirección para revisar un SGE?</li>
+    <li>¿Qué diferencia hay entre captación solar directa e indirecta?</li>
+    <li>¿Qué protección solar va en cada orientación?</li>
+    <li>¿Cuál es la mejor ventilación para reducir la demanda de frío y por qué?</li>
+    <li>¿Cuándo obliga el RITE a instalar free cooling?</li>
+    <li>¿Qué mide el VEE?</li>
+    <li>¿Qué norma regula el benchmarking y con quién se compara?</li>
+    <li>¿Cuáles son los cinco criterios básicos de diseño energético?</li>
+    <li>¿Qué es un edificio de energía cero y cuáles son sus tres pasos?</li>
+    <li>En una auditoría, ¿qué es un uso significativo?</li>
+  </ol>
+  <details><summary>Ver respuestas</summary><div class="in"><ol class="ans">
+    <li><b>Consumo = demanda / rendimiento.</b></li>
+    <li>Reducir la <b>demanda</b> o aumentar el <b>rendimiento</b>. Prioriza <b>reducir la demanda</b>, porque subir rendimientos es más difícil.</li>
+    <li><b>Consumo</b> (kWh), <b>coste</b> económico y <b>emisiones</b> (t CO₂).</li>
+    <li>Directa: el sol entra por el vidrio y calienta el interior. Indirecta: un elemento intermedio acumula el calor y lo cede después.</li>
+    <li><b>Horizontal al sur</b>, <b>vertical al este y oeste</b>.</li>
+    <li>La <b>cruzada</b>: huecos en fachadas opuestas que generan corriente pasante.</li>
+    <li>En sistemas de refrigeración que funcionan <b>más de 1.000 h/año</b>.</li>
+    <li>La eficiencia de la iluminación: <b>W/m² por cada 100 lux</b>.</li>
+    <li>La <b>UNE-EN 16231</b>; con empresas del <b>mismo sector, actividad e instalaciones</b>.</li>
+    <li>Estudio climático, distribución interior, estrategias pasivas, instalaciones y renovables.</li>
+    <li>El que cubre toda su demanda anual con generación propia. Minimizar demanda → maximizar producción → balance de 12 meses (Net Zero).</li>
+    <li>Un uso con consumo elevado (≥ 10 % o dentro del 80 % acumulado) o con gran potencial de mejora (ISO 50001).</li>
+  </ol></div></details>
+
+  <h3 class="rep" id="t3-check">✅ Si mañana rindiera, debería recordar…</h3>
+  <ul class="check">
+    <li>Consumo = demanda / rendimiento.</li>
+    <li>Primero bajar la demanda, después subir el rendimiento.</li>
+    <li>La dirección decide con consumo, coste y emisiones.</li>
+    <li>Vidrio: ~80 % pasa, ~20 % se refleja.</li>
+    <li>Protección horizontal al sur, vertical al este-oeste; vegetación caduca.</li>
+    <li>Ventilación cruzada &gt; simple; mecánica donde no llega la natural.</li>
+    <li>Free cooling obligatorio (RITE) &gt; 1.000 h/año.</li>
+    <li>VEE = W/m² por cada 100 lux; 4 piezas de la iluminación.</li>
+    <li>Benchmarking: UNE-EN 16231, mismo sector.</li>
+    <li>5 criterios: clima, distribución, pasivas, instalaciones, renovables.</li>
+    <li>Energía cero: minimizar demanda → maximizar producción → balance anual.</li>
+    <li>Lo energético nunca por encima de la funcionalidad.</li>
+    <li>Toda medida se cierra con ahorro, inversión y amortización.</li>
+  </ul>
+</section>
+
+<section class="tema" id="t4" data-tema="t4" data-name="T4 · Empresas de servicios energéticos">
+  <p class="eyebrow">Bloque 2 · Edificación</p>
+  <h2>Tema 4 · Las empresas de servicios energéticos</h2>
+  <p class="srcline">Fuentes: Ideas clave del Tema 4 (con test) · Caso práctico de clase (elegir una ESE para un centro comercial) · Anexo de información complementaria (guías ESE, no desarrollado)</p>
+  <label class="studied"><input type="checkbox" class="estudiado" data-tema="t4"> Marcar como estudiado</label>
+
+  <div class="objetivo"><strong>Objetivo del tema</strong>Distinguir los tres tipos de empresa del sector (EMISE, ESE y EEE), entender cómo trabaja una ESE (cobra por resultados y asume el riesgo), conocer los tres contratos (ahorros garantizados, compartidos y gestión de energía) y saber que la deontología gira en torno al cliente.</div>
+
+  <p class="mapa-label">Mapa rápido</p>
+  <div class="mapa"><b>4 ÁMBITOS</b> (rehabilitación · análisis · investigación · instalación) → <b>EMISE</b> mantiene → <b>ESE</b> financia, ejecuta y cobra por ahorro (RD 56/2016) → <b>EEE</b> califica, audita y verifica → <b>CONTRATOS</b> (garantizados · compartidos · gestión) → <b>DEONTOLOGÍA</b> = el cliente en el centro</div>
+
+  <h3 id="t4-tipos">1. Quién es quién en el sector</h3>
+  <p>La eficiencia creó un sector económico grande y algo desordenado. El temario le reconoce <b>cuatro ámbitos</b>: <b>rehabilitación, análisis, investigación e instalación</b>. Dentro de instalación y mantenimiento hay tres tipos de empresa:</p>
+  <div class="tblw"><table>
+    <tr><th>Empresa</th><th>Qué hace</th><th>Frase para recordar</th></tr>
+    <tr><td><b>EMISE</b> · Empresa de Mantenimiento Integral y Servicios Energéticos</td><td>Mantiene las instalaciones antes y después de los fallos, y forma al usuario</td><td>«Revisa la enfriadora y enseña a usarla»</td></tr>
+    <tr><td><b>ESE</b> · Empresa de Servicios Energéticos</td><td>Financia, ejecuta y gestiona mejoras con contratos de rendimiento</td><td>«Pone la plata y cobra del ahorro»</td></tr>
+    <tr><td><b>EEE</b> · Empresa de Eficiencia Energética</td><td>Califica, audita y verifica que los ahorros pactados se cumplen</td><td>«Mide y controla»</td></tr>
+  </table></div>
+  <p>Las fronteras no son estancas: una empresa puede cumplir varios papeles. <span class="tag c">Clase</span></p>
+  <div class="ojo"><p>Test: los cuatro ámbitos son <b>rehabilitación, análisis, investigación e instalación</b>. Y «empresas de rendimientos energéticos» <b>no existen</b> (es la opción trampa).</p></div>
+
+  <h3 id="t4-emise">2. El mantenimiento integral y las asociaciones (AMI)</h3>
+  <p>La normativa empezó a exigir al mantenimiento cosas que antes no estaban reguladas: periodicidad, coste, cumplimiento normativo, información al usuario. De ahí nacen las <b>Asociaciones de Empresas de Mantenimiento Integral y Servicios Energéticos (AMI)</b>, creadas por los propios profesionales para <b>unificar las empresas especializadas</b> y darle visibilidad al sector.</p>
+  <p>Aportan <b>información técnica</b> (bases de datos, jornadas), <b>investigación</b> y <b>servicio</b>: una especialización por sectores que permite al usuario encontrar la empresa justa. Además buscan ampliar la normativa, regular el sector en conjunto y hablar con la administración.</p>
+  <p>Idea clave del mantenimiento integral: actuar <b>antes</b> de que aparezca el problema (formar e informar al usuario), no solo cuando se rompe. Y todo se basa en la <b>periodicidad</b>.</p>
+  <div class="ojo"><p>Test: las AMI surgen <b>para unificar las empresas especializadas</b>. Su servicio principal al usuario: <b>especialización por sectores para una búsqueda acertada de empresas</b>.</p></div>
+
+  <h3 id="t4-ese">3. Empresas de servicios energéticos (ESE)</h3>
+  <p class="def"><b>ESE</b> (RD 56/2016): empresa que presta servicios energéticos o de mejora de la eficiencia en las instalaciones de un usuario, <b>asumiendo cierto riesgo económico</b>. Su pago depende, total o parcialmente, de los <b>ahorros conseguidos</b>.</p>
+  <p>Para el cliente: <b>ahorra sin invertir</b> y se cubre frente a subidas del precio de la energía. Una ESE no es una instaladora ni una vendedora: informa, ejecuta y controla.</p>
+  <h4>Cómo trabaja una ESE</h4>
+  <ol class="metodo">
+    <li><b>Auditoría energética:</b> situación actual (línea base) y entre <b>una y tres medidas de mejora</b> con su coste y amortización. Elige el cliente.</li>
+    <li><b>Soluciones aportadas:</b> el cliente decide qué ESE las ejecuta.</li>
+    <li><b>Ejecución del proyecto:</b> impacto económico, desarrollo de las propuestas y puesta en marcha coordinada. Su primera misión es comercial: coste y amortización.</li>
+    <li><b>Gestión y optimización:</b> buscar la financiación y firmar el <b>contrato de rendimiento</b>. Es la fase más difícil.</li>
+  </ol>
+  <h4>Lo que comparten todos los contratos de rendimiento</h4>
+  <ul>
+    <li>Duran entre <b>5 y 10 años</b>.</li>
+    <li>Parten de una <b>línea base</b> fijada por la auditoría y un objetivo a cumplir.</li>
+    <li>La <b>ESE asume el riesgo inicial</b> (puesta en marcha, suministro, medición del rendimiento); la propiedad queda exenta en primer lugar.</li>
+  </ul>
+  <div class="ojo"><p>Test: una ESE es la que <b>proporciona servicios y herramientas de mejora de la eficiencia</b> en instalaciones o locales. Su novedad es <b>la gestión y contratación de servicios asociados al consumo</b>, no la auditoría en sí.</p></div>
+
+  <h3 id="t4-contratos">4. Los tres tipos de contrato</h3>
+  <div class="tblw"><table>
+    <tr><th>Contrato</th><th>Cómo funciona</th><th>Si el ahorro no llega</th></tr>
+    <tr><td><b>Ahorros garantizados</b></td><td>La ESE garantiza un ahorro mínimo; la financiación la pone una entidad financiera</td><td><b>La ESE paga la diferencia</b> al cliente</td></tr>
+    <tr><td><b>Ahorros compartidos</b> (el más usado)</td><td>El ahorro neto se reparte entre cliente y ESE según un porcentaje</td><td>La ESE asume la pérdida</td></tr>
+    <tr><td><b>Gestión de energía térmica/eléctrica</b></td><td>La ESE financia y administra los activos; el cliente compra la energía útil (precio pactado)</td><td>La ESE asume el resultado</td></tr>
+  </table></div>
+  <div class="ojo"><p>Los tres contratos: <b>garantizados, compartidos y gestión de la energía</b>. Trampas del test: «consensuados», «colaborativos», «previstos», «distribución». El <b>más utilizado es el de ahorros compartidos</b>.</p></div>
+
+  <h3 id="t4-eee">5. Empresas de eficiencia energética (EEE)</h3>
+  <p>Los profesionales de la <b>calificación y evaluación</b>. Trabajan en cuatro ámbitos:</p>
+  <ul>
+    <li><b>Dentro de una ESE</b>: calificaciones previas y redacción del proyecto.</li>
+    <li><b>Modelo de gestión energética</b>: seguimiento y control. Fijan los márgenes de ahorro entre cliente y ESE. Tareas: inventario de instalaciones, balance energético periódico, oportunidades de ahorro, criterios de eficiencia en compras, <b>verificación de facturas</b>, negociación del precio de la energía e informes de seguimiento.</li>
+    <li><b>Calificaciones y auditorías energéticas</b>: el primer gran nicho de trabajo. Al principio fue un trámite masivo y poco explicado; hoy es la base de los proyectos de las ESE.</li>
+  </ul>
+
+  <h3 id="t4-deonto">6. Deontología y responsabilidad social</h3>
+  <p>El código deontológico <b>gira en torno al cliente</b>, que espera cuatro cosas: <b>información, transparencia, economía de medios y mantenimiento</b>.</p>
+  <p>El beneficio económico de la empresa queda <b>subordinado</b> a la información al cliente. Pero la eficiencia no se separa de la economía: las ESE y EEE siempre trabajan con una entidad financiadora, y el sector crece por la <b>credibilidad</b> de los resultados.</p>
+  <div class="ojo"><p>Test: el componente deontológico fundamental es <b>el cliente</b> (información, transparencia, economía y mantenimiento son lo que el cliente espera). El desarrollo del sector se impulsó por la información directa con <b>clientes y usuarios</b>. La eficiencia afecta a nivel <b>micro y macroeconómico</b>.</p></div>
+
+  <h3 id="t4-caso">7. Caso de clase: elegir una ESE para un centro comercial</h3>
+  <p><span class="tag e">Ejemplo de clase</span> Centro comercial de 6.000 m², 1.100 MWh/año, factura de 180.000 €, instalaciones de más de 20 años con mantenimiento solo correctivo y <b>sin capital para invertir</b>. La auditoría propone LED con presencia, bomba de calor de alta eficiencia y monitorización (BMS).</p>
+  <div class="tblw"><table>
+    <tr><th>Criterio</th><th>A · Garantizados</th><th>B · Compartidos</th><th>C · Gestión</th></tr>
+    <tr><td>Ahorro</td><td>25 % garantizado (≈ 45.000 €/año)</td><td>32 % previsto; 25 % para el cliente</td><td>Precio fijo por kWh útil</td></tr>
+    <tr><td>Duración</td><td>7 años</td><td>8 años</td><td>10 años</td></tr>
+    <tr><td>Financia</td><td>Entidad financiera</td><td>ESE + financiador</td><td>ESE</td></tr>
+    <tr><td>Si no llega</td><td>ESE paga la diferencia</td><td>ESE asume la pérdida</td><td>ESE asume el resultado</td></tr>
+    <tr><td>Riesgo para el cliente</td><td>Que la ESE no sea solvente</td><td>Recibe poco al principio</td><td>Depender de un proveedor 10 años</td></tr>
+  </table></div>
+  <p><b>Cómo se decide:</b> matriz de decisión. Se eligen los criterios clave (riesgo, ahorro neto, duración, mantenimiento incluido, medida y verificación, solvencia, transparencia), se les da un peso, se puntúa cada oferta de 1 a 5 y se suma <b>peso × nota</b>.</p>
+  <p><b>¿Y si sube el precio de la energía?</b> No hay respuesta única: en C el cliente paga un precio pactado y la ESE absorbe la subida; en A y B el ahorro en euros crece, pero hay que mirar cómo el contrato define la línea base.</p>
+  <p><b>¿Quién verifica el ahorro?</b> La Directiva (UE) 2023/1791 define el contrato de rendimiento como un acuerdo cuya mejora se <b>verifica y supervisa durante toda su vigencia</b>. Pregunta de la profesora: ¿debería verificarlo la misma ESE? Lo lógico es que lo haga una <b>EEE</b>. <span class="tag c">Clase</span></p>
+  <div class="regla"><p>Ninguna oferta es mejor en todo. Para recomendar una ESE: <b>definí los criterios que le importan a la propiedad, pesalos y puntuá</b>. Y separá siempre quién ejecuta (ESE) de quién verifica (EEE).</p></div>
+
+  <h3 class="rep" id="t4-preg">¿Qué debería saber responder?</h3>
+  <ol class="qs">
+    <li>¿Cuáles son los cuatro ámbitos de la eficiencia energética como sector?</li>
+    <li>¿Qué diferencia hay entre una EMISE, una ESE y una EEE?</li>
+    <li>¿Para qué surgieron las asociaciones de mantenimiento integral?</li>
+    <li>¿Cómo define el RD 56/2016 a una ESE?</li>
+    <li>¿Qué ventaja tiene para el cliente contratar una ESE?</li>
+    <li>¿Cuánto duran los contratos de rendimiento y quién asume el riesgo?</li>
+    <li>¿Qué pasa en un contrato de ahorros garantizados si no se llega al ahorro?</li>
+    <li>¿Cuál es el contrato más utilizado?</li>
+    <li>¿Qué tareas hace una EEE en un modelo de gestión?</li>
+    <li>¿En torno a qué gira la deontología del sector?</li>
+  </ol>
+  <details><summary>Ver respuestas</summary><div class="in"><ol class="ans">
+    <li><b>Rehabilitación, análisis, investigación e instalación.</b></li>
+    <li>EMISE mantiene y forma; ESE financia, ejecuta y cobra por resultados; EEE califica, audita y verifica.</li>
+    <li>Para <b>unificar las empresas especializadas</b> en mantenimiento y dar visibilidad al sector.</li>
+    <li>Presta servicios de mejora de la eficiencia <b>asumiendo riesgo económico</b>; cobra en función de los <b>ahorros</b>.</li>
+    <li>Mejora su consumo <b>sin invertir</b> y se protege de las variaciones de precio.</li>
+    <li><b>5 a 10 años</b>; el riesgo inicial lo asume <b>la ESE</b>.</li>
+    <li><b>La ESE paga la diferencia</b> al cliente.</li>
+    <li>El de <b>ahorros compartidos</b>.</li>
+    <li>Inventario, balance periódico, oportunidades de ahorro, verificación de facturas, negociación de precio, informes de seguimiento.</li>
+    <li>En torno al <b>cliente</b>: información, transparencia, economía de medios y mantenimiento.</li>
+  </ol></div></details>
+
+  <h3 class="rep" id="t4-check">✅ Si mañana rindiera, debería recordar…</h3>
+  <ul class="check">
+    <li>4 ámbitos: rehabilitación, análisis, investigación, instalación.</li>
+    <li>EMISE mantiene · ESE financia y cobra por ahorro · EEE mide y verifica.</li>
+    <li>AMI: unificar empresas especializadas.</li>
+    <li>ESE según RD 56/2016: asume riesgo y cobra por resultados.</li>
+    <li>El cliente mejora sin invertir.</li>
+    <li>Proceso ESE: auditoría → soluciones → proyecto → gestión y financiación.</li>
+    <li>La auditoría propone de 1 a 3 medidas con coste y amortización.</li>
+    <li>Contratos de 5-10 años, con línea base; el riesgo es de la ESE.</li>
+    <li>Garantizados (ESE paga la diferencia) · compartidos (el más usado) · gestión de energía.</li>
+    <li>Deontología: el cliente en el centro.</li>
+    <li>Eficiencia impacta a nivel micro y macroeconómico.</li>
+  </ul>
+</section>
+
+<section class="tema" id="t5" data-tema="t5" data-name="T5 · Análisis energético de edificios">
+  <p class="eyebrow">Bloque 2 · Edificación</p>
+  <h2>Tema 5 · Análisis energético de los edificios</h2>
+  <p class="srcline">Fuentes: Ideas clave del Tema 5 (con test) · Certificado energético didáctico de clase (bloque de viviendas D3)</p>
+  <label class="studied"><input type="checkbox" class="estudiado" data-tema="t5"> Marcar como estudiado</label>
+
+  <div class="objetivo"><strong>Objetivo del tema</strong>Entender qué es la <b>demanda energética</b> y de qué depende, y recorrer los tres grandes ámbitos donde se analiza un edificio: <b>envolvente y diseño</b>, <b>instalaciones térmicas</b> e <b>iluminación</b> (VEEI, potencia máxima, regulación por luz natural). Y saber leer un certificado energético.</div>
+
+  <p class="mapa-label">Mapa rápido</p>
+  <div class="mapa"><b>DEMANDA</b> = energía útil necesaria (calefacción/refrigeración · ACS · iluminación) → depende de <b>OCUPACIÓN · CLIMA · AMBIENTE</b> → ámbito 1: <b>ENVOLVENTE</b> (factor de forma · materiales · vidrios · diseño funcional) → ámbito 2: <b>INSTALACIONES TÉRMICAS</b> (impacto · tiempo · reacción · coste) → ámbito 3: <b>ILUMINACIÓN</b> (VEEI · W/m² · luz natural) → <b>CTE + REGLAMENTOS + AENOR</b></div>
+
+  <h3 id="t5-demanda">1. Demanda energética</h3>
+  <p class="def"><b>Demanda energética</b> (CTE DB-HE): la <b>energía útil necesaria</b> que tienen que aportar los sistemas técnicos en el interior de un edificio, según su uso y su zona climática. Se divide en demanda de <b>calefacción/refrigeración</b>, de <b>ACS</b> y de <b>iluminación</b>.</p>
+  <p><b>De qué depende:</b> diseño, emplazamiento y orientación; solicitaciones <b>exteriores</b> (clima) e <b>interiores</b> (uso); ganancias y pérdidas por <b>conducción</b>, <b>radiación solar</b> e <b>intercambio de aire</b>.</p>
+  <p>En terciario e industrial hay que estimar varios escenarios porque cualquier decisión pesa mucho. Los tres factores que el temario destaca:</p>
+  <ul>
+    <li><b>Ocupación:</b> alta ocupación = <b>más demanda</b> (iluminación, renovación de aire, equipos). Baja ocupación = hay que regular para no gastar de más.</li>
+    <li><b>Climatología:</b> calor → refrigeración de espacios y máquinas; frío → más ACS y calefacción.</li>
+    <li><b>Condiciones ambientales:</b> sobre todo luz día/noche; la iluminación exterior funciona muchas horas y optimizarla pesa en el coste.</li>
+  </ul>
+  <div class="ojo"><p>Test: la demanda es <b>la energía útil necesaria en el interior de una edificación</b>. Y la alta ocupación <b>aumenta</b> la demanda.</p></div>
+
+  <h3 id="t5-envolvente">2. Ámbito 1: envolvente y diseño funcional</h3>
+  <p class="def"><b>Factor de forma (o de volumen):</b> criterio <b>geométrico</b> que relaciona la forma del edificio con su capacidad de aprovechar el clima y la orientación.</p>
+  <p>La idea clásica es que lo compacto rinde mejor, pero la construcción bioclimática muestra otras formas que funcionan bien si aprovechan el sol del sur y se autoprotegen de la radiación.</p>
+  <p><b>Materialidad:</b> sistemas prefabricados con aislamiento integrado, lamas y captación solar o eólica, materiales reciclados y elementos domotizados. La envolvente funciona como un <b>gran captador</b>: en terciario e industria, la captación solar reduce mucho el consumo de energía primaria. El CTE establece la <b>captación solar</b> como vía para la contribución renovable mínima.</p>
+  <p><b>Vidrios:</b> muy sensibles a los cambios bruscos de temperatura; deciden el equilibrio entre interior y exterior.</p>
+  <p><b>Diseño funcional:</b> ordenar los espacios interiores (producción, almacenamiento, oficinas) en coherencia con orientación, luz y huecos, antes de dimensionar instalaciones.</p>
+  <div class="ojo"><p>Test: el factor de forma es un criterio <b>geométrico</b>. La renovable que el CTE menciona para estos edificios es la <b>solar térmica y fotovoltaica</b>.</p></div>
+
+  <h3 id="t5-termicas">3. Ámbito 2: instalaciones térmicas</h3>
+  <p class="def"><b>Instalaciones térmicas:</b> las destinadas a «atender la demanda de bienestar e higiene de las personas» (climatización, calefacción, sistemas mixtos, ventilación, ACS).</p>
+  <p>Se estudian con detalle porque comparten <b>cuatro rasgos</b>:</p>
+  <div class="tblw"><table>
+    <tr><th>Rasgo</th><th>Qué significa</th></tr>
+    <tr><td><b>Impacto ambiental</b></td><td>Dos caras: <b>impacto de consumo</b> (lo que gasta el equipo; se ve en la <b>etiqueta energética</b>) e <b>impacto de producción</b> (lo que emite al entorno: el calor que tira la condensadora, por ejemplo)</td></tr>
+    <tr><td><b>Tiempo de funcionamiento</b></td><td>Son las instalaciones que más horas funcionan en un edificio; el tiempo multiplica los dos impactos</td></tr>
+    <tr><td><b>Reacción al uso del espacio</b></td><td>Cuanto menos tarda en llegar a las condiciones pedidas, mejor. La auditoría mira la calidad del espacio en conjunto, no solo la ficha del equipo. Edificios inteligentes</td></tr>
+    <tr><td><b>Impacto económico</b></td><td>El factor más influyente en las decisiones. Las renovables (pellets, biomasa, solar) ya cubren con creces muchas necesidades</td></tr>
+  </table></div>
+  <p>En industria, las salas de calderas y las máquinas alteran la temperatura interior: un mal dimensionado puede impedir el mantenimiento. Y las térmicas sí se evalúan en todas las estancias que puedan ocuparse.</p>
+  <div class="ojo"><p>Test: el impacto ambiental de las instalaciones térmicas se relaciona con <b>su alto tiempo de funcionamiento</b>. La calidad energética del espacio en conjunto se mide por el <b>tiempo de reacción</b> de las instalaciones.</p></div>
+
+  <h3 id="t5-luz">4. Ámbito 3: iluminación (CTE HE3)</h3>
+  <p>Toda luminaria aporta luz <b>y calor</b>, y el calor afecta al confort térmico. Por eso el CTE usa el <b>VEEI</b>.</p>
+  <p class="def"><b>VEEI (Valor de Eficiencia Energética de la Instalación de iluminación):</b> relaciona <b>potencia, superficie e iluminancia</b>. Se expresa en W/m² por cada 100 lux. Cuanto más bajo, mejor.</p>
+  <div class="tblw"><table>
+    <tr><th>Zona</th><th>VEEI límite</th><th>Uso del edificio</th><th>Potencia máx. (W/m²)</th></tr>
+    <tr><td>Administrativo en general</td><td><b>3,0</b></td><td>Administrativo</td><td><b>12</b></td></tr>
+    <tr><td>Aulas y laboratorios</td><td>3,5</td><td>Aparcamiento</td><td>5</td></tr>
+    <tr><td>Zonas comunes, almacenes, cocinas</td><td>4,0</td><td>Comercial, docente, hospitalario</td><td>15</td></tr>
+    <tr><td>Supermercados, grandes almacenes</td><td>5,0</td><td>Restauración</td><td>18</td></tr>
+    <tr><td>Hostelería y restauración, tiendas</td><td>8,0</td><td>Otros</td><td>10</td></tr>
+    <tr><td>Habitaciones de hotel</td><td>10,0</td><td>Nivel &gt; 600 lux</td><td>25</td></tr>
+  </table></div>
+  <p class="small">Tabla resumida de Ideas clave (Tablas 1 y 2). No hace falta saberla entera: sí el orden de magnitud y que oficinas son 3,0 y 12 W/m².</p>
+  <p><b>Excepción industrial:</b> el CTE <b>exime</b> las zonas destinadas a tareas industriales y talleres. Sí aplica a los espacios habitables de esos edificios (oficinas, vestuarios).</p>
+  <h4>Regulación y control</h4>
+  <p>Obligatorio un sistema que apague o regule cuando no hay ocupación (<b>sensores de presencia</b>) y que aproveche la luz natural.</p>
+  <h4>Luz natural</h4>
+  <ul>
+    <li>La luz natural influye hasta unos <b>6 m</b> desde la fachada.</li>
+    <li>Hay que poner <b>reguladores</b> en las luminarias de la franja de 6 m (o los primeros 5 m si el local es más profundo) cuando la fachada recibe suficiente luz: ángulo libre &gt; <b>65°</b> y <b>T·(Aw/A) &gt; 0,11</b> (T = transmisión del vidrio, Aw = área de vidrio, A = área de fachada).</li>
+    <li>En patios: ancho del patio mayor que 2 veces la altura, con la misma condición de 0,11.</li>
+    <li>Exentos: hospitales, pequeños comercios y zonas comunes de residenciales.</li>
+  </ul>
+  <p><b>Qué tiene que presentar un cálculo de iluminación:</b> por zona, el VEEI, la iluminancia media mantenida, el índice de deslumbramiento y el rendimiento de color; para el edificio, la potencia total instalada (lámpara + equipo auxiliar) por m².</p>
+  <div class="ojo"><p>VEEI = <b>Valor de Eficiencia Energética de la Instalación</b> de iluminación (trampa: «de inmuebles» o «de industria»). La herramienta del CTE con efecto directo en la energía y la calidad lumínica son los <b>sensores automáticos de presencia</b>.</p></div>
+
+  <h3 id="t5-normas">5. Las tres patas normativas</h3>
+  <div class="tblw"><table>
+    <tr><th>Documento</th><th>Papel</th></tr>
+    <tr><td><b>CTE</b></td><td>Lo general: ámbitos constructivo, tipológico y climático; valores mínimos. Cambia poco</td></tr>
+    <tr><td><b>Reglamentos de instalaciones</b> (RITE, electrotécnico…)</td><td>Bajan el CTE a cada instalación con más detalle técnico. <b>Se actualizan más seguido</b></td></tr>
+    <tr><td><b>AENOR</b></td><td>Certifica la calidad de forma objetiva y externa; <b>estandariza</b> criterios de eficiencia</td></tr>
+  </table></div>
+  <div class="ojo"><p>Test: el organismo que estandariza criterios de eficiencia es <b>AENOR</b>.</p></div>
+
+  <h3 id="t5-caso">6. Caso de clase: cómo se lee un certificado energético</h3>
+  <p><span class="tag e">Ejemplo de clase</span> Certificado didáctico (datos ficticios) de un bloque de 20 viviendas en Madrid, <b>zona D3</b>, 2.000 m², hecho con <b>CE3X</b>, válido <b>10 años</b>.</p>
+  <ol class="metodo">
+    <li><b>Portada:</b> dos letras, una por <b>consumo de energía primaria no renovable</b> (123,3 kWh/m²·año → E) y otra por <b>emisiones</b> (25,5 kg CO₂/m²·año → E).</li>
+    <li><b>Anexo I:</b> envolvente (U de fachadas 0,65, cubierta 0,55, ventanas 1,80 sin RPT) e instalaciones (caldera de gas ON/OFF de rendimiento 85 %, splits). Cada dato dice si es <b>conocido o estimado</b>.</li>
+    <li><b>Anexo II:</b> desglose por servicio (calefacción 86,8 · refrigeración 14,1 · ACS 22,4 kWh/m²·año). En residencial privado <b>no se computa la iluminación</b>.</li>
+    <li><b>Anexo III:</b> medidas de mejora y la letra que se alcanzaría con cada una.</li>
+    <li><b>Anexo IV:</b> visita del técnico (puentes térmicos, condensaciones, radiadores sin termostáticas).</li>
+  </ol>
+  <div class="tblw"><table>
+    <tr><th>Medida</th><th>Energía primaria</th><th>Ahorro</th></tr>
+    <tr><td>Actual</td><td>123,3 · E</td><td>—</td></tr>
+    <tr><td>R1 · SATE 8 cm + cubierta</td><td>97,3 · D</td><td>21,1 %</td></tr>
+    <tr><td>R2 · Ventanas con RPT y bajo emisivo</td><td>99,8 · D</td><td>19,1 %</td></tr>
+    <tr><td>R3 · Caldera de condensación (95 %) + termostáticas</td><td>80,1 · D</td><td>35,0 %</td></tr>
+    <tr><td>Conjunto</td><td>67,0 · C</td><td>45,7 %</td></tr>
+  </table></div>
+  <div class="regla"><p><b>Los ahorros de varias medidas no se suman</b>: 21 + 19 + 35 daría 75 %, pero el conjunto ahorra 46 %, porque las medidas interactúan (si aislás, la caldera nueva tiene menos demanda que cubrir). Fijate también que R1 y R2 bajan la <b>demanda</b> y R3 mejora el <b>rendimiento</b>.</p></div>
+
+  <h3 class="rep" id="t5-preg">¿Qué debería saber responder?</h3>
+  <ol class="qs">
+    <li>¿Qué es la demanda energética según el CTE y en qué se divide?</li>
+    <li>¿Cómo afecta la ocupación a la demanda?</li>
+    <li>¿Qué tipo de criterio es el factor de forma?</li>
+    <li>¿Cuáles son los cuatro rasgos comunes de las instalaciones térmicas?</li>
+    <li>¿Qué diferencia hay entre impacto de consumo e impacto de producción?</li>
+    <li>¿Qué significa VEEI y en qué unidad se mide?</li>
+    <li>¿Qué zonas de un edificio industrial están exentas de las exigencias de iluminación?</li>
+    <li>¿Hasta qué profundidad influye la luz natural y cuándo hay que regular las luminarias?</li>
+    <li>¿Qué rol cumplen el CTE, los reglamentos y AENOR?</li>
+    <li>¿Por qué el ahorro de un conjunto de medidas no es la suma de los ahorros?</li>
+  </ol>
+  <details><summary>Ver respuestas</summary><div class="in"><ol class="ans">
+    <li>La <b>energía útil necesaria</b> en el interior del edificio según uso y zona climática. Calefacción/refrigeración, ACS e iluminación.</li>
+    <li>Más ocupación, <b>más demanda</b>.</li>
+    <li><b>Geométrico</b>.</li>
+    <li>Impacto ambiental, tiempo de funcionamiento, reacción al uso del espacio e impacto económico.</li>
+    <li>Consumo: lo que gasta el equipo (etiqueta). Producción: lo que emite al entorno mientras genera (calor, gases).</li>
+    <li><b>Valor de Eficiencia Energética de la Instalación</b>; W/m² por cada 100 lux.</li>
+    <li>Las zonas de <b>tareas industriales, talleres</b> y no residenciales.</li>
+    <li>Unos <b>6 m</b>; se regula si la fachada cumple ángulo &gt; 65° y T·(Aw/A) &gt; 0,11.</li>
+    <li>CTE fija lo general y los mínimos; los reglamentos detallan cada instalación y cambian más seguido; AENOR certifica y estandariza.</li>
+    <li>Porque las medidas <b>interactúan</b>: al bajar la demanda, la mejora del generador ahorra menos.</li>
+  </ol></div></details>
+
+  <h3 class="rep" id="t5-check">✅ Si mañana rindiera, debería recordar…</h3>
+  <ul class="check">
+    <li>Demanda = energía útil necesaria (calefacción/refrigeración, ACS, iluminación).</li>
+    <li>Ocupación, clima y ambiente cambian la demanda.</li>
+    <li>Factor de forma = criterio geométrico.</li>
+    <li>La envolvente es un gran captador; el CTE privilegia la captación solar.</li>
+    <li>Térmicas: impacto, tiempo, reacción, coste.</li>
+    <li>Impacto de consumo (etiqueta) ≠ impacto de producción.</li>
+    <li>VEEI: W/m²·100 lx; oficinas 3,0; potencia máx. administrativo 12 W/m².</li>
+    <li>Zonas industriales y talleres: exentas de HE3.</li>
+    <li>Luz natural hasta ~6 m; regulación si T·(Aw/A) &gt; 0,11 y ángulo &gt; 65°.</li>
+    <li>Sensores de presencia: la herramienta clave.</li>
+    <li>CTE + reglamentos + AENOR.</li>
+    <li>Certificado: 2 letras (energía primaria no renovable y CO₂), válido 10 años.</li>
+    <li>Ahorros de medidas combinadas no se suman.</li>
+  </ul>
+</section>
+
+<section class="tema" id="t6" data-tema="t6" data-name="T6 · Edificación bioclimática">
+  <p class="eyebrow">Bloque 2 · Edificación</p>
+  <h2>Tema 6 · Edificación bioclimática</h2>
+  <p class="srcline">Fuentes: Ideas clave del Tema 6 (con test) · Presentación de la clase del Tema 6 · Caso de clase (oficinas de una nave en Valladolid)</p>
+  <label class="studied"><input type="checkbox" class="estudiado" data-tema="t6"> Marcar como estudiado</label>
+
+  <div class="objetivo"><strong>Objetivo del tema</strong>Entender la bioclimática como <b>el paso 1</b>: aprovechar el clima en vez de combatirlo para bajar la demanda antes de poner instalaciones. Conocer el estándar <b>Passivhaus</b> y las certificaciones <b>LEED, BREEAM y VERDE</b>, y los criterios de diseño de envolvente (conducción, convección, radiación), estructura, cubiertas y acabados.</div>
+
+  <p class="mapa-label">Mapa rápido</p>
+  <div class="mapa"><b>BIOCLIMÁTICA</b> (edificio · entorno · recursos · usuario) → <b>ESTRATEGIAS PASIVAS</b> (invierno: captar, acumular, conservar · verano: proteger, disipar, ventilar) → <b>PASSIVHAUS</b> (5 principios, ≤ 15 kWh/m²·año) → <b>LEED · BREEAM · VERDE</b> → <b>ENVOLVENTE</b> (conducción · convección · radiación · termografía) → <b>ESTRUCTURA, CUBIERTA, ACABADOS</b> → <b>nZEB → CERO EMISIONES</b></div>
+
+  <h3 id="t6-que">1. Qué es la edificación bioclimática</h3>
+  <p class="def"><b>Bioclimático</b> (RAE): «dicho de un edificio: que trata de <b>aprovechar las condiciones medioambientales en beneficio de los usuarios</b>».</p>
+  <p><b>Cuatro elementos:</b> el <b>edificio</b> (que pueda garantizar por sí mismo las condiciones de vida), el <b>espacio urbano</b> (orientación, sol, vientos del entorno), el <b>aprovechamiento</b> de las renovables y el <b>usuario</b>, que es el destinatario final y tiene que actuar como agente de eficiencia.</p>
+  <p>La profesora lo ubicó así <span class="tag c">Clase</span>: la bioclimática es el <b>paso 1</b> (reducir la demanda con forma, orientación, envolvente, sombras, ventilación); el paso 2 son los <b>sistemas eficientes</b>; el 3, las <b>renovables</b>. Es la medida más barata y la única que no necesita mantenimiento ni energía. No elimina las instalaciones: reduce lo que tienen que hacer.</p>
+  <div class="ej"><p>Una casa andaluza encalada con muros de 60 cm está fresca en agosto sin aire acondicionado: color claro que refleja, masa térmica que amortigua. Pregunta de arranque de la clase. <span class="tag e">Ejemplo de clase</span></p></div>
+  <div class="ojo"><p>Test: el objetivo final de lo bioclimático es <b>la mejora de las condiciones del usuario final</b>. El edificio busca <b>generar y garantizar por sí mismo</b> las condiciones habitables. El usuario tiene que actuar como <b>agente real de eficiencia</b>.</p></div>
+
+  <h3 id="t6-pasivas">2. Estrategias pasivas: ocho verbos</h3>
+  <div class="tblw"><table>
+    <tr><th></th><th>Verbo</th><th>Cómo</th></tr>
+    <tr><td rowspan="4"><b>Invierno</b></td><td>Captar</td><td>Huecos a sur, invernaderos adosados</td></tr>
+    <tr><td>Acumular</td><td>Masa térmica interior, muro Trombe</td></tr>
+    <tr><td>Conservar</td><td>Aislamiento continuo, hermeticidad</td></tr>
+    <tr><td>Distribuir</td><td>Planta abierta, convección natural</td></tr>
+    <tr><td rowspan="4"><b>Verano</b></td><td>Proteger</td><td>Aleros, lamas, vegetación caduca</td></tr>
+    <tr><td>Disipar</td><td>Colores claros, cubierta ventilada</td></tr>
+    <tr><td>Ventilar</td><td>Ventilación cruzada y nocturna</td></tr>
+    <tr><td>Enfriar</td><td>Pozo canadiense, evaporación, terreno</td></tr>
+  </table></div>
+  <div class="ej"><p>Ventana a sur de 1,5 m: ¿qué alero la sombrea entera en verano? L = 1,5 / tan 73° ≈ <b>0,46 m</b>. En invierno (sol a 26°) ese alero solo sombrea 0,46 · tan 26° ≈ 0,22 m: el sol entra. Geometría que trabaja gratis. <span class="tag e">Ejemplo de clase</span></p></div>
+  <p>En industria: <b>cubierta en diente de sierra con lucernarios a norte</b>, luz difusa y estable sin deslumbramiento ni ganancias solares. <span class="tag c">Clase</span></p>
+
+  <h3 id="t6-passiv">3. Passivhaus</h3>
+  <p>Estándar europeo (acredita el <b>Instituto Passivhaus</b>) para obra nueva y rehabilitación. Busca un balance energético casi nulo con <b>estanqueidad, hermetismo y aislamiento</b>, cubriendo la demanda con aportes naturales.</p>
+  <p><b>Cinco principios</b> <span class="tag c">Clase</span>: aislamiento térmico continuo · ventanas de altas prestaciones · sin puentes térmicos · hermeticidad al aire · ventilación mecánica con recuperación de calor.</p>
+  <div class="tblw"><table>
+    <tr><th>Exigencia Passivhaus (Classic)</th><th>Valor</th></tr>
+    <tr><td>Demanda de calefacción</td><td><b>≤ 15 kWh/m²·año</b> (o carga ≤ 10 W/m²)</td></tr>
+    <tr><td>Hermeticidad (ensayo blower door, n50)</td><td><b>≤ 0,6 renovaciones/hora</b> a 50 Pa</td></tr>
+    <tr><td>Energía primaria renovable (PER)</td><td>≤ 60 kWh/m²·año</td></tr>
+    <tr><td>Sobrecalentamiento</td><td>≤ 10 % de horas por encima de 25 °C</td></tr>
+  </table></div>
+  <p>Se calcula con el software <b>PHPP</b>; certifica un certificador acreditado; niveles <b>Classic, Plus, Premium</b>. Para existentes: <b>EnerPHit</b>. Ideas clave añade: muros y aislamientos con un mínimo de <b>28 cm</b>, aprovechar espacios soterrados y precalentar el aire con geotermia o aerotermia.</p>
+  <div class="ojo"><p>Passivhaus: <b>15 kWh/m²·año</b> y <b>0,6 h⁻¹</b>. Las dos cifras que siempre se preguntan.</p></div>
+
+  <h3 id="t6-cert">4. LEED, BREEAM y VERDE</h3>
+  <div class="tblw"><table>
+    <tr><th></th><th>LEED</th><th>BREEAM</th><th>VERDE</th></tr>
+    <tr><td>Origen</td><td>USGBC, Estados Unidos</td><td>BRE, Reino Unido (años 90); internacional desde 2009, &gt; 75 países</td><td><b>GBCE, España</b></td></tr>
+    <tr><td>Enfoque</td><td>Créditos por categorías: emplazamiento, agua, energía y renovables, materiales, ambiente interior, prioridad regional</td><td>Ambiental: GEI, gestión, salud, energía, agua, materiales, residuos, ecología. Incluye gestión y uso del edificio</td><td>Impactos en ciclo de vida, adaptado a la normativa española</td></tr>
+    <tr><td>Niveles</td><td>Certificado · Plata · Oro · Platino</td><td>Aprobado · Bueno · Muy bueno · Excelente · Excepcional</td><td>De 1 a 5 hojas</td></tr>
+    <tr><td>Edificios</td><td>Nuevos y existentes</td><td>Nuevos y existentes</td><td>—</td></tr>
+  </table></div>
+  <p>BREEAM promete reducciones del <b>50-70 % en electricidad</b> y del <b>40 % en agua</b> (Ideas clave). Su valor diferencial: además de la construcción, evalúa la <b>gestión</b>, los patrones de uso y el mantenimiento.</p>
+  <div class="disc"><p><b>El material de UNIR indica</b> que LEED «surge en 2014 como herramienta del GBCE (Green Building Council España)» y presenta VERDE como la formación de evaluadores aplicada a BREEAM, renovable cada 3 años. <b>La clase</b> lo corrige: LEED es del <b>USGBC</b> (Estados Unidos), BREEAM del <b>BRE</b> (Reino Unido) y <b>VERDE es la certificación española del GBCE</b>. En la clase se preguntó «¿cuál es española?» → VERDE. Si el test usa la redacción de Ideas clave, tené presente las dos versiones.</p></div>
+
+  <h3 id="t6-envolvente">5. La envolvente</h3>
+  <p class="def"><b>Envolvente térmica</b> (CTE): cerramientos y particiones que separan los espacios habitables del exterior, del terreno y de los espacios no habitables. La «piel» del edificio. Incluye buhardillas, cubiertas, fachadas, huecos, suelos en contacto con exterior o con zonas no habitables, y suelos enterrados.</p>
+  <p>Sus criterios de diseño afectan a la <b>geometría</b> (soleamiento, resistencia al viento, huecos y patios), al <b>cromatismo</b> (oscuro absorbe, claro refleja) y a la <b>materialidad</b> (capas, cámaras, vidrios). En industria pesa más la <b>función</b> que la estética; en comercial, la imagen importa.</p>
+  <div class="tblw"><table>
+    <tr><th>Mecanismo</th><th>Por dónde</th><th>Cómo se controla</th></tr>
+    <tr><td><b>Conducción</b></td><td>A través de los materiales</td><td>Espesor y conductividad (λ) del aislamiento; evitar puentes térmicos</td></tr>
+    <tr><td><b>Convección</b></td><td>Por el aire: infiltraciones, ventilación, cámaras</td><td>Hermeticidad y ventilación controlada; cámaras ventiladas</td></tr>
+    <tr><td><b>Radiación</b></td><td>Sol sobre fachadas y vidrios</td><td>Color, factor solar, sombras, orientación</td></tr>
+  </table></div>
+  <p><b>Condensaciones:</b> el vapor va de lo caliente a lo frío; la <b>barrera de vapor</b> va en la cara caliente del aislamiento.</p>
+  <p><b>Recomendaciones de diseño:</b> espacios principales al sur; huecos al norte más chicos; aislamiento como elemento fundamental; vidrios bajo emisivos y carpinterías con cámaras.</p>
+  <h4>Termografía</h4>
+  <p>Una cámara de <b>infrarrojos</b> mide la radiación que emiten las superficies y la convierte en temperatura. Detecta puentes térmicos, aislamiento discontinuo, infiltraciones y humedades. Conviene hacerla con <b>≥ 10 K</b> de diferencia interior-exterior, al amanecer o de noche, sin sol ni viento (UNE-EN 13187). Es <b>cualitativa</b>: no mide la U por sí sola. <span class="tag c">Clase</span></p>
+  <div class="disc"><p>Ideas clave dice que la termografía funciona «por medio de un medidor láser». La clase lo aclara: capta <b>radiación infrarroja</b>, no luz láser.</p></div>
+  <div class="ojo"><p>Test: los procesos a vigilar en la envolvente son <b>convección, conducción y radiación</b>. Los criterios de diseño de envolventes afectan a <b>geometría, cromatismo y materialidad</b>.</p></div>
+
+  <h3 id="t6-estructura">6. Estructura, cubiertas y acabados</h3>
+  <ul>
+    <li><b>Cimentación y sótanos:</b> el terreno mantiene temperatura casi constante. Frescos en verano y templados en invierno; buenos para salas de máquinas o almacenes.</li>
+    <li><b>Forjados y pilares:</b> el punto débil son los <b>puentes térmicos</b> en encuentros (frentes de forjado, pilares en fachada, balcones). Solución: aislamiento continuo por el exterior (SATE), conectores con rotura de puente térmico, carpinterías con RPT.</li>
+    <li><b>Cubiertas</b> (la «quinta fachada»): planas (0-2 %, espacio para equipos y FV, problemas de evacuación); inclinadas (evacuan bien, difícil acceso a equipos); ventiladas; <b>cool roof</b> (alta reflectancia); ajardinadas (inercia, menos isla de calor, sobrecarga). La nieve aísla: entre el <b>70 y 90 %</b> de su volumen es aire.</li>
+    <li><b>Acabados:</b> falsos techos y suelos técnicos (recorridos cortos, mantenimiento fácil), textiles (se sienten cálidos; cortinas y estores controlan el sol) y cerámicos (reflejan, aptos donde las máquinas dan calor).</li>
+    <li><b>Legionela:</b> el riesgo está en el agua (torres de refrigeración, ACS). Norma vigente: <b>RD 487/2022</b>, que sustituyó al RD 865/2003. <span class="tag c">Clase</span></li>
+  </ul>
+  <div class="ojo"><p>Test: los criterios de estructura afectan a <b>cimentación, forjados, pilares y cubiertas</b>. En acabados se busca <b>la mejor relación coste-eficiencia</b>. ¿La bioclimática es la única vía viable? <b>No, pero incide en muchísimos aspectos del edificio.</b></p></div>
+
+  <h3 id="t6-nzeb">7. De consumo casi nulo a cero emisiones</h3>
+  <p><span class="tag c">Clase</span> Hoy el <b>CTE DB-HE 2019</b> define el edificio de consumo de energía casi nulo (<b>nZEB</b>). La <b>Directiva (UE) 2024/1275</b> marca: edificios públicos nuevos de <b>cero emisiones en 2028</b>, todos los nuevos en <b>2030</b> y parque descarbonizado en <b>2050</b>. Sin una demanda baja, cumplir con renovables sale caro o no entra en la cubierta: la bioclimática pasa a ser obligatoria de hecho.</p>
+
+  <h3 id="t6-caso">8. Caso de clase: oficinas junto a una nave en Valladolid</h3>
+  <p><span class="tag e">Ejemplo de clase</span> 600 m² de oficinas anexas a una nave logística. Inviernos fríos, veranos calurosos y secos, gran oscilación día-noche. Parcela libre y un cliente que quiere certificación reconocida.</p>
+  <ol class="metodo">
+    <li><b>Orientación y huecos:</b> fachada principal a <b>sur</b> con aleros (protegen en verano, dejan entrar el sol de invierno); pocos huecos a este y oeste.</li>
+    <li><b>Envolvente y estructura:</b> con gran oscilación día-noche conviene <b>masa térmica</b> + ventilación nocturna; vigilar puentes térmicos en frentes de forjado y encuentro con la nave.</li>
+    <li><b>Cubierta y certificación:</b> cubierta con aislamiento continuo y espacio para fotovoltaica. Passivhaus acredita energía; LEED o BREEAM, sostenibilidad global. Se pueden combinar.</li>
+  </ol>
+  <p class="small">La presentación plantea las preguntas; las respuestas de arriba aplican las estrategias del tema, no son una solución oficial.</p>
+  <div class="regla"><p>Para cualquier diseño bioclimático: <b>clima del lugar → orientación y huecos → envolvente (conducción, convección, radiación) → estructura y cubierta → recién después instalaciones y renovables</b>.</p></div>
+
+  <h3 class="rep" id="t6-preg">¿Qué debería saber responder?</h3>
+  <ol class="qs">
+    <li>¿Cómo define la RAE «bioclimático» y cuáles son sus cuatro elementos?</li>
+    <li>¿Por qué la bioclimática es el «paso 1»?</li>
+    <li>¿Cuáles son los cinco principios Passivhaus?</li>
+    <li>¿Qué demanda de calefacción y qué hermeticidad exige Passivhaus?</li>
+    <li>¿De qué país es cada certificación: LEED, BREEAM y VERDE?</li>
+    <li>¿Qué niveles tiene LEED?</li>
+    <li>¿Cuáles son los tres mecanismos de transmisión de calor en la envolvente y cómo se controla cada uno?</li>
+    <li>¿Qué capta una cámara termográfica y en qué condiciones conviene usarla?</li>
+    <li>¿Qué ventajas tienen los sótanos y el terreno?</li>
+    <li>¿Qué fechas fija la Directiva 2024/1275?</li>
+  </ol>
+  <details><summary>Ver respuestas</summary><div class="in"><ol class="ans">
+    <li>«Que trata de aprovechar las condiciones medioambientales en beneficio de los usuarios». Edificio, entorno urbano, aprovechamiento de recursos y usuario.</li>
+    <li>Porque reduce la demanda antes de poner instalaciones: es lo más barato y no necesita mantenimiento ni energía.</li>
+    <li>Aislamiento continuo, ventanas de altas prestaciones, sin puentes térmicos, hermeticidad, ventilación con recuperación de calor.</li>
+    <li><b>≤ 15 kWh/m²·año</b> y <b>n50 ≤ 0,6 h⁻¹</b>.</li>
+    <li>LEED: Estados Unidos (USGBC). BREEAM: Reino Unido (BRE). <b>VERDE: España (GBCE)</b>.</li>
+    <li>Certificado, Plata, Oro y Platino.</li>
+    <li><b>Conducción</b> (aislamiento, sin puentes térmicos), <b>convección</b> (hermeticidad, ventilación controlada), <b>radiación</b> (color, factor solar, sombras).</li>
+    <li><b>Radiación infrarroja</b>; con ≥ 10 K de diferencia, de noche o al amanecer, sin sol ni viento.</li>
+    <li>Temperatura casi constante: frescos en verano y templados en invierno; buenos para máquinas y almacenes.</li>
+    <li>Públicos nuevos cero emisiones en <b>2028</b>, todos los nuevos en <b>2030</b>, parque descarbonizado en <b>2050</b>.</li>
+  </ol></div></details>
+
+  <h3 class="rep" id="t6-check">✅ Si mañana rindiera, debería recordar…</h3>
+  <ul class="check">
+    <li>Bioclimático = aprovechar el clima en beneficio del usuario.</li>
+    <li>Paso 1 demanda → paso 2 sistemas eficientes → paso 3 renovables.</li>
+    <li>Invierno: captar, acumular, conservar, distribuir. Verano: proteger, disipar, ventilar, enfriar.</li>
+    <li>Passivhaus: 5 principios, ≤ 15 kWh/m²·año, n50 ≤ 0,6, PHPP, EnerPHit.</li>
+    <li>LEED (EE. UU.) · BREEAM (R. Unido) · VERDE (España).</li>
+    <li>LEED: certificado, plata, oro, platino.</li>
+    <li>BREEAM: −50-70 % electricidad, −40 % agua; evalúa también la gestión.</li>
+    <li>Envolvente: geometría, cromatismo, materialidad.</li>
+    <li>Conducción, convección, radiación.</li>
+    <li>Termografía = infrarrojos, cualitativa, ≥ 10 K.</li>
+    <li>Puentes térmicos: frentes de forjado y pilares; SATE y RPT.</li>
+    <li>Nieve: 70-90 % aire, aísla.</li>
+    <li>nZEB hoy → cero emisiones 2028 públicos / 2030 todos.</li>
+  </ul>
+</section>
+
 <section class="part" id="tp">
   <p class="eyebrow">Aplicación práctica</p>
   <h2>Qué aprender de los trabajos prácticos</h2>
@@ -722,7 +1291,7 @@ mark{background:var(--yellow);color:inherit;border-radius:4px;padding:0 2px}
 
 </div>
 
-<script id="testdata" type="application/json">[{"tema": 1, "n": 1, "q": "A raíz de la definición, ¿cómo definirías la eficiencia energética?", "o": ["Una disciplina que se encarga de la investigación y regulación del uso y consumo racional de la energía.", "Un conjunto de conocimientos constatados científicamente mediante la aplicación de las directivas europeas y la legislación de cada país.", "Una rama específica de la física aplicada en los criterios de las edificaciones y la industria.", "Ninguna de las anteriores."], "a": 0, "x": "Definición literal de Ideas clave."}, {"tema": 1, "n": 2, "q": "Conforme a lo explicado en la asignatura, el proceso de producción y consumo de la energía es:", "o": ["Exponencial (crece de manera desorbitada en cada fase).", "Unidireccional (sigue un proceso lógico de desarrollo creciente lineal).", "Cíclico (se repite una y otra vez).", "Ninguna de las anteriores."], "a": 1, "x": "«El ciclo de producción y difusión es esencialmente unidireccional»."}, {"tema": 1, "n": 3, "q": "¿Qué elementos de la energía han propiciado la creación de las diferentes directivas europeas y sus transposiciones?", "o": ["El aumento desmedido de su precio de producción y consumo.", "El crecimiento demográfico, conllevando un aumento de la demanda.", "Los costes de producción, derivados de la reducción de recursos naturales en el planeta.", "Ninguna de las anteriores."], "a": 2, "x": "Deducida: el temario habla del coste económico de producción y del coste ambiental. Dudosa."}, {"tema": 1, "n": 4, "q": "¿Qué novedad aporta la normativa 20102018/31844/UE?", "o": ["Se trata de una transposición que no modifica aspectos esenciales de la Directiva 2010/31/UE de aplicación hasta el momento.", "La regularización de los cánones de aplicación para edificaciones y corporaciones relativas a la producción industrial.", "La definición de nuevos objetivos temporales, concretando cuantitativamente los objetivos a cumplir.", "La reducción drástica del volumen de emisiones de gases de efecto invernadero."], "a": 2, "x": "Corre los objetivos a 2030/2050 y los hace cuantitativos."}, {"tema": 1, "n": 5, "q": "¿Sobre qué energías establecen restricciones las directivas europeas 2010 y 2018?", "o": ["Energías renovables, Iluminación, calefacción, agua caliente sanitaria y aire acondicionado.", "Iluminación, energías renovables, ventilación y agua caliente.", "Reciclaje de aguas pluviales, energías renovables e instalaciones térmicas.", "Coste energético de construcción, factura energética y energías renovables."], "a": 0, "x": "Calefacción, ACS, aire acondicionado, iluminación y renovables."}, {"tema": 1, "n": 6, "q": "¿Cuál es el objeto principal del RD 235/2013 y su transposición en el RD 564/2017?", "o": ["La elaboración del Plan Nacional conforme a la directiva UE.", "El procedimiento de certificación energética de edificios.", "La aprobación de los cánones de reducción 20/20/20.", "La unificación de criterios energéticos a nivel nacional."], "a": 1, "x": ""}, {"tema": 1, "n": 7, "q": "La ley 7/2021 de Transición Energética y Cambio Climático ¿afecta de manera directa al ámbito de la edificación y la industria?", "o": ["Sí, ya que identifica las tipologías edificatorias dentro de este marco, que no se hacía hasta la fecha.", "No afecta de manera concreta, ya que es una Ley orientada al incentivo de las energías renovables.", "Sí, ya que es la ley más actualizada y, por tanto, la única que tiene validez de cumplimiento desde su entrada en vigor.", "Sí, pero de manera concreta en la movilidad sostenible, la huella de carbono en la construcción y la consecución de objetivos a largo plazo."], "a": 3, "x": "Movilidad (recarga), huella de carbono en construcción y objetivos 2050."}, {"tema": 1, "n": 8, "q": "¿Qué aporta una certificación energética en un proceso energético?", "o": ["Es un documento informativo.", "Es un documento de control legal.", "Establece una relación contractual entre vendedor y comprador.", "Es una pegatina acreditativa."], "a": 0, "x": "Documento de carácter descriptivo-informativo."}, {"tema": 1, "n": 9, "q": "El nivel de consumo de energía por medio de electricidad y combustibles fósiles se categoriza como:", "o": ["Demanda básica de producción global.", "Consumos de primera necesidad.", "Consumos no sostenibles.", "No tiene categorización, únicamente es una variable cuantitativa."], "a": 1, "x": "Deducida: el temario separa instalaciones de primera y segunda necesidad (eléctricas y fósiles). Dudosa."}, {"tema": 1, "n": 10, "q": "Señala, de los que vienen a continuación, el aspecto fundamental de la eficiencia energética:", "o": ["Abaratamiento de los costes.", "Racionalidad de uso.", "Aplicación de políticas energéticas.", "Reducción de la huella ambiental."], "a": 1, "x": "La definición habla de uso y consumo racional."}, {"tema": 2, "n": 1, "q": "¿Qué documento básico del Código Técnico de la Edificación se aplica para el estudio de la eficiencia energética?", "o": ["CTE DB – HR.", "CTE DB – AE.", "CTE DB – HE.", "Todos los documentos básicos tienen aplicaciones de eficiencia energética."], "a": 2, "x": "DB-HE, Ahorro de energía."}, {"tema": 2, "n": 2, "q": "¿Recogen las exigencias básicas la aplicación de energías renovables de algún tipo?", "o": ["Sí, concretamente para la obtención de ACS y producción eléctrica.", "Sí, la aplicación de energías renovables en el ámbito de la iluminación.", "No, estos criterios se definen en otros documentos más específicos.", "No, solo se limitan a definiciones constructivas."], "a": 0, "x": "HE4 (ACS) y HE5 (electricidad)."}, {"tema": 2, "n": 3, "q": "¿En qué criterio de eficiencia energética basa el RITE la aplicación de su contenido?", "o": ["En la mejora de la calidad del aire.", "En la reducción del consumo energético a nivel nacional.", "En la modernidad de las máquinas e instalaciones.", "En el cumplimiento de prestaciones y objetivos relativos a la calidad de ocupación de una edificación."], "a": 3, "x": "Deducida: el RITE persigue el cumplimiento de prestaciones y objetivos (incluida la calidad del aire). Dudosa frente a la A."}, {"tema": 2, "n": 4, "q": "¿En qué procesos interviene y es el responsable el director de una instalación térmica?", "o": ["En los últimos procesos de verificación y certificación.", "En la recepción, instalación, verificación y certificación.", "Solo en la recepción y la certificación.", "Ninguna de las anteriores es correcta."], "a": 1, "x": "Recepción, instalación, verificación y certificado."}, {"tema": 2, "n": 5, "q": "¿Qué función y objetivo tienen las asociaciones de mantenimiento integral?", "o": ["Monopolizar el mercado de las instalaciones térmicas.", "Unificar las empresas especializadas en el mantenimiento.", "Desarrollar un proceso formativo integral para mantenedores.", "Ninguna de las anteriores."], "a": 1, "x": "Deducida: no está desarrollado en Ideas clave. Dudosa."}, {"tema": 2, "n": 6, "q": "La certificación energética es un proceso:", "o": ["Cualitativo de conclusiones cuantitativas.", "Cuantitativo de conclusiones cuantitativas.", "Cualitativo de conclusiones cualitativas.", "Cuantitativo de conclusiones cualitativas."], "a": 3, "x": "Medición cuantitativa con resolución cualitativa."}, {"tema": 2, "n": 7, "q": "¿Qué elemento diferencial tienen las edificaciones industriales y terciarias de cara a la certificación?", "o": ["Su tamaño o escala.", "Su ubicación geográfica.", "El número de edificaciones que existen.", "La igualdad en el estudio de todos sus procesos."], "a": 0, "x": "Tamaño o escala."}, {"tema": 2, "n": 8, "q": "La certificación energética es un comienzo para:", "o": ["El análisis económico de una empresa.", "Mejorar la concienciación ambiental.", "El desarrollo de un sistema de gestión o auditoría energética.", "El desarrollo de una subempresa especializada para el cumplimiento de los criterios energéticos."], "a": 2, "x": "Base para un sistema de gestión o una auditoría."}, {"tema": 2, "n": 9, "q": "HULC es una herramienta de certificación energética que basa su funcionamiento en:", "o": ["La posibilidad de incorporar el modelado tridimensional del edificio.", "La obtención de resultados infalibles.", "La correcta formación de su usuario.", "Que todos sus resultados son positivos y eficientes."], "a": 0, "x": "Modelado 3D."}, {"tema": 2, "n": 10, "q": "¿Por qué un usuario elegiría la aplicación CE3X en detrimento de la HULC?", "o": ["Porque es más barata.", "Porque CE3X es solo para edificaciones industriales.", "Por su facilidad de uso e intuición.", "Ninguna de las anteriores."], "a": 2, "x": "Facilidad e intuición."}]</script>
+<script id="testdata" type="application/json">[{"tema": 1, "n": 1, "q": "A raíz de la definición, ¿cómo definirías la eficiencia energética?", "o": ["Una disciplina que se encarga de la investigación y regulación del uso y consumo racional de la energía.", "Un conjunto de conocimientos constatados científicamente mediante la aplicación de las directivas europeas y la legislación de cada país.", "Una rama específica de la física aplicada en los criterios de las edificaciones y la industria.", "Ninguna de las anteriores."], "a": 0, "x": "Definición literal de Ideas clave."}, {"tema": 1, "n": 2, "q": "Conforme a lo explicado en la asignatura, el proceso de producción y consumo de la energía es:", "o": ["Exponencial (crece de manera desorbitada en cada fase).", "Unidireccional (sigue un proceso lógico de desarrollo creciente lineal).", "Cíclico (se repite una y otra vez).", "Ninguna de las anteriores."], "a": 1, "x": "«El ciclo de producción y difusión es esencialmente unidireccional»."}, {"tema": 1, "n": 3, "q": "¿Qué elementos de la energía han propiciado la creación de las diferentes directivas europeas y sus transposiciones?", "o": ["El aumento desmedido de su precio de producción y consumo.", "El crecimiento demográfico, conllevando un aumento de la demanda.", "Los costes de producción, derivados de la reducción de recursos naturales en el planeta.", "Ninguna de las anteriores."], "a": 2, "x": "Deducida: el temario habla del coste económico de producción y del coste ambiental. Dudosa."}, {"tema": 1, "n": 4, "q": "¿Qué novedad aporta la normativa 20102018/31844/UE?", "o": ["Se trata de una transposición que no modifica aspectos esenciales de la Directiva 2010/31/UE de aplicación hasta el momento.", "La regularización de los cánones de aplicación para edificaciones y corporaciones relativas a la producción industrial.", "La definición de nuevos objetivos temporales, concretando cuantitativamente los objetivos a cumplir.", "La reducción drástica del volumen de emisiones de gases de efecto invernadero."], "a": 2, "x": "Corre los objetivos a 2030/2050 y los hace cuantitativos."}, {"tema": 1, "n": 5, "q": "¿Sobre qué energías establecen restricciones las directivas europeas 2010 y 2018?", "o": ["Energías renovables, Iluminación, calefacción, agua caliente sanitaria y aire acondicionado.", "Iluminación, energías renovables, ventilación y agua caliente.", "Reciclaje de aguas pluviales, energías renovables e instalaciones térmicas.", "Coste energético de construcción, factura energética y energías renovables."], "a": 0, "x": "Calefacción, ACS, aire acondicionado, iluminación y renovables."}, {"tema": 1, "n": 6, "q": "¿Cuál es el objeto principal del RD 235/2013 y su transposición en el RD 564/2017?", "o": ["La elaboración del Plan Nacional conforme a la directiva UE.", "El procedimiento de certificación energética de edificios.", "La aprobación de los cánones de reducción 20/20/20.", "La unificación de criterios energéticos a nivel nacional."], "a": 1, "x": ""}, {"tema": 1, "n": 7, "q": "La ley 7/2021 de Transición Energética y Cambio Climático ¿afecta de manera directa al ámbito de la edificación y la industria?", "o": ["Sí, ya que identifica las tipologías edificatorias dentro de este marco, que no se hacía hasta la fecha.", "No afecta de manera concreta, ya que es una Ley orientada al incentivo de las energías renovables.", "Sí, ya que es la ley más actualizada y, por tanto, la única que tiene validez de cumplimiento desde su entrada en vigor.", "Sí, pero de manera concreta en la movilidad sostenible, la huella de carbono en la construcción y la consecución de objetivos a largo plazo."], "a": 3, "x": "Movilidad (recarga), huella de carbono en construcción y objetivos 2050."}, {"tema": 1, "n": 8, "q": "¿Qué aporta una certificación energética en un proceso energético?", "o": ["Es un documento informativo.", "Es un documento de control legal.", "Establece una relación contractual entre vendedor y comprador.", "Es una pegatina acreditativa."], "a": 0, "x": "Documento de carácter descriptivo-informativo."}, {"tema": 1, "n": 9, "q": "El nivel de consumo de energía por medio de electricidad y combustibles fósiles se categoriza como:", "o": ["Demanda básica de producción global.", "Consumos de primera necesidad.", "Consumos no sostenibles.", "No tiene categorización, únicamente es una variable cuantitativa."], "a": 1, "x": "Deducida: el temario separa instalaciones de primera y segunda necesidad (eléctricas y fósiles). Dudosa."}, {"tema": 1, "n": 10, "q": "Señala, de los que vienen a continuación, el aspecto fundamental de la eficiencia energética:", "o": ["Abaratamiento de los costes.", "Racionalidad de uso.", "Aplicación de políticas energéticas.", "Reducción de la huella ambiental."], "a": 1, "x": "La definición habla de uso y consumo racional."}, {"tema": 2, "n": 1, "q": "¿Qué documento básico del Código Técnico de la Edificación se aplica para el estudio de la eficiencia energética?", "o": ["CTE DB – HR.", "CTE DB – AE.", "CTE DB – HE.", "Todos los documentos básicos tienen aplicaciones de eficiencia energética."], "a": 2, "x": "DB-HE, Ahorro de energía."}, {"tema": 2, "n": 2, "q": "¿Recogen las exigencias básicas la aplicación de energías renovables de algún tipo?", "o": ["Sí, concretamente para la obtención de ACS y producción eléctrica.", "Sí, la aplicación de energías renovables en el ámbito de la iluminación.", "No, estos criterios se definen en otros documentos más específicos.", "No, solo se limitan a definiciones constructivas."], "a": 0, "x": "HE4 (ACS) y HE5 (electricidad)."}, {"tema": 2, "n": 3, "q": "¿En qué criterio de eficiencia energética basa el RITE la aplicación de su contenido?", "o": ["En la mejora de la calidad del aire.", "En la reducción del consumo energético a nivel nacional.", "En la modernidad de las máquinas e instalaciones.", "En el cumplimiento de prestaciones y objetivos relativos a la calidad de ocupación de una edificación."], "a": 3, "x": "Deducida: el RITE persigue el cumplimiento de prestaciones y objetivos (incluida la calidad del aire). Dudosa frente a la A."}, {"tema": 2, "n": 4, "q": "¿En qué procesos interviene y es el responsable el director de una instalación térmica?", "o": ["En los últimos procesos de verificación y certificación.", "En la recepción, instalación, verificación y certificación.", "Solo en la recepción y la certificación.", "Ninguna de las anteriores es correcta."], "a": 1, "x": "Recepción, instalación, verificación y certificado."}, {"tema": 2, "n": 5, "q": "¿Qué función y objetivo tienen las asociaciones de mantenimiento integral?", "o": ["Monopolizar el mercado de las instalaciones térmicas.", "Unificar las empresas especializadas en el mantenimiento.", "Desarrollar un proceso formativo integral para mantenedores.", "Ninguna de las anteriores."], "a": 1, "x": "El Tema 4 lo confirma: las AMI nacen para unificar las empresas especializadas."}, {"tema": 2, "n": 6, "q": "La certificación energética es un proceso:", "o": ["Cualitativo de conclusiones cuantitativas.", "Cuantitativo de conclusiones cuantitativas.", "Cualitativo de conclusiones cualitativas.", "Cuantitativo de conclusiones cualitativas."], "a": 3, "x": "Medición cuantitativa con resolución cualitativa."}, {"tema": 2, "n": 7, "q": "¿Qué elemento diferencial tienen las edificaciones industriales y terciarias de cara a la certificación?", "o": ["Su tamaño o escala.", "Su ubicación geográfica.", "El número de edificaciones que existen.", "La igualdad en el estudio de todos sus procesos."], "a": 0, "x": "Tamaño o escala."}, {"tema": 2, "n": 8, "q": "La certificación energética es un comienzo para:", "o": ["El análisis económico de una empresa.", "Mejorar la concienciación ambiental.", "El desarrollo de un sistema de gestión o auditoría energética.", "El desarrollo de una subempresa especializada para el cumplimiento de los criterios energéticos."], "a": 2, "x": "Base para un sistema de gestión o una auditoría."}, {"tema": 2, "n": 9, "q": "HULC es una herramienta de certificación energética que basa su funcionamiento en:", "o": ["La posibilidad de incorporar el modelado tridimensional del edificio.", "La obtención de resultados infalibles.", "La correcta formación de su usuario.", "Que todos sus resultados son positivos y eficientes."], "a": 0, "x": "Modelado 3D."}, {"tema": 2, "n": 10, "q": "¿Por qué un usuario elegiría la aplicación CE3X en detrimento de la HULC?", "o": ["Porque es más barata.", "Porque CE3X es solo para edificaciones industriales.", "Por su facilidad de uso e intuición.", "Ninguna de las anteriores."], "a": 2, "x": "Facilidad e intuición."}, {"tema": 3, "n": 1, "q": "¿Qué tipo de consideraciones se deben llevar a cabo en edificación?", "o": ["Consideraciones energéticas.", "Consideraciones económicas.", "A y B son correctas.", "Ninguna de las anteriores."], "a": 2, "x": ""}, {"tema": 3, "n": 2, "q": "¿Cuál es la energía predominante en un sistema de instalaciones de edificación?", "o": ["Energía primaria.", "Energía de constitución.", "Energía latente.", "La energía de menor coste."], "a": 0, "x": "La política energética se basa en el consumo de energías primarias."}, {"tema": 3, "n": 3, "q": "¿Qué aspecto aporta el condicionante económico a un sistema energético?", "o": ["La previsión de fondos económicos.", "El coste de las medidas aportadas.", "No aporta un valor diferencial.", "La incertidumbre."], "a": 3, "x": "Deducida: lo económico es lo más volátil y se decide con precios previstos. Dudosa."}, {"tema": 3, "n": 4, "q": "¿Qué factores equilibran la toma de decisiones del ámbito energético?", "o": ["Eficiencia y economía.", "Eficiencia y vida útil.", "Economía y coste.", "Impacto ambiental y emisiones."], "a": 0, "x": ""}, {"tema": 3, "n": 5, "q": "¿Cuál de los siguientes no se considera un criterio básico de diseño energético?", "o": ["La definición de instalaciones y equipos.", "El tiempo de construcción.", "Determinación de estrategias pasivas.", "El estudio climático y la ubicación."], "a": 1, "x": ""}, {"tema": 3, "n": 6, "q": "¿Qué factores se relacionan en el consumo energético?", "o": ["El rendimiento y el tipo de energía.", "La demanda y el rendimiento.", "El tiempo de funcionamiento y el coste.", "El volumen de ocupación y el coste económico."], "a": 1, "x": "Consumo = demanda / rendimiento."}, {"tema": 3, "n": 7, "q": "¿Qué factores encontramos en la ubicación como elementos de diseño?", "o": ["Factores de geografía y ubicación.", "Condiciones de contorno y definición material.", "Elementos estructurales y portantes.", "Condiciones microclimáticas y macroclimáticas."], "a": 3, "x": "Deducida: el estudio climático de la ubicación (variables térmicas, sol, humedad). Dudosa frente a la A."}, {"tema": 3, "n": 8, "q": "¿Todas las orientaciones aportan la misma carga energética?", "o": ["Sí, no presentan variación en este factor.", "Solo aquellas en las que haya huecos.", "No, cada fachada modifica sus valores en verano e invierno.", "Todas las anteriores son correctas."], "a": 2, "x": ""}, {"tema": 3, "n": 9, "q": "¿Cuáles de los siguientes factores no son tenidos en cuenta como calidad material?", "o": ["El aislamiento en fachada.", "Color y material del marco de los vidrios y ventanas.", "Tipo de vidrio.", "Encuentros, sellados y puentes térmicos."], "a": 1, "x": "Deducida: el temario habla de aislamiento, vidrios, huecos y encuentros; no del color del marco. Dudosa."}, {"tema": 3, "n": 10, "q": "¿Cuál es el mejor sistema de ventilación como ayuda a la demanda de energía frigorífica?", "o": ["La ventilación sencilla.", "La ventilación mecanizada.", "El light cooling.", "La ventilación cruzada."], "a": 3, "x": "Corriente pasante entre fachadas opuestas."}, {"tema": 4, "n": 1, "q": "¿Cuáles son los cuatro ámbitos principales de la eficiencia energética?", "o": ["Eficiencia, rendimiento, desarrollo e innovación.", "Rehabilitación, reforma, implantación e innovación.", "Rehabilitación, análisis, investigación e instalación.", "Análisis, certificación, ahorro e instalación."], "a": 2, "x": ""}, {"tema": 4, "n": 2, "q": "¿Cuál de las siguientes no es una empresa relacionada con la eficiencia energética?", "o": ["Empresas de rendimientos energéticos.", "Empresas de servicios energéticos.", "Empresas de eficiencia energética.", "Empresas de mantenimiento integral de servicios energéticos."], "a": 0, "x": "«Empresas de rendimientos energéticos» no es una categoría."}, {"tema": 4, "n": 3, "q": "¿Para qué surgen las Asociaciones de Mantenimiento Integral?", "o": ["Para regularizar el ámbito laboral de la energía.", "Para ofrecer servicios de mantenimiento al mejor precio.", "Para obtener ventajas fiscales en la creación de empresas de este tipo.", "Para unificar las empresas especializadas."], "a": 3, "x": ""}, {"tema": 4, "n": 4, "q": "¿Cuál es el servicio principal que ofrecen las asociaciones de EMISE al usuario potencial?", "o": ["Garantizar la formación de todos sus profesionales.", "Una especialización por sectores para una búsqueda acertada de empresas.", "Los honorarios más equilibrados conforme a la función que desempeñan.", "Informar del crecimiento del ámbito energético a nivel nacional."], "a": 1, "x": ""}, {"tema": 4, "n": 5, "q": "¿Qué es una empresa de servicios energéticos?", "o": ["Las empresas de instalación de todo tipo de equipos destinados al confort térmico.", "Aquellas que proporcionan servicios y herramientas de mejora de la eficiencia energética de las instalaciones o locales.", "Aquellas que garantizan el correcto funcionamiento de las instalaciones de un edificio.", "Ninguna de las anteriores."], "a": 1, "x": "Definición del RD 56/2016."}, {"tema": 4, "n": 6, "q": "¿Qué novedad ofrecen en sus procesos las ESE?", "o": ["La auditoría energética.", "La generación de un proyecto energético.", "El planteamiento de soluciones energéticas.", "La gestión y contratación de servicios y productos asociados al consumo energético."], "a": 3, "x": "Deducida: lo propio de la ESE es la gestión y contratación (contratos de rendimiento). (dudosa)"}, {"tema": 4, "n": 7, "q": "¿Qué tipos de relaciones contractuales existen en el ámbito de las empresas energéticas?", "o": ["Ahorros garantizados, ahorros compartidos y gestión de la energía.", "Ahorros consensuados, ahorros colaborativos y gestión de la energía.", "Ahorros garantizados, ahorros previstos y gestión de la energía.", "Ahorros garantizados, ahorros compartidos y distribución de la energía."], "a": 0, "x": ""}, {"tema": 4, "n": 8, "q": "¿Cuál es el componente deontológico fundamental de las empresas energéticas?", "o": ["El mantenimiento.", "La información.", "El cliente.", "La transparencia."], "a": 2, "x": "El código deontológico gira en torno al cliente."}, {"tema": 4, "n": 9, "q": "El desarrollo del sector energético como ámbito profesional ha impulsado el desarrollo, a través de la información directa con:", "o": ["La economía.", "La certificación de edificios.", "La construcción de nuevos edificios eficientes.", "Los clientes y usuarios."], "a": 3, "x": ""}, {"tema": 4, "n": 10, "q": "¿A qué nivel afecta el desarrollo de la eficiencia energética?", "o": ["Microeconómico.", "Macroeconómico.", "Ambas.", "Ninguna de las anteriores."], "a": 2, "x": ""}, {"tema": 5, "n": 1, "q": "¿Qué es la demanda energética?", "o": ["El volumen energético de consumo de cada individuo.", "La energía útil necesaria en el interior de una edificación.", "El coste energético de producción de cada vivienda.", "El valor asignado a cada usuario energético en función de sus costumbres."], "a": 1, "x": ""}, {"tema": 5, "n": 2, "q": "El alto nivel de ocupación de una edificación:", "o": ["Reduce la demanda energética.", "No afecta al nivel de demanda energética.", "Aumenta la demanda energética.", "Solo es condicionante en edificaciones terciarias."], "a": 2, "x": ""}, {"tema": 5, "n": 3, "q": "El factor de forma es un criterio energético:", "o": ["Geométrico.", "Analítico.", "Estadístico.", "Estético."], "a": 0, "x": ""}, {"tema": 5, "n": 4, "q": "Entre las diferentes energías renovables de aplicación a la industria, el CTE hace mención especial de aplicación a:", "o": ["Energía geotérmica.", "Energía eólica.", "Biomasa y pellets.", "Energía solar térmica y fotovoltaica."], "a": 3, "x": "El CTE establece la captación solar para la contribución mínima."}, {"tema": 5, "n": 5, "q": "El impacto ambiental de las instalaciones térmicas está relacionado con:", "o": ["Su alto tiempo de consumo y funcionamiento.", "El precio energético de su producción.", "El nivel de mantenimiento de las instalaciones.", "Ninguna de las anteriores es correcta."], "a": 0, "x": "Deducida: el tiempo de funcionamiento multiplica el impacto de consumo y de producción. (dudosa)"}, {"tema": 5, "n": 6, "q": "¿Qué criterios sirven para medir la calidad energética del espacio en su conjunto?", "o": ["La tipología edificatoria.", "El tiempo de reacción de las instalaciones.", "La energía primaria seleccionada.", "La ocupación del espacio construido."], "a": 1, "x": ""}, {"tema": 5, "n": 7, "q": "¿Qué es el VEEI?", "o": ["Valor de energía específica de industria.", "Volumen de energía y establecimientos de incidencia.", "Valor de eficiencia energética de iluminación.", "Valor de eficiencia energética de inmuebles."], "a": 2, "x": ""}, {"tema": 5, "n": 8, "q": "¿Qué herramientas propone el CTE de afección directa a la energía y calidad lumínicas?", "o": ["Los pulsadores temporizados.", "Los cebadores.", "Las bombillas incandescentes.", "Los sensores automáticos de presencia."], "a": 3, "x": ""}, {"tema": 5, "n": 9, "q": "¿Qué factores geométricos influyen en la iluminación natural?", "o": ["Volumen.", "Patios interiores.", "Distancias.", "Todas son correctas."], "a": 3, "x": ""}, {"tema": 5, "n": 10, "q": "¿Qué organismo se encarga de la estandarización de criterios aplicables a la eficiencia energética?", "o": ["El Ministerio de Industria.", "AENOR.", "El Ministerio para Transición Ecológica.", "Código Normativo Regulador de Edificaciones."], "a": 1, "x": ""}, {"tema": 6, "n": 1, "q": "¿Cuál es el objetivo final de las medidas de ejecución bioclimáticas?", "o": ["Mejorar el medio ambiente.", "Reducir las emisiones de CO2.", "La mejora de las condiciones del usuario final.", "Obtener un rendimiento económico de la aplicación bioclimática."], "a": 2, "x": ""}, {"tema": 6, "n": 2, "q": "La aplicación de procesos bioclimáticos de un edificio persigue:", "o": ["Generar y garantizar por sí mismo las condiciones habitables.", "Aplicar medidas objetivas a todas las edificaciones.", "Modernizar las instalaciones de una edificación.", "Integrar, en la fase proyectual, estrategias bioclimáticas."], "a": 0, "x": ""}, {"tema": 6, "n": 3, "q": "El usuario de una edificación bioclimática debe:", "o": ["Actuar como agente real de eficiencia energética.", "Utilizar su vivienda o edificio como ejemplo de buena praxis.", "Solicitar ayudas económicas gubernamentales.", "Multiplicar el ingreso para reducir las facturas."], "a": 0, "x": ""}, {"tema": 6, "n": 4, "q": "El principio de las passive house es basa en:", "o": ["La autoproducción de energías de consumo domésticas.", "La automatización de los procesos energéticos de la vivienda.", "Convertir las viviendas en invernaderos energéticos.", "La consecución de un impacto ambiental nulo en la vivienda."], "a": 3, "x": "Deducida a partir del texto de Ideas clave. (dudosa)"}, {"tema": 6, "n": 5, "q": "Cuando hablamos del diseño de envolventes, sus criterios afectan a:", "o": ["Geometría, cromatismo y materialidad.", "Escala y edad material de la envolvente.", "Estética y visibilidad de la envolvente.", "Todas las anteriores son correctas."], "a": 0, "x": ""}, {"tema": 6, "n": 6, "q": "¿Cuáles son los procesos a los que prestar atención en envolventes?", "o": ["Infiltración, ventilación y conducción.", "Puentes térmicos, ventilación y convección.", "Convección, conducción y radiación.", "Reflexión, producción y radiación."], "a": 2, "x": ""}, {"tema": 6, "n": 7, "q": "Según el CTE, las envolventes afectan a los espacios:", "o": ["Habitables bajo cubierta.", "No habitables sobre rasante.", "No habitables bajo cubierta.", "Todas las anteriores son correctas."], "a": 3, "x": ""}, {"tema": 6, "n": 8, "q": "Los criterios de diseño de estructuras en edificaciones bioclimáticas afectan a:", "o": ["Únicamente a los elementos en contacto con el terreno.", "Cimentación, forjados, pilares y cubiertas.", "Únicamente a los elementos en contacto con el aire.", "Todas son correctas."], "a": 1, "x": ""}, {"tema": 6, "n": 9, "q": "En la selección y diseño de acabados se pretende:", "o": ["La mejor inversión en relación coste-eficiencia de los productos.", "La selección únicamente de materiales reciclados.", "Los materiales de coste enérgico nulo.", "Únicamente los que cuenten con el sello de la CEE en materia energética."], "a": 0, "x": ""}, {"tema": 6, "n": 10, "q": "¿Es la edificación bioclimática la única viable en eficiencia energética?", "o": ["Sí, y se debe abogar por la ayuda económica para estos proyectos.", "No, ya que con una inversión en equipos e instalaciones es suficiente.", "Sí, la edificación bioclimática y la prefabricación son las alternativas más efectivas.", "No, pero incide en una gran cantidad de aspectos de la edificación."], "a": 3, "x": ""}]</script>
 <script>
 (function(){
 "use strict";
