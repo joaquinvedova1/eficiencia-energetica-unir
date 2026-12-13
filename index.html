@@ -257,7 +257,7 @@ mark{background:var(--yellow);color:inherit;border-radius:4px;padding:0 2px}
 </div>
 <div class="app">
 <aside id="side" aria-label="Índice">
-  <div class="brand"><div class="logo">EE</div><div><h1>Eficiencia Energética</h1><small>Edificación, Industria, Transporte y Servicios · UNIR</small><small class="ver" title="Versión del apunte">v0.3 · 13/12/2026</small></div></div>
+  <div class="brand"><div class="logo">EE</div><div><h1>Eficiencia Energética</h1><small>Edificación, Industria, Transporte y Servicios · UNIR</small><small class="ver" title="Versión del apunte">v0.4 · 13/12/2026</small></div></div>
   <div class="searchbox"><span>🔎</span><input id="search" type="search" autocomplete="off" placeholder="Buscar concepto, norma, tema, TP…" aria-label="Buscar en el apunte"></div>
   <div class="progressbox"><b>Progreso</b><div class="bar"><span id="progbar"></span></div><div class="mini" id="progtext">0/14 temas vistos · 0 %</div></div>
   <div class="side-title">Estudio</div>
@@ -1290,7 +1290,7 @@ mark{background:var(--yellow);color:inherit;border-radius:4px;padding:0 2px}
 
   <h3 id="t7-calderas">4. Calderas y quemadores</h3>
   <p class="def"><b>Rendimiento de una caldera:</b> relación entre la <b>energía primaria consumida</b> (combustible) y la <b>energía calorífica producida</b>.</p>
-  <p class="f">η caldera = energía útil producida / energía del combustible consumido</p>
+  <div class="f">η caldera = energía útil producida / energía del combustible consumido</div>
   <div class="cols2">
     <div><p><b>Según el recorrido del fluido</b></p>
       <ul><li><b>Acuotubular:</b> el <b>agua</b> va por tubos calentados por fuera por los gases.</li>
@@ -1493,9 +1493,9 @@ mark{background:var(--yellow);color:inherit;border-radius:4px;padding:0 2px}
     <tr><td>Calor de condensadores tirado al aire</td><td>Usarlo para <b>agua caliente</b></td></tr>
     <tr><td>Factor de potencia bajo → penalizaciones</td><td>Compensar reactiva</td></tr>
   </table></div>
-  <p class="f">COP = frío útil / electricidad consumida · 320 kWh de frío: con COP 2,4 → 133 kWh eléctricos; con COP 3,2 → 100 kWh (−25 %)</p>
-  <p class="f">Ahorro = (consumo inicial − optimizado) × precio · Electricidad: 216.000 kWh × 0,14 = 30.240 € · Gas: 198.000 kWh × 0,06 = 11.880 €</p>
-  <p class="f">CO₂ = kWh ahorrados × factor · 216.000 × 0,23 + 198.000 × 0,20 = 49,7 + 39,6 ≈ 89,4 t CO₂</p>
+  <div class="f">COP = frío útil / electricidad consumida · 320 kWh de frío: con COP 2,4 → 133 kWh eléctricos; con COP 3,2 → 100 kWh (−25 %)</div>
+  <div class="f">Ahorro = (consumo inicial − optimizado) × precio · Electricidad: 216.000 kWh × 0,14 = 30.240 € · Gas: 198.000 kWh × 0,06 = 11.880 €</div>
+  <div class="f">CO₂ = kWh ahorrados × factor · 216.000 × 0,23 + 198.000 × 0,20 = 49,7 + 39,6 ≈ 89,4 t CO₂</div>
   <p>Resultado: <b>−18 % de electricidad</b> (1.200.000 → 984.000 kWh) y <b>−22 % de gas</b> (900.000 → 702.000 kWh). Retorno esperado de 2 a 4 años.</p>
   <div class="disc"><p><b>El material de UNIR</b> da dos cifras que no salen de sus propias cuentas: dice que el ahorro económico «superaría los 55.000 €» y que se reducen <b>120 t CO₂</b>. Con sus números da <b>42.120 €</b> (30.240 + 11.880) y <b>≈ 89 t CO₂</b>. Si te lo preguntan, mostrá el cálculo.</p></div>
   <div class="tblw"><table>
@@ -1647,7 +1647,7 @@ mark{background:var(--yellow);color:inherit;border-radius:4px;padding:0 2px}
     <tr><td>Climatización (HVAC)</td><td>304</td><td>45.563</td><td>250.000</td><td>5,5 años</td></tr>
     <tr><td>Fotovoltaica</td><td>315</td><td>47.250</td><td>300.000</td><td>6,3 años</td></tr>
   </table></div>
-  <p class="f">Retorno simple = inversión / ahorro anual · Ahorro € = MWh × 1.000 × precio (0,15 €/kWh)</p>
+  <div class="f">Retorno simple = inversión / ahorro anual · Ahorro € = MWh × 1.000 × precio (0,15 €/kWh)</div>
   <div class="regla"><p><b>Los ahorros no se suman:</b> el LED reduce la demanda que cubriría la fotovoltaica. Orden lógico: <b>primero gestión y lo barato</b> (consumo base, LED), después climatización y <b>al final renovables, sobre la demanda ya reducida</b>. Y ojo: ajustar la potencia contratada (800 kW con máximo de 620 kW) <b>ahorra dinero, no energía</b>.</p></div>
 
   <h3 class="rep" id="t9-preg">¿Qué debería saber responder?</h3>
@@ -1745,9 +1745,9 @@ mark{background:var(--yellow);color:inherit;border-radius:4px;padding:0 2px}
   <div class="ojo"><p>Test: la correcta aplicación de las medidas depende de <b>coste económico, amortización y vida útil</b>. ¿Existe contenido mínimo? El temario responde <b>no</b> (cada auditor decide); la profesora aclaró que la norma (RD 56/2016 y UNE-EN 16247-1) sí fija mínimos. Para el test, la del temario.</p></div>
 
   <h3 id="t10-eco">5. Análisis económico: las tres fórmulas</h3>
-  <p class="f">Retorno simple (PB) = I / A &nbsp;·&nbsp; aceptable si PB &lt; vida útil / 2</p>
-  <p class="f">Beneficio/coste: B/C = VA / I = f · A / I &nbsp;·&nbsp; f = [1 − (1 + i)⁻ⁿ] / i &nbsp;·&nbsp; viable si B/C &gt; 1</p>
-  <p class="f">Rendimiento bruto: RBG = (A · n − I) / I &nbsp;·&nbsp; anual = RBG / n, conviene &gt; 20 %</p>
+  <div class="f">Retorno simple (PB) = I / A &nbsp;·&nbsp; aceptable si PB &lt; vida útil / 2</div>
+  <div class="f">Beneficio/coste: B/C = VA / I = f · A / I &nbsp;·&nbsp; f = [1 − (1 + i)⁻ⁿ] / i &nbsp;·&nbsp; viable si B/C &gt; 1</div>
+  <div class="f">Rendimiento bruto: RBG = (A · n − I) / I &nbsp;·&nbsp; anual = RBG / n, conviene &gt; 20 %</div>
   <p class="small">I = inversión (€) · A = ahorro anual (€) · n = vida útil (años) · i = tipo de interés · f = factor de valor actual (tabla de la figura 5 del tema).</p>
   <div class="disc"><p><b>El material de UNIR indica</b> RBG = (I − A·n) / I. La profesora lo corrigió en clase: es <b>(A·n − I) / I</b> (si no, una medida rentable daría negativo). Los umbrales «vida útil / 2» y «20 % anual» son <b>reglas orientativas</b>, no normativas.</p></div>
   <div class="ej"><p><b>Ejercicio de clase: LED.</b> I = 48.000 €; ahorro 108 MWh × 0,15 €/kWh → <b>A = 16.200 €/año</b>; n = 12 años; i = 5 % → f = 8,863.<br>PB = 48.000 / 16.200 ≈ <b>3,0 años</b> &lt; 6 ✔ · B/C = 8,863 × 16.200 / 48.000 ≈ <b>3,0</b> &gt; 1 ✔ · RBG = (16.200 × 12 − 48.000) / 48.000 ≈ 3,05 → ≈ <b>25 % anual</b> ✔ <span class="tag e">Ejemplo de clase</span></p></div>
@@ -1863,19 +1863,19 @@ mark{background:var(--yellow);color:inherit;border-radius:4px;padding:0 2px}
     <li><b>Combustibles:</b> cada depósito identificado; <b>una hoja de datos por combustible</b> con 12 meses.</li>
     <li><b>Iluminación</b> (CTE HE-3 y UNE-EN 12464-1): inventario de lámparas y luminarias (altura, tipo, potencia, equipo auxiliar), control y mantenimiento.</li>
   </ul>
-  <p class="f">Índice del local: K = (L · A) / (H · (L + A)) &nbsp;·&nbsp; H = altura de las luminarias sobre el plano de trabajo</p>
+  <div class="f">Índice del local: K = (L · A) / (H · (L + A)) &nbsp;·&nbsp; H = altura de las luminarias sobre el plano de trabajo</div>
   <div class="tblw"><table>
     <tr><th>K</th><th>&lt; 1</th><th>1 a 2</th><th>2 a 3</th><th>≥ 3</th></tr>
     <tr><td>Puntos de medida</td><td>4</td><td>9</td><td>16</td><td>25</td></tr>
   </table></div>
   <p>Se mide a <b>0,85 m</b> en zonas de trabajo y a nivel del suelo en zonas de paso.</p>
-  <p class="f">VEEI = P · 100 / (S · Em) &nbsp;[W/m² por cada 100 lux] &nbsp;·&nbsp; P = potencia total con auxiliares (W), S = superficie (m²), Em = iluminancia media mantenida (lux)</p>
+  <div class="f">VEEI = P · 100 / (S · Em) &nbsp;[W/m² por cada 100 lux] &nbsp;·&nbsp; P = potencia total con auxiliares (W), S = superficie (m²), Em = iluminancia media mantenida (lux)</div>
   <div class="disc"><p><b>El material de UNIR indica</b> VEEI = (P × <b>1000</b>) / (S × Em). En la clase se usó <b>P × 100</b>, que es la que da los valores comparables con el límite del CTE (3,0 en uso administrativo). Ideas clave también escribe «si K &lt; 3 → 25 puntos»; por la secuencia, es <b>K ≥ 3</b>.</p></div>
   <div class="ej"><p><b>Ejercicio 1.</b> a) Nave 20 × 12 m, luminarias a 4,85 m, plano a 0,85 m → H = 4,0; K = 240 / (4,0 · 32) = <b>1,88</b> → <b>9 puntos</b>. b) Oficinas de 120 m², 16 luminarias de 88 W (con balasto), 380 lux → P = 1.408 W; VEEI = 1.408 · 100 / (120 · 380) = <b>3,09</b> &gt; 3,0 del CTE, y 380 lux &lt; 500 de la UNE-EN 12464-1: <b>ineficiente e insuficiente</b>. <span class="tag e">Ejemplo de clase</span></p></div>
 
   <h3 id="t11-clima">4. Calefacción, frío y ventilación</h3>
   <p><b>Calefacción:</b> inventario de generadores por combustible, aplicación, material, tubos (pirotubular/acuotubular), tiro (natural/forzado), <b>rendimiento</b> (estándar, baja temperatura, condensación), encendido y <b>regulación</b> (todo/nada o modulante). También emisores, bombas y tuberías con su aislamiento. <b>Calderas de más de 100 kW: análisis de gases de combustión.</b> El confort no tiene valores objetivos: se valora según RITE, el auditor y los usuarios.</p>
-  <p class="f">Exceso de aire: λ = 21 / (21 − O₂) &nbsp;·&nbsp; Pérdidas por humos (Siegert, gas natural): qA = (Th − Ta) · (0,66 / (21 − O₂) + 0,009) &nbsp;·&nbsp; η ≈ 100 − qA</p>
+  <div class="f">Exceso de aire: λ = 21 / (21 − O₂) &nbsp;·&nbsp; Pérdidas por humos (Siegert, gas natural): qA = (Th − Ta) · (0,66 / (21 − O₂) + 0,009) &nbsp;·&nbsp; η ≈ 100 − qA</div>
   <div class="ej"><p><b>Ejercicio 2.</b> Caldera de 250 kW: O₂ 9,5 %, humos 290 °C, ambiente 20 °C. λ = 21/11,5 = <b>1,83</b>. qA = 270 · (0,66/11,5 + 0,009) = 17,9 % → <b>η ≈ 82 %</b>. Ajustando a O₂ 3 % y humos a 180 °C: qA = 160 · (0,66/18 + 0,009) = 7,3 % → <b>η ≈ 92 %</b>. Ahorro de gas ≈ 1 − 82/92 ≈ <b>11 %</b>. <span class="tag e">Ejemplo de clase</span></p></div>
   <p><b>Frío:</b> inventario por tipo, ciclo, fuentes, accionamiento, compresor, <b>fluido frigorígeno</b> y regulación; medir temperatura y humedad, caudal, velocidad y ruido.</p>
   <p><b>Ventilación:</b> el aire va <b>de locales secos a húmedos</b>; extracción en cuartos húmedos y cocinas con extracción propia. Ventiladores <b>axiales o centrífugos</b>. Se comprueba el <b>caudal mínimo del RITE</b> con el anemómetro y el mantenimiento. Ideas clave da reglas de aberturas (bocas de expulsión a ≥ 3 m de las de admisión; en híbrida, expulsión en cubierta ≥ 1 m y conductos verticales de hasta 6 plantas).</p>
@@ -1894,7 +1894,7 @@ mark{background:var(--yellow);color:inherit;border-radius:4px;padding:0 2px}
     <tr><td><b>Cuadrática</b></td><td><b>Bombas, ventiladores, compresores centrífugos</b> → aquí el variador ahorra más</td></tr>
     <tr><td>Potencia constante</td><td>Tornos, bobinadoras, fresadoras</td></tr>
   </table></div>
-  <p class="f">Carga del motor ≈ potencia absorbida × rendimiento / potencia nominal</p>
+  <div class="f">Carga del motor ≈ potencia absorbida × rendimiento / potencia nominal</div>
   <div class="ej"><p><b>Ejercicio 3.</b> Motor IE1 de 75 kW sin variador en un extractor; absorbe 35 kW con η 90 % → carga ≈ 35 × 0,90 / 75 ≈ <b>42 %</b>: sobredimensionado. Carga cuadrática: con variador, −20 % de velocidad → potencia ≈ 0,8³ ≈ <b>51 %</b>. Medida: variador y, al renovar, IE3/IE4 bien dimensionado. <span class="tag e">Ejemplo de clase</span></p></div>
 
   <h3 id="t11-caso">7. Caso de clase: de las preguntas a las medidas</h3>
@@ -2004,7 +2004,7 @@ mark{background:var(--yellow);color:inherit;border-radius:4px;padding:0 2px}
     <li><b>Resultados:</b> evaluación técnica, propuestas con amortización <b>&lt; 1 año, de 1 a 3 años y &gt; 3 años</b>, esquema del sistema, conclusiones. Se entrega en papel y digital al ayuntamiento.</li>
   </ol>
   <p>Tiene <b>la misma estructura de datos</b> que la auditoría de edificios. La diferencia: cambiar un criterio implica cambiar <b>muchas unidades a la vez</b>, y el consumo se relaciona con la <b>actividad</b> de cada vía (no es lo mismo una plaza que una avenida).</p>
-  <p class="f">Eficiencia energética: ε = S · Em / P &nbsp;[m²·lux/W] &nbsp;·&nbsp; S = superficie iluminada, Em = iluminancia media en servicio, P = potencia activa (con auxiliares)</p>
+  <div class="f">Eficiencia energética: ε = S · Em / P &nbsp;[m²·lux/W] &nbsp;·&nbsp; S = superficie iluminada, Em = iluminancia media en servicio, P = potencia activa (con auxiliares)</div>
   <p>El <b>nivel de iluminación</b> se clasifica con letras según el tipo de vía y la velocidad del tráfico (el material de UNIR dice que el 80 % de las clases son de vías de vehículos); relaciona <b>la superficie a iluminar y el rendimiento</b>.</p>
   <div class="ojo"><p>Test: auditoría de alumbrado y de edificación <b>mantienen la misma estructura de datos</b>. El nivel de iluminación relaciona <b>superficie y rendimiento del equipo</b>. En el resultado final: <b>relacionar el sistema con la actividad</b> (respuesta deducida).</p></div>
 
@@ -2017,7 +2017,7 @@ mark{background:var(--yellow);color:inherit;border-radius:4px;padding:0 2px}
     <tr><td><b>EA-03 Resplandor</b></td><td>Flujo hemisférico superior (FHS) según zona; zona urbana E3 ≤ 15 %</td></tr>
     <tr><td><b>EA-04 Régimen</b></td><td>Encendido y regulación a lo largo de la noche</td></tr>
   </table></div>
-  <p class="f">Em = media de la malla · Uo = Emin / Em · Flujo necesario: Φ = Em · S / (n · CU · fm) · Energía con regulación: E = P · [h − h_red · (1 − 0,5)]</p>
+  <div class="f">Em = media de la malla · Uo = Emin / Em · Flujo necesario: Φ = Em · S / (n · CU · fm) · Energía con regulación: E = P · [h − h_red · (1 − 0,5)]</div>
 
   <h3 id="t12-caso">5. Caso de clase: centro de mando CM-07</h3>
   <p><span class="tag e">Ejemplo de clase</span> Municipio de 25.000 habitantes. Quejas contradictorias: la calle residencial está «oscura» y el paseo «deslumbra». Una oferta propone «cambiar todo a LED y listo». Coste actual 8.325 €/año. 82 puntos, 10,75 kW, 4.250 h/año con fotocélula, 15 kW contratados.</p>
@@ -2260,7 +2260,7 @@ mark{background:var(--yellow);color:inherit;border-radius:4px;padding:0 2px}
     <li>Balastos electrónicos de regulación.</li>
     <li>Gestión, control y mantenimiento.</li>
   </ul>
-  <p class="f">VEEI = P · 100 / (S · Em) &nbsp;[W/m² por cada 100 lux] &nbsp;·&nbsp; 1 lux = 1 lumen/m²</p>
+  <div class="f">VEEI = P · 100 / (S · Em) &nbsp;[W/m² por cada 100 lux] &nbsp;·&nbsp; 1 lux = 1 lumen/m²</div>
   <div class="ojo"><p>Test: la eficiencia en iluminación se garantiza con <b>equipos eficientes + regulación y control adecuados al local</b> (no «todo a LED»). Un alumbrado terciario reduce consumos con <b>equilibrio entre confort y uso racional</b>.</p></div>
 
   <h3 id="t14-elec">4. Instalaciones eléctricas</h3>
@@ -2362,54 +2362,271 @@ mark{background:var(--yellow);color:inherit;border-radius:4px;padding:0 2px}
 <section class="part" id="tp">
   <p class="eyebrow">Aplicación práctica</p>
   <h2>Qué aprender de los trabajos prácticos</h2>
-  <p class="small">En construcción: se completa en la próxima versión.</p>
+  <p>Las tres actividades son la misma idea con distinto objeto: <b>mirar algo que consume energía, medir o estimar, comparar con una norma y proponer mejoras justificadas</b>. Es el esqueleto de una auditoría (Temas 9 a 11). No hace falta recordar los números de cada una: hace falta recordar <b>el razonamiento</b>.</p>
+  <div class="tblw"><table>
+    <tr><th>Actividad</th><th>Temas</th><th>Qué se hace</th><th>Herramientas clave</th><th>Estado</th></tr>
+    <tr><td>1 · Análisis energético de un local con cocina (grupal)</td><td>T2, T3, T5, T6, T14</td><td>Definir envolvente, clima, ventilación, iluminación y renovable de un edificio de 300 m²</td><td>U y K (DB-HE1) · caudal IDA (RITE) · VEEI · lúmenes · FV</td><td>Entregada 05/10/2026 · sin corrección todavía</td></tr>
+    <tr><td>2 · Laboratorios remotos (individual)</td><td>T10, T11</td><td>Medir con luxómetro, sonómetro y cámara termográfica y decir si VERIFICA o NO VERIFICA</td><td>UNE-EN 12464-1 · DB-HE3 · DB-HR · RD 486/1997</td><td>No la hiciste</td></tr>
+    <tr><td>3 · Plan de movilidad EcoCelulosa (grupal)</td><td>T13</td><td>Diagnóstico, problemas, medidas, implantación y KPIs de tres flujos de transporte</td><td>l → kWh → t CO₂ · l/100 km · secuencia de medidas · KPIs</td><td>Entregada · sin corrección todavía</td></tr>
+  </table></div>
+  <div class="regla"><p><b>Lo que se repite en las tres rúbricas:</b> hipótesis declaradas, fuente de cada dato, unidades, una conclusión clara por apartado (cumple / no cumple) y medidas concretas. La presentación y la ortografía suman 2 puntos de 10.</p></div>
+  <div class="ojo"><p>Los casos de clase de cada tema (planta alimentaria, lácteos, oficinas, nave metalúrgica, CM-07, oficinas en Madrid) siguen todos el mismo orden: <b>cuadrar los datos con las facturas → reparto por usos → indicadores → medidas en secuencia → retorno → priorizar</b>. Si en el examen aparece un caso práctico, ese es el guion.</p></div>
 </section>
 
 <section class="part" id="act1">
-  <p class="eyebrow">Actividad 1 · grupal</p>
-  <h2>Análisis energético de un local con cocina industrial</h2>
-  <p class="small">En construcción: se completa en la próxima versión.</p>
+  <p class="eyebrow">Actividad 1 · grupal · entregada 05/10/2026 · sin corrección todavía</p>
+  <h2>Análisis energético de un local público con cocina industrial</h2>
+  <p class="srcline">Fuentes: enunciado y rúbrica (gaeorg06_act1) · entrega del Grupo 3</p>
+
+  <h3>¿Qué pedían realmente?</h3>
+  <p>Un <b>informe técnico</b> (no un cálculo de dimensionado) sobre un edificio terciario de 300 m² con cocina industrial, en cuatro ámbitos: <b>sistema constructivo</b>, <b>iluminación</b>, <b>instalaciones térmicas</b> (clima, ventilación, frío) y <b>una energía renovable</b>. El enunciado dice explícitamente que <b>no hace falta certificación ni valoración económica</b>, y que se puede usar el Catálogo de Elementos Constructivos del CTE.</p>
+  <div class="tblw"><table>
+    <tr><th>Dato del enunciado <span class="tag t">Temario</span></th><th>Zona pública</th><th>Zona privada</th></tr>
+    <tr><td>Superficie útil · altura</td><td>180 m² · 3,20 m</td><td>120 m² · 2,50 m</td></tr>
+    <tr><td>Aforo</td><td>80 personas</td><td>15 personas</td></tr>
+    <tr><td>Vidrio / fachada</td><td>40 % / 60 %</td><td>5 % / 95 %</td></tr>
+    <tr><td>Demanda de climatización</td><td>24 kW</td><td>18 kW</td></tr>
+    <tr><td>Ventilación</td><td>Extraer 8 l/s·persona</td><td>4.800 m³/h con campana</td></tr>
+    <tr><td>Otros</td><td colspan="2">Planta rectangular 3:2 · cocina 90 kW eléctricos + 45 kW gas · cámara de 22 m³</td></tr>
+  </table></div>
+  <div class="tblw"><table>
+    <tr><th>Rúbrica</th><th>Puntos</th></tr>
+    <tr><td>Definición de la edificación</td><td>2</td></tr>
+    <tr><td>Sistemas constructivos e iluminación</td><td>3</td></tr>
+    <tr><td>Instalaciones y renovables</td><td>3</td></tr>
+    <tr><td>Presentación, maquetación, referencias</td><td>1,5</td></tr>
+    <tr><td>Ortografía</td><td>0,5</td></tr>
+  </table></div>
+
+  <h3>Conceptos del temario que entran</h3>
+  <ul>
+    <li><b>T2:</b> DB-HE (zona climática, transmitancias, K global, q<sub>sol;jul</sub>), DB-HE3 (VEEI), DB-HE4 (ACS renovable), RITE (IDA, recuperación de calor).</li>
+    <li><b>T3 y T6:</b> la envolvente primero; conducción, convección, radiación; puentes térmicos.</li>
+    <li><b>T7 y T8:</b> frío industrial (cámara), extracción de cocina.</li>
+    <li><b>T14:</b> climatización a carga parcial, zonificación, ventilación por CO₂, LED con regulación.</li>
+  </ul>
+
+  <h3>Cómo razonarlo (en orden)</h3>
+  <ol class="metodo">
+    <li><b>Hipótesis</b> que el enunciado no da: ubicación y zona climática, orientación, horario, si es obra nueva. Sin zona climática no hay valores límite.</li>
+    <li><b>Geometría:</b> 3:2 y 300 m² → 21,21 × 14,14 m. En una sola planta, cubierta y solera pesan mucho en la envolvente.</li>
+    <li><b>Envolvente:</b> elegir solución del Catálogo, calcular U y comprobar contra el límite; el vidrio de la zona pública es el punto crítico (40 %).</li>
+    <li><b>Instalaciones térmicas</b> por zona (usos y horarios distintos), con el caudal de ventilación y su consecuencia normativa.</li>
+    <li><b>Iluminación</b> por recinto: nivel de la UNE-EN 12464-1 → potencia → VEEI frente al límite.</li>
+    <li><b>Renovable:</b> la que mejor case con el perfil de consumo (eléctrico, diurno) y el espacio disponible.</li>
+  </ol>
+
+  <h3>Qué hizo la solución del grupo</h3>
+  <p><span class="tag h">Hipótesis de un TP</span> Madrid, zona climática <b>D3</b>; lado mayor este-oeste; restaurante abierto 12 h/día, 330 días/año; obra nueva.</p>
+  <div class="tblw"><table>
+    <tr><th>Ámbito</th><th>Solución propuesta <span class="tag s">Solución propuesta</span></th></tr>
+    <tr><td>Envolvente</td><td>Estructura metálica y <b>panel sándwich PIR</b> (100 mm fachada, 120 mm cubierta, λ 0,025). Vidrio bajo emisivo con argón y control solar (Ug 1,0; g 0,38) porque el doble vidrio del Catálogo (1,85 W/m²K) no llegaba al límite de 1,80. Envolvente <b>40 % por debajo del K máximo</b>; los huecos son el 7 % de la superficie y el 32 % de las pérdidas.</td></tr>
+    <tr><td>Climatización</td><td>Zona pública: <b>VRF</b> con cassettes (ocupación y cargas variables). Zona privada: sistema independiente. 42 kW en total → memoria técnica (5 a 70 kW, RITE).</td></tr>
+    <tr><td>Ventilación</td><td>80 × 8 l/s = <b>640 l/s (0,64 m³/s)</b>, IDA 3. Como supera <b>0,5 m³/s</b>, el RITE obliga a <b>recuperar calor</b>; regulación por CO₂. Campana de 4.800 m³/h con <b>aire de compensación</b>.</td></tr>
+    <tr><td>Frío</td><td>Cámara modular independiente, control propio; potencia a calcular aparte (RD 552/2019).</td></tr>
+    <tr><td>Iluminación</td><td>LED en todo; método de los lúmenes P = Em·S/(η·CU·FM). Sala: 200 lx × 180 m² → 75.000 lm → 625 W → <b>VEEI 1,74</b> frente al límite de 8 (restauración). DALI, sensores de luz natural y presencia.</td></tr>
+    <tr><td>Renovable</td><td><b>FV de autoconsumo ~30 kWp</b> en cubierta (cubre ~1/3 de la electricidad) + <b>aerotermia para ACS</b> (640 l/día → 60 % renovable por HE4).</td></tr>
+  </table></div>
+
+  <h3>Correcciones de la profesora</h3>
+  <p class="small">Todavía no hay corrección. Cuando llegue, se agrega acá sin tocar el resto.</p>
+
+  <div class="regla"><p><b>Regla reutilizable:</b> en cualquier análisis de un edificio, <b>1) declará la zona climática</b>, <b>2) verificá cada elemento contra su límite</b> y decí cumple/no cumple, <b>3) mirá el número que «dispara» una obligación</b> (0,5 m³/s → recuperador; 100 l/día de ACS → HE4; 5-70 kW → memoria técnica) y <b>4) cerrá con la renovable que case con el perfil horario</b>.</p></div>
 </section>
 
 <section class="part" id="act2">
-  <p class="eyebrow">Actividad 2 · individual</p>
+  <p class="eyebrow">Actividad 2 · individual · no la hiciste</p>
   <h2>Laboratorios remotos: medir para auditar</h2>
-  <p class="small">En construcción: se completa en la próxima versión.</p>
+  <p class="srcline">Fuente: presentación de la Actividad 2 (LabsLand)</p>
+
+  <h3>¿Qué pedían realmente?</h3>
+  <p>Usar en un laboratorio remoto tres equipos de medida (<b>luxómetro, sonómetro y cámara termográfica</b>), elegir <b>3 escenarios por equipo</b> (9 en total), anotar valores <b>máximo y mínimo</b>, compararlos con la norma y concluir <b>VERIFICA o NO VERIFICA</b>, cerrando con una mejora. Es la <b>fase de campo</b> de la auditoría (RD 56/2016, UNE-EN 16247).</p>
+  <div class="tblw"><table>
+    <tr><th>Equipo</th><th>Pregunta</th><th>Norma de referencia</th></tr>
+    <tr><td>Luxómetro</td><td>¿Hay luz adecuada para la tarea? Por encima: deslumbramiento. Por debajo: penumbra.</td><td>CTE DB-HE3 · UNE-EN 12464-1 · RD 486/1997</td></tr>
+    <tr><td>Sonómetro</td><td>¿El ruido permite la actividad? Si no, ¿aislamiento o protección?</td><td>CTE DB-HR, rangos según uso</td></tr>
+    <tr><td>Cámara termográfica</td><td>¿Dónde se pierde el calor? Frentes de forjado, pilares, carpinterías, cajas de persiana</td><td>Criterios de confort y envolvente</td></tr>
+  </table></div>
+  <p>Rúbrica: 2,5 puntos por equipo, 1,5 presentación y normativa, 0,5 ortografía. 5-8 páginas.</p>
+
+  <h3>Cómo razonar cada escenario (cinco pasos)</h3>
+  <ol class="metodo">
+    <li><b>Escenario:</b> título literal y por qué se elige.</li>
+    <li><b>Mediciones:</b> máximo y mínimo con unidades (lx, dB(A), °C).</li>
+    <li><b>Referencia:</b> valor exigido y norma que lo fija.</li>
+    <li><b>Conclusión:</b> VERIFICA o NO VERIFICA, y qué supone para el uso.</li>
+    <li><b>Mejora:</b> medida concreta y efecto esperado.</li>
+  </ol>
+  <div class="ojo"><p>El error que la profesora marcó como típico: <b>describir el aparato o copiar la norma sin compararla con la medición</b>. Un escenario sin VERIFICA / NO VERIFICA queda incompleto.</p></div>
+
+  <h3>Lo que tenés que saber aunque no la hayas hecho</h3>
+  <ul>
+    <li>Cómo se usa cada equipo y qué mide: está en el <a href="#/t11">Tema 11</a> (analizador de redes, de gases, luxómetro, caudalímetro, termografía, anemómetro).</li>
+    <li>Cuántos puntos medir con luxómetro (índice K) y a qué altura (0,85 m): Tema 11.</li>
+    <li>La termografía es <b>cualitativa</b>, necesita salto térmico y buenas condiciones (sin sol ni viento): Temas 6 y 11.</li>
+  </ul>
+
+  <div class="regla"><p><b>Regla reutilizable:</b> <b>medida → referencia → veredicto → mejora</b>. Sirve para cualquier pregunta de examen del tipo «el auditor mide X, ¿qué concluye?».</p></div>
 </section>
 
 <section class="part" id="act3">
-  <p class="eyebrow">Actividad 3 · grupal</p>
-  <h2>Plan de movilidad sostenible EcoCelulosa</h2>
-  <p class="small">En construcción: se completa en la próxima versión.</p>
+  <p class="eyebrow">Actividad 3 · grupal · proyecto transversal · sin corrección todavía</p>
+  <h2>Plan de movilidad sostenible para EcoCelulosa S.A.</h2>
+  <p class="srcline">Fuentes: enunciado (gaeorg06_act3) · presentación de la clase · anexo de cálculo del grupo (Excel)</p>
+
+  <h3>¿Qué pedían realmente?</h3>
+  <p>Un <b>plan de movilidad sostenible</b> (máximo 6 páginas) para una papelera de Vegadeo (Asturias) que cubra <b>tres flujos</b>: desplazamientos de los trabajadores, transporte de materia prima y distribución del producto. La clave según la profesora: <b>no resumir el Tema 13, sino aplicarlo con los datos del caso</b>.</p>
+  <div class="tblw"><table>
+    <tr><th>Flujo</th><th>Quién</th><th>Combustible</th><th>l/mes</th></tr>
+    <tr><td rowspan="3">Trabajadores</td><td>20 empleados, 30 km/día</td><td>Gasóleo B10</td><td>115 × 20 = 2.300</td></tr>
+    <tr><td>25 empleados, 25 km/día</td><td>Gasolina E10</td><td>120 × 25 = 3.000</td></tr>
+    <tr><td>35 empleados, 15 km/día</td><td>Gasolina E10</td><td>80 × 35 = 2.800</td></tr>
+    <tr><td>Materia prima</td><td>2 camiones propios</td><td>Gasóleo B10</td><td>1.050</td></tr>
+    <tr><td rowspan="2">Distribución</td><td>Reparto Rápido S.L.</td><td>Gasóleo B10</td><td>1.000</td></tr>
+    <tr><td>Turismo comercial</td><td>Gasolina E10</td><td>250</td></tr>
+    <tr><td colspan="3"><b>Total</b> (120 empleados más van a pie)</td><td><b>10.400</b></td></tr>
+  </table></div>
+  <div class="tblw"><table>
+    <tr><th>Rúbrica</th><th>Puntos</th><th>Qué pedía la profesora</th></tr>
+    <tr><td>Diagnóstico</td><td>2</td><td>Datos, supuestos y cálculos de energía y CO₂</td></tr>
+    <tr><td>Problemas</td><td>2</td><td>Priorizados por impacto, no solo listados</td></tr>
+    <tr><td>Propuestas</td><td><b>3</b></td><td>Concretas, realistas y cuantificadas (l, kWh, t CO₂, €)</td></tr>
+    <tr><td>Implantación</td><td>1</td><td>Recursos, plazos, obstáculos</td></tr>
+    <tr><td>Seguimiento</td><td>2</td><td>KPIs con línea base y meta</td></tr>
+  </table></div>
+
+  <h3>Conceptos del temario que entran</h3>
+  <ul>
+    <li>Pirámide de la movilidad y plan de movilidad de empresa (<a href="#/t13">Tema 13</a>).</li>
+    <li>Conducción eficiente, etiquetado, eléctricos, gas natural e hidrógeno: siete bloques que la profesora pidió aplicar.</li>
+    <li>Ley 9/2025 (planes obligatorios con &gt; 200 trabajadores o 100 por turno) y RD 837/2002.</li>
+    <li>De los Temas 8 a 12: cuantificar en kWh, € y CO₂, calcular en secuencia y cerrar con KPIs.</li>
+  </ul>
+
+  <h3>Cómo razonarlo</h3>
+  <ol class="metodo">
+    <li><b>Declarar el supuesto de lectura</b> de los datos (la profesora lo pidió: «consumo mensual por empleado, con 30/25/15 km por trayecto»).</li>
+    <li><b>Litros → kWh → t CO₂</b> con factores oficiales citados, y <b>l/100 km</b> para ver si los consumos son razonables.</li>
+    <li><b>Ver dónde está el problema:</b> el 40 % de la plantilla que va en coche genera el <b>78 %</b> del combustible. El 60 % que camina es una fortaleza.</li>
+    <li><b>Medidas por flujo</b>, cuantificadas y aplicadas en secuencia (para no contar dos veces el mismo ahorro).</li>
+    <li><b>KPIs</b> con línea base, meta, plazo, responsable, fuente y frecuencia.</li>
+  </ol>
+
+  <h3>Qué hizo la solución del grupo</h3>
+  <p><span class="tag h">Hipótesis de un TP</span> 22 días laborables/mes; factores MITECO: B10 ≈ <b>9,98 kWh/l y 2,41 kg CO₂/l</b> (solo fracción fósil), E10 ≈ <b>8,51 kWh/l y 2,13 kg CO₂/l</b>; electricidad 0,107 kg CO₂/kWh; camiones a 33 l/100 km de referencia.</p>
+  <div class="tblw"><table>
+    <tr><th>Línea base <span class="tag s">Solución propuesta</span></th><th>Valor</th></tr>
+    <tr><td>Energía final</td><td>≈ 1.139 MWh/año</td></tr>
+    <tr><td>Emisiones</td><td>≈ <b>281 t CO₂/año</b> (trabajadores 77 %)</td></tr>
+    <tr><td>Consumo medio de los coches de los trabajadores</td><td>≈ <b>10,5 l/100 km</b> (alto frente a 5,5-6,5 homologados: conducción poco eficiente, arranques en frío o coches viejos)</td></tr>
+    <tr><td>Intensidad</td><td>0,82 kg CO₂/t de celulosa · 3,33 kWh/t</td></tr>
+  </table></div>
+  <div class="tblw"><table>
+    <tr><th>Medida</th><th>Flujo</th><th>t CO₂/año evitadas</th></tr>
+    <tr><td>M1 Bici eléctrica (5 personas del grupo de 15 km)</td><td>Trabajadores</td><td>10,6</td></tr>
+    <tr><td><b>M2 Ruta de empresa en bus</b> (capta 1 de cada 2 conductores)</td><td>Trabajadores</td><td><b>79,3</b></td></tr>
+    <tr><td>M3 Coche compartido</td><td>Trabajadores</td><td>12,8</td></tr>
+    <tr><td>M4 Puntos de recarga para coches eléctricos</td><td>Trabajadores</td><td>15,1</td></tr>
+    <tr><td>M5 Conducción eficiente (−7 %)</td><td>Trabajadores</td><td>5,1</td></tr>
+    <tr><td>M6 Telemetría y rutas en camiones</td><td>Materia prima</td><td>3,0</td></tr>
+    <tr><td>M7 HVO100 en camiones propios</td><td>Materia prima</td><td>27,4</td></tr>
+    <tr><td>M8 Criterios ambientales en el contrato de distribución</td><td>Distribución</td><td>15,9</td></tr>
+    <tr><td>M9 Turismo comercial eléctrico y videollamadas</td><td>Distribución</td><td>5,7</td></tr>
+    <tr><td><b>Total</b></td><td></td><td><b>≈ 175 (−62 %)</b></td></tr>
+  </table></div>
+  <p>Combustible −50 % (10.400 → 5.197 l/mes); coche con un ocupante del 40 % al 14 %. KPIs: reparto modal, uso de la ruta, l/mes, kg CO₂/t, l/100 km de camiones, % km eléctricos, % HVO, movilidad activa e indicador ISO 50006 (kWh/t). La intermodalidad hacia Europa (tren o barco) quedó como estudio de viabilidad.</p>
+  <div class="disc"><p>Esto sale del <b>anexo de cálculo</b> que preparó una compañera. El documento final del TP vino dañado dentro del .rar, así que no se pudo contrastar con lo que entregaron. Si me lo pasás suelto, lo actualizo.</p></div>
+
+  <h3>Correcciones de la profesora</h3>
+  <p class="small">Todavía no hay corrección.</p>
+
+  <div class="regla"><p><b>Regla reutilizable:</b> en movilidad, <b>el flujo con más litros manda</b> (casi siempre, ir al trabajo en coche solo). Convertí todo a la misma unidad (kWh y t CO₂), atacá primero el flujo mayor siguiendo la pirámide (a pie y bici → transporte colectivo → compartido → eléctrico), calculá en secuencia y cerrá con KPIs medibles.</p></div>
 </section>
 
 <section class="part" id="formulario">
   <p class="eyebrow">Repaso</p>
   <h2>Formulario mínimo</h2>
+  <p class="small">Las fórmulas que aparecen en el material y en las clases, en un solo lugar. Las de auditoría (T10) y alumbrado (T11–T12) son las que más se usan en ejercicios.</p>
   <div class="tblw"><table>
     <tr><th>Tema</th><th>Fórmula</th><th>Para qué</th></tr>
-    <tr><td>T2</td><td>Caudal = ocupación × caudal por persona (l/s × 3,6 = m³/h)</td><td>Ventilación</td></tr>
+    <tr><td>T2</td><td>Caudal = ocupación × caudal por persona (l/s × 3,6 = m³/h)</td><td>Ventilación (RITE)</td></tr>
+    <tr><td>T3</td><td>Consumo = Demanda / Rendimiento</td><td>Relación demanda–consumo</td></tr>
+    <tr><td>T7–T8</td><td>COP = frío útil / electricidad consumida</td><td>Equipos de frío y bombas de calor</td></tr>
+    <tr><td>T7</td><td>Potencia ∝ velocidad³ (80 % de caudal ≈ 50 % de potencia, 0,8³ ≈ 0,51)</td><td>Por qué un variador ahorra tanto en bombas y ventiladores</td></tr>
+    <tr><td>T8</td><td>Ahorro € = kWh ahorrados × precio · CO₂ = kWh × factor de emisión</td><td>Cuantificar una mejora</td></tr>
+    <tr><td>T10</td><td>PB = I / A (aceptable si PB &lt; vida útil / 2)</td><td>Retorno simple</td></tr>
+    <tr><td>T10</td><td>B/C = f · A / I, con f = [1 − (1 + i)⁻ⁿ] / i (viable si &gt; 1)</td><td>Beneficio/coste</td></tr>
+    <tr><td>T10</td><td>RBG = (A · n − I) / I; anual = RBG / n (conviene &gt; 20 %)</td><td>Rendimiento bruto</td></tr>
+    <tr><td>T11</td><td>K = (L · A) / (H · (L + A))</td><td>Índice del local</td></tr>
+    <tr><td>T5, T11</td><td>VEEI = P · 100 / (S · Em) [W/m² por 100 lux]</td><td>Eficiencia de iluminación interior</td></tr>
+    <tr><td>T11</td><td>λ = 21 / (21 − O₂) · qA = (Th − Ta) · (0,66 / (21 − O₂) + 0,009) · η ≈ 100 − qA</td><td>Rendimiento de caldera (Siegert, gas natural)</td></tr>
+    <tr><td>T11</td><td>Carga ≈ potencia absorbida × rendimiento / potencia nominal</td><td>Motor sobredimensionado</td></tr>
+    <tr><td>T12</td><td>ε = S · Em / P [m²·lux/W]</td><td>Eficiencia del alumbrado exterior</td></tr>
+    <tr><td>T12</td><td>Uo = Emin / Em · Φ = Em · S / (n · CU · fm)</td><td>Uniformidad y flujo necesario</td></tr>
   </table></div>
+  <div class="ojo">🎯 OJO EXAMEN: VEEI y ε van al revés. En el VEEI, cuanto <b>menor</b>, mejor (W por cada 100 lux). En ε, cuanto <b>mayor</b>, mejor (m²·lux por W).</div>
 </section>
 <section class="part" id="cifras">
   <p class="eyebrow">Repaso</p>
   <h2>Cifras que sí hay que saber</h2>
-  <p class="small">Se completa a medida que se suman temas.</p>
+  <div class="tblw"><table>
+    <tr><th>Cifra</th><th>Qué es</th><th>Tema</th></tr>
+    <tr><td>20-20-20</td><td>Objetivos 2020: GEI −20 %, eficiencia +20 %, renovables 20 %</td><td>T1</td></tr>
+    <tr><td>70 kW / 5 kW</td><td>RITE: desde 70 kW, proyecto; desde 5 kW, memoria técnica</td><td>T2</td></tr>
+    <tr><td>3 años · 90/15 días</td><td>RITE: garantía y plazos para subsanar</td><td>T2</td></tr>
+    <tr><td>&gt; 1.000 h/año</td><td>Free cooling obligatorio por RITE</td><td>T3</td></tr>
+    <tr><td>15 kWh/m²·año · 0,6 h⁻¹</td><td>Passivhaus: demanda y estanqueidad</td><td>T6</td></tr>
+    <tr><td>≥ 250 trabajadores o &gt; 50 M€</td><td>Empresas obligadas a auditar (RD 56/2016)</td><td>T9</td></tr>
+    <tr><td>&gt; 85 % · 4 años</td><td>Consumo que tiene que cubrir la auditoría, medido · vigencia</td><td>T9</td></tr>
+    <tr><td>10 TJ / 85 TJ</td><td>Umbrales de la Directiva 2023/1791 (dato de clase)</td><td>T9</td></tr>
+    <tr><td>PB &lt; vida útil / 2 · B/C &gt; 1 · RBG anual &gt; 20 %</td><td>Criterios de viabilidad</td><td>T10</td></tr>
+    <tr><td>21 % O₂</td><td>Oxígeno del aire, base del cálculo de λ</td><td>T11</td></tr>
+  </table></div>
+  <p class="small">Si una cifra no coincide con lo que recordás, mandá la del tema: ahí está con su contexto.</p>
 </section>
 <section class="part" id="atajos">
   <p class="eyebrow">Repaso</p>
   <h2>Atajos mentales</h2>
-  <ul class="atajos"><li><b>HE0 consume, HE1 demanda.</b></li></ul>
+  <ul class="atajos">
+    <li><b>HE0 consume, HE1 demanda.</b></li>
+    <li><b>Primero pedir menos, después producir mejor, al final producir propio.</b> Es el orden de cualquier propuesta (T1, T3).</li>
+    <li><b>Primero mirá qué consume más.</b> En un súper, el frío; en una oficina, climatización e iluminación.</li>
+    <li><b>Una medida sin ahorro en € y sin retorno no es una medida.</b> Siempre: kWh → € → años.</li>
+    <li><b>Bombas y ventiladores: variador, no válvula.</b> Por la ley cúbica.</li>
+    <li><b>Caldera: mirá O₂ y temperatura de humos.</b> Mucho O₂ = mucho exceso de aire = pérdidas.</li>
+    <li><b>Iluminación: equipos eficientes + regulación y control.</b> No alcanza con «todo a LED».</li>
+    <li><b>Movilidad: buscá quién genera el consumo.</b> En EcoCelulosa, el 40 % que va en coche gasta el 78 % del combustible.</li>
+  </ul>
 </section>
 <section class="part" id="errores">
   <p class="eyebrow">Repaso</p>
   <h2>Errores que más puntos cuestan</h2>
-  <p class="small">Se completa a medida que se suman temas.</p>
+  <ul>
+    <li>Confundir <b>demanda</b> (energía útil que necesita el edificio) con <b>consumo</b> (lo que se compra).</li>
+    <li>Poner el signo al revés en el RBG: es <b>(A · n − I) / I</b>.</li>
+    <li>Usar ×1000 en el VEEI: la fórmula correcta lleva <b>×100</b>.</li>
+    <li>Dar un ahorro sin decir <b>a qué precio</b> y <b>sobre qué consumo base</b>.</li>
+    <li>Proponer medidas sin <b>retorno</b> ni <b>indicador de seguimiento</b> (en los TP pesa en la rúbrica).</li>
+    <li>Caer en las trampas del test: «DB-AE», «empresas de rendimientos energéticos», contratos «consensuados» o «colaborativos», VEEI «de inmuebles».</li>
+    <li>Pensar que la termografía usa láser: capta <b>radiación infrarroja</b>.</li>
+  </ul>
 </section>
 <section class="part" id="pendiente">
   <p class="eyebrow">Para completar</p>
-  <h2>Material que falta</h2>
-  <ul><li>Temas 3 a 14: en proceso.</li></ul>
+  <h2>Contradicciones del material y lo que falta</h2>
+  <p>En estos puntos el material de UNIR dice una cosa y la clase, u otra parte del material, dice otra. El detalle está en cada tema.</p>
+  <ul>
+    <li><b>T2:</b> la cifra del supermercado (660.000 kWh) no cierra con 1.800 m².</li>
+    <li><b>T6:</b> el origen de LEED y VERDE está mal atribuido en Ideas clave; la termografía no usa láser.</li>
+    <li><b>T8:</b> las diapositivas dicen &gt;55.000 € y 120 t CO₂; sus propias cuentas dan 42.120 € y ≈89 t.</li>
+    <li><b>T9:</b> el material habla de ISO 14001; en clase se dijo ISO 50001.</li>
+    <li><b>T10:</b> el material escribe el RBG como (I − A·n)/I; la profesora lo corrigió.</li>
+    <li><b>T11:</b> el VEEI aparece con ×1000, y «K&lt;3» donde debería decir K≥3.</li>
+    <li><b>T13:</b> la pregunta 5 del test repite el enunciado de otra.</li>
+    <li><b>Tests:</b> las Ideas clave no traen las respuestas. Las de esta web son deducidas; las marcadas «(dudosa)» conviene confirmarlas.</li>
+    <li><b>Actividad 1:</b> todavía sin corrección de la profesora.</li>
+    <li><b>Actividad 3:</b> falta el documento final del grupo (vino dañado).</li>
+  </ul>
 </section>
 
 </div>
