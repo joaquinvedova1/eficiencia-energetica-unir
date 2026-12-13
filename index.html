@@ -1,0 +1,1127 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Eficiencia Energética · Panel de estudio</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap">
+<style>
+:root{
+  --bg:#f4f2ed; --panel:#fffdf8; --panel2:#f7fbfb; --text:#0f253b; --muted:#637081; --line:#e5ddd0;
+  --teal:#087886; --teal2:#0e9aa7; --soft:#dff4f1; --cream:#fffaf1; --yellow:#fff2be; --orange:#fff0df;
+  --red:#ffe7e7; --green:#eaf7e9; --blue:#e9f4ff;
+  --blue-ink:#185e91; --orange-ink:#a75500; --yellow-ink:#7a6200; --green-ink:#1d7832; --red-ink:#a92727; --th-ink:#06444c;
+  --eq-bg:linear-gradient(180deg,#f7fbff,#f8fbfa); --eq-line:#cde7eb; --eq-ink:#081f34;
+  --aside-bg:linear-gradient(180deg,#fbfaf6,var(--panel2)); --hover:#e6f2f4; --hl:#fff2be;
+  --shadow:0 18px 42px rgba(33,43,55,.10); --radius:22px;
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0f1622; --panel:#151f2c; --panel2:#101a26; --text:#ecf6ff; --muted:#a8b5c8; --line:#2b3949;
+    --soft:#0e3438; --cream:#17202a; --yellow:#372d12; --orange:#332417; --red:#321c1d; --green:#142817; --blue:#102538;
+    --blue-ink:#9fd0ff; --orange-ink:#ffc58f; --yellow-ink:#ffe38a; --green-ink:#9be3ab; --red-ink:#ffaaaa; --th-ink:#b7f6ff;
+    --eq-bg:#101925; --eq-line:#284457; --eq-ink:#f4fbff; --teal:#2bb3c0; --teal2:#38c9d6;
+    --aside-bg:linear-gradient(180deg,#121b28,#101722); --hover:#0e3038; --hl:#4a3d12;
+    --shadow:0 22px 52px rgba(0,0,0,.42); color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0f1622; --panel:#151f2c; --panel2:#101a26; --text:#ecf6ff; --muted:#a8b5c8; --line:#2b3949;
+  --soft:#0e3438; --cream:#17202a; --yellow:#372d12; --orange:#332417; --red:#321c1d; --green:#142817; --blue:#102538;
+  --blue-ink:#9fd0ff; --orange-ink:#ffc58f; --yellow-ink:#ffe38a; --green-ink:#9be3ab; --red-ink:#ffaaaa; --th-ink:#b7f6ff;
+  --eq-bg:#101925; --eq-line:#284457; --eq-ink:#f4fbff; --teal:#2bb3c0; --teal2:#38c9d6;
+  --aside-bg:linear-gradient(180deg,#121b28,#101722); --hover:#0e3038; --hl:#4a3d12;
+  --shadow:0 22px 52px rgba(0,0,0,.42); color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.58;font-size:16px}
+button{font-family:inherit}
+a{color:var(--teal);font-weight:700}
+[hidden]{display:none!important}
+.app{display:grid;grid-template-columns:330px minmax(0,1fr);min-height:100vh}
+
+/* ---------- Lateral ---------- */
+aside{position:sticky;top:0;height:100vh;overflow:auto;padding:22px 18px 40px;padding-left:max(18px, env(safe-area-inset-left,0px));background:var(--aside-bg);border-right:1px solid var(--line);z-index:40}
+.brand{display:flex;align-items:center;gap:14px;margin-bottom:20px}
+.logo{width:62px;height:62px;border-radius:20px;background:linear-gradient(135deg,var(--teal),#387de8);display:grid;place-items:center;color:#fff;font-size:24px;font-weight:900;box-shadow:var(--shadow);flex:0 0 auto}
+.brand h1{font-size:20px;margin:0;line-height:1.1}.brand small{display:block;color:var(--muted);font-weight:600;margin-top:4px;font-size:13px}
+.searchbox{position:relative;margin-bottom:18px}
+.searchbox span{position:absolute;left:14px;top:12px;font-size:20px;pointer-events:none}
+.searchbox input{width:100%;padding:14px 14px 14px 46px;border-radius:18px;border:1px solid var(--line);background:var(--panel);font-size:16px;color:var(--text);outline:none;font-family:inherit}
+.searchbox input:focus{border-color:var(--teal);box-shadow:0 0 0 4px rgba(8,120,134,.12)}
+.progressbox{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:14px;margin:0 0 8px;box-shadow:0 8px 24px rgba(0,0,0,.04)}
+.bar{height:9px;background:var(--line);border-radius:99px;overflow:hidden;margin:9px 0}
+.bar span{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--teal),var(--teal2));transition:width .25s}
+.mini{font-size:13px;color:var(--muted)}
+.brand small.ver{display:inline-block;margin-top:6px;padding:2px 8px;border-radius:999px;background:var(--soft);color:var(--teal);font-weight:800;font-size:11.5px}
+.side-title{font-size:12px;letter-spacing:.13em;text-transform:uppercase;color:var(--muted);font-weight:900;margin:20px 10px 8px}
+.navbtn{width:100%;border:0;background:transparent;color:var(--text);text-align:left;padding:10px 13px;border-radius:17px;cursor:pointer;display:flex;align-items:center;gap:14px;font-weight:700;margin:2px 0;font-size:14.5px;line-height:1.3}
+.navbtn .ico{width:26px;text-align:center;color:var(--teal);font-weight:900;flex:0 0 auto}
+.navbtn .n{width:26px;text-align:center;color:var(--teal);font-weight:900;font-size:18px;flex:0 0 auto}
+.navbtn small{display:block;color:var(--muted);font-weight:600;font-size:12px}
+.navbtn .ok{margin-left:auto;color:var(--green-ink);font-weight:900;visibility:hidden}
+.navbtn.done .ok{visibility:visible}
+.navbtn:hover,.navbtn.active{background:var(--hover);box-shadow:0 8px 22px rgba(8,120,134,.12)}
+
+/* ---------- Principal ---------- */
+main{padding:34px 40px 80px;max-width:1240px;margin:0 auto;width:100%;min-width:0;padding-right:max(40px, env(safe-area-inset-right,0px))}
+.topbar{display:flex;justify-content:space-between;align-items:center;margin-bottom:26px;gap:18px}
+.topbar h2{font-size:34px;margin:0;letter-spacing:-.02em;line-height:1.1}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap}
+.btn{border:1px solid var(--line);background:var(--panel);color:var(--text);border-radius:16px;padding:11px 16px;font-weight:800;cursor:pointer;font-size:14px}
+.btn:hover{border-color:var(--teal);box-shadow:0 8px 20px rgba(8,120,134,.12)}
+.btn.primary{background:var(--teal);color:#fff;border-color:var(--teal)}
+.btn.primary.on{background:var(--green);color:var(--green-ink);border-color:#3fa65c}
+.mhead{display:none}
+.scrim{display:none}
+
+.hero,.topic-shell,.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+.hero{padding:30px;overflow:hidden;position:relative}
+.hero:before{content:"";position:absolute;right:-100px;top:-80px;width:290px;height:290px;border-radius:50%;background:radial-gradient(circle,rgba(8,120,134,.16),transparent 70%)}
+.hero-title{display:flex;gap:20px;align-items:center;position:relative}
+.hero-icon{width:86px;height:86px;border-radius:28px;background:var(--teal);color:#fff;display:grid;place-items:center;font-size:42px;flex:0 0 auto}
+.hero h1{font-size:44px;line-height:1.03;margin:0 0 8px;letter-spacing:-.02em}
+.hero p{color:var(--muted);font-size:18px;margin:0}
+.banner{margin-top:22px;background:var(--soft);border-left:6px solid var(--teal);padding:18px 22px;border-radius:16px;font-weight:800;font-size:17.5px;position:relative}
+.quick{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:24px;position:relative}
+.quick .card{cursor:pointer;margin:0;transition:transform .15s;text-align:left;font:inherit;color:inherit}
+.quick .card:hover{transform:translateY(-2px);border-color:var(--teal)}
+.quick .card h3{font-size:22px;margin:4px 0 6px;line-height:1.15}
+.quick .card p{color:var(--muted);margin:0}
+.card{padding:22px 24px;margin-bottom:18px}
+.card>h3:first-child,.card .card-h{font-size:24px;margin:0 0 10px;letter-spacing:-.01em;line-height:1.2}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.section-title{font-size:30px;margin:38px 0 16px;letter-spacing:-.02em;line-height:1.15}
+.topiccard{cursor:pointer;margin:0;display:flex;flex-direction:column;text-align:left;font:inherit;color:inherit}
+.topiccard:hover{border-color:var(--teal)}
+.topiccard h3{font-size:21px;margin:6px 0 6px;line-height:1.2}
+.topiccard p{color:var(--muted);margin:0 0 10px;font-size:15px}
+.topiccard .st{margin-top:auto;font-size:13px;font-weight:800;color:var(--muted)}
+.topiccard .st.ok{color:var(--green-ink)}
+
+.tag{display:inline-flex;align-items:center;gap:6px;padding:6px 10px;border-radius:999px;font-size:12px;font-weight:900;background:var(--blue);color:var(--blue-ink);margin:2px 5px 6px 0;line-height:1.2;vertical-align:middle;white-space:nowrap;letter-spacing:0;text-transform:none}
+.tag.tp{background:var(--orange);color:var(--orange-ink)}.tag.exam{background:var(--yellow);color:var(--yellow-ink)}
+.tag.form{background:var(--green);color:var(--green-ink)}.tag.err{background:var(--red);color:var(--red-ink)}
+.tag.soft{background:var(--soft);color:var(--teal)}
+/* etiquetas del contenido */
+.tag.t{background:var(--blue);color:var(--blue-ink)}
+.tag.c{background:var(--soft);color:var(--teal)}
+.tag.e{background:var(--green);color:var(--green-ink)}
+.tag.h{background:var(--orange);color:var(--orange-ink)}
+.tag.s{background:var(--yellow);color:var(--yellow-ink)}
+
+/* ---------- Tema ---------- */
+.topic-shell{padding:26px}
+.topic-head{display:flex;gap:22px;align-items:flex-start;margin-bottom:6px}
+.topic-icon{width:82px;height:82px;border-radius:26px;background:var(--teal);color:#fff;display:grid;place-items:center;font-size:38px;flex:0 0 auto}
+.topic-title{font-size:40px;line-height:1.05;margin:4px 0 0;letter-spacing:-.02em}
+.topic-sub{font-size:14px;color:var(--muted);margin:8px 0 0;font-weight:600}
+.chips{display:flex;gap:9px;flex-wrap:wrap;margin:22px 0 22px}
+.chip{border:1px solid var(--line);background:var(--panel);padding:9px 15px;border-radius:999px;color:var(--text);cursor:pointer;font-weight:800;font-size:14px}
+.chip.active,.chip:hover{background:var(--teal);color:#fff;border-color:var(--teal)}
+.chip.key{border-color:var(--teal)}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:28px;flex-wrap:wrap}
+.pager .btn{max-width:100%}
+
+/* ---------- Contenido del apunte ---------- */
+.pane{font-size:16.5px}
+.pane h3{font-size:26px;margin:30px 0 12px;letter-spacing:-.015em;line-height:1.2}
+.pane>h3:first-child,.pane>div:first-child+h3,.topic-shell>.pane>h3:first-child{margin-top:4px}
+.pane h4{font-size:19px;margin:24px 0 8px}
+.pane p{margin:10px 0}
+.pane ul,.pane ol{padding-left:23px}.pane li{margin:7px 0}
+.pane strong,.pane b{font-weight:800}
+.eyebrow,.studied,.srcline-hide{display:none}
+.srcline{font-size:13px;color:var(--muted);font-weight:700}
+.small{font-size:14px;color:var(--muted)}
+.lead{font-size:18px;color:var(--muted)}
+.def,.objetivo,.mapa,.ojo,.disc,.graf,.regla,.ej{padding:18px 22px;border-radius:19px;border:1px solid var(--line);margin:16px 0}
+.def{background:var(--soft);border-left:6px solid var(--teal)}
+.objetivo{background:var(--soft);border-left:6px solid var(--teal);font-size:17px}
+.objetivo strong:first-child{display:block;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--teal);margin-bottom:6px}
+.mapa{background:var(--cream);font-weight:600;line-height:1.9}
+.mapa b{background:var(--soft);color:var(--teal);padding:2px 9px;border-radius:999px;font-weight:900;font-size:14px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.ojo{background:var(--yellow)}
+.disc{background:var(--orange)}
+.graf{background:var(--blue)}
+.regla{background:var(--green)}
+.ej{background:var(--cream)}
+.ojo::before,.disc::before,.graf::before,.regla::before{display:block;font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;font-weight:900;margin-bottom:4px}
+.ojo::before{content:"🎯 Ojo examen";color:var(--yellow-ink)}
+.disc::before{content:"⚖️ El material no coincide";color:var(--orange-ink)}
+.graf::before{content:"📊 Qué muestra el gráfico";color:var(--blue-ink)}
+.regla::before{content:"♻️ Regla reutilizable";color:var(--green-ink)}
+.ej::before{content:"Ejemplo";display:block;font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;font-weight:900;color:var(--muted);margin-bottom:4px}
+.ojo p,.disc p,.graf p,.regla p{margin:6px 0}
+.f{font-family:Georgia,"Times New Roman",serif;text-align:center;font-size:27px;line-height:1.3;margin:18px 0;background:var(--eq-bg);border:1px solid var(--eq-line);border-radius:21px;padding:22px 26px;color:var(--eq-ink);overflow-x:auto}
+.f small{display:block;font-family:Inter,"Segoe UI",Roboto,Arial,sans-serif;font-size:14px;color:var(--muted);font-weight:600;margin-top:10px;line-height:1.5;text-align:left}
+.f sub,.f sup{font-size:.6em}
+.tblw{overflow-x:auto;margin:14px 0}
+table{width:100%;border-collapse:separate;border-spacing:0;margin:0;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--panel);font-size:15px}
+th,td{padding:11px 13px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--soft);color:var(--th-ink);font-size:12px;letter-spacing:.05em;text-transform:uppercase}
+tr:last-child td{border-bottom:0}
+details{background:var(--panel);border:1px solid var(--line);border-radius:15px;padding:12px 16px;margin:9px 0}
+summary{cursor:pointer;font-weight:800;color:var(--teal)}
+details .in{margin-top:10px}
+ol.metodo{list-style:none;padding:0;counter-reset:paso;margin:14px 0}
+ol.metodo>li{counter-increment:paso;position:relative;padding:14px 16px 14px 62px;margin:10px 0;background:var(--blue);border-radius:16px}
+ol.metodo>li::before{content:counter(paso);position:absolute;left:14px;top:12px;width:34px;height:34px;border-radius:12px;background:var(--teal);color:#fff;font-weight:900;display:grid;place-items:center;font-size:16px}
+ul.check{list-style:none;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:14px 0}
+ul.check li{background:var(--panel);border:1px solid var(--line);border-radius:15px;padding:12px 14px 12px 42px;font-weight:600;position:relative;margin:0}
+ul.check li::before{content:"✓";position:absolute;left:14px;top:11px;color:var(--green-ink);font-weight:900}
+ul.atajos{list-style:none;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+ul.atajos li{background:var(--panel2);border:1px solid var(--line);border-radius:16px;padding:14px 16px;margin:0}
+.legend{display:flex;flex-direction:column;gap:6px;margin:12px 0}
+.cols2{display:grid;grid-template-columns:1fr 1fr;gap:4px 22px}
+.cols2>*{min-width:0}
+.hl{animation:hl 2s ease-out}
+@keyframes hl{0%,30%{background:var(--hl);box-shadow:0 0 0 6px var(--hl)}100%{background:transparent;box-shadow:0 0 0 0 transparent}}
+
+/* ---------- Búsqueda ---------- */
+.resultitem{display:block;width:100%;text-align:left;font:inherit;color:inherit;padding:15px 20px;border-radius:18px;background:var(--panel);border:1px solid var(--line);margin:10px 0;cursor:pointer}
+.resultitem:hover{border-color:var(--teal)}
+.resultitem .w{display:block;font-size:12px;font-weight:900;letter-spacing:.06em;text-transform:uppercase;color:var(--teal);margin-bottom:3px}
+mark{background:var(--yellow);color:inherit;border-radius:4px;padding:0 2px}
+
+/* ---------- Datacards ---------- */
+.flashgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.flash{perspective:1200px;cursor:pointer;min-height:200px}
+.flashinner{display:grid;transition:transform .55s;transform-style:preserve-3d;height:100%}
+.flash.flip .flashinner{transform:rotateY(180deg)}
+.front,.back{grid-area:1/1;backface-visibility:hidden;-webkit-backface-visibility:hidden;background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:18px 18px 56px;box-shadow:var(--shadow);position:relative;font-weight:600}
+.back{transform:rotateY(180deg);background:var(--soft)}
+.front .hint{position:absolute;left:18px;bottom:16px;font-size:12px;color:var(--muted);font-weight:700}
+.known{position:absolute;bottom:12px;right:12px;border:0;border-radius:12px;background:var(--teal);color:#fff;padding:8px 11px;font-weight:900;cursor:pointer;font-size:13px}
+.flash.isknown .front{opacity:.55}
+.flash.isknown .known{background:var(--green);color:var(--green-ink)}
+
+/* ---------- Mini test ---------- */
+.q{margin-bottom:18px}
+.q h4{font-size:18px;margin:4px 0 10px;line-height:1.35}
+.qopt{display:block;width:100%;text-align:left;margin:8px 0;padding:13px 16px;border-radius:16px;border:1px solid var(--line);background:var(--panel);font-weight:700;color:var(--text);cursor:pointer;font-size:15px;font-family:inherit}
+.qopt:hover{border-color:var(--teal)}
+.qopt.correct{background:var(--green);border-color:#3fa65c}
+.qopt.wrong{background:var(--red);border-color:#d36b6b}
+.qfb{font-size:14px;font-weight:700;margin-top:6px}
+.score{position:sticky;top:12px;z-index:5;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+
+@media (max-width:1050px){
+  .app{grid-template-columns:minmax(0,1fr)}
+  aside{position:fixed;left:0;top:0;bottom:0;height:auto;width:min(340px,88vw);transform:translateX(-105%);transition:transform .25s;box-shadow:0 0 40px rgba(0,0,0,.2)}
+  aside.open{transform:none}
+  .scrim.on{display:block;position:fixed;inset:0;background:rgba(0,0,0,.3);z-index:35}
+  .mhead{display:flex;position:sticky;top:0;z-index:30;align-items:center;gap:10px;padding:10px 16px;padding-left:max(16px, env(safe-area-inset-left,0px));padding-right:max(16px, env(safe-area-inset-right,0px));background:var(--bg);border-bottom:1px solid var(--line)}
+  .mhead b{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:15px}
+  .mhead .btn{padding:9px 13px}
+  main{padding:20px 16px 70px;padding-left:max(16px, env(safe-area-inset-left,0px));padding-right:max(16px, env(safe-area-inset-right,0px))}
+  .topbar{display:block}.toolbar{margin-top:12px}
+  .topbar h2{font-size:26px}
+  .quick,.grid2,.grid3,.flashgrid{grid-template-columns:minmax(0,1fr)}
+  .hero{padding:22px}.hero h1{font-size:32px}.hero-icon{width:64px;height:64px;font-size:32px;border-radius:22px}
+  .hero-title,.topic-head{align-items:flex-start}
+  .topic-shell{padding:18px}
+  .topic-head{flex-wrap:wrap;gap:14px}
+  .topic-head>div:nth-child(2){flex:0 0 100%!important;order:3}
+  .tag{white-space:normal}
+  .topic-head>.btn{margin-left:auto;align-self:center}
+  .topbar h2{display:none}.toolbar{margin-top:0}.toolbar .btn{padding:8px 12px;font-size:13px}
+  .topic-icon{width:60px;height:60px;font-size:28px;border-radius:20px}
+  .topic-title{font-size:28px}
+  .section-title{font-size:24px}
+  .f{font-size:21px;padding:18px}
+  .pane h3{font-size:22px}
+  ul.check,ul.atajos,.cols2{grid-template-columns:minmax(0,1fr)}
+  .card{padding:18px}
+}
+@media print{
+  aside,.toolbar,.chips,.btn,.mhead,.searchbox,.pager{display:none!important}
+  .app{display:block}main{padding:0}
+  .card,.hero,.topic-shell{box-shadow:none}
+}
+</style>
+
+</head>
+<body>
+
+<div class="mhead">
+  <button class="btn" id="menuBtn" aria-controls="side" aria-expanded="false">☰ Índice</button>
+  <b id="mTitle">Eficiencia Energética</b>
+  <button class="btn" id="mSearch" aria-label="Buscar">🔎</button>
+</div>
+<div class="app">
+<aside id="side" aria-label="Índice">
+  <div class="brand"><div class="logo">EE</div><div><h1>Eficiencia Energética</h1><small>Edificación, Industria, Transporte y Servicios · UNIR</small><small class="ver" title="Versión del apunte">v0.1 · 13/12/2026</small></div></div>
+  <div class="searchbox"><span>🔎</span><input id="search" type="search" autocomplete="off" placeholder="Buscar concepto, norma, tema, TP…" aria-label="Buscar en el apunte"></div>
+  <div class="progressbox"><b>Progreso</b><div class="bar"><span id="progbar"></span></div><div class="mini" id="progtext">0/14 temas vistos · 0 %</div></div>
+  <div class="side-title">Estudio</div>
+  <nav id="studynav"></nav>
+  <div class="side-title">Temas</div>
+  <nav id="temanav"></nav>
+</aside>
+<div class="scrim" id="scrim"></div>
+<main id="main">
+  <div class="topbar"><h2 id="viewTitle">Panel de estudio</h2>
+    <div class="toolbar"><button class="btn" id="themeBtn">◐ Modo</button><button class="btn" id="printBtn">🖨️ Imprimir / PDF</button><button class="btn" id="resetBtn">↺ Reset</button></div>
+  </div>
+  <div id="content"></div>
+</main>
+</div>
+
+<div id="src" hidden>
+<section class="part" id="inicio">
+  <p class="eyebrow">Apunte de estudio</p>
+  <h1>Eficiencia Energética, desde cero y para aprobar</h1>
+  <p class="lead">Esto no es un resumen de todo lo que hay en el aula. Es lo que hace falta entender y recordar para los tests de cada tema, para seguir las clases y para las actividades.</p>
+  <p>Está armado con el material oficial cargado: los PDF de <em>Ideas clave</em> de los 14 temas (cada uno con su test), los casos prácticos que la profesora presentó en clase, las transcripciones de las clases de los Temas 2 y 3, los enunciados de las tres actividades y las entregas del grupo.</p>
+
+  <h3 style="margin-top:1.4em">Cómo leer las etiquetas</h3>
+  <p>La regla más importante del apunte: no confundir lo que es teoría con lo que es una decisión de un ejercicio. Por eso cada cosa lleva su etiqueta cuando hace falta:</p>
+  <div class="legend">
+    <span><span class="tag t">Temario</span> dato de <em>Ideas clave</em></span>
+    <span><span class="tag c">Clase</span> lo dijo o enfatizó la profesora</span>
+    <span><span class="tag e">Ejemplo de clase</span> caso ilustrativo, no regla</span>
+    <span><span class="tag h">Hipótesis del TP</span> dato fijado por un enunciado o asumido por el grupo</span>
+    <span><span class="tag s">Solución propuesta</span> resultado de un ejercicio concreto</span>
+  </div>
+  <div class="ojo"><p>Marca lo que conviene memorizar: definiciones probables, cifras que aparecen varias veces, trampas de los tests.</p></div>
+  <div class="disc"><p>Avisa cuando dos documentos de la asignatura dicen cosas distintas, o cuando un dato del material parece desactualizado. No se corrige nada en silencio: se muestra qué dice cada uno.</p></div>
+  <p class="small">Marcá cada tema como estudiado con el botón «Marcar tema»; el progreso queda guardado en este navegador. El buscador del menú encuentra cualquier concepto y te lleva al lugar exacto. La versión del apunte está debajo del título del menú: si cambia, es que hay contenido nuevo.</p>
+</section>
+
+<section class="part" id="examen">
+  <p class="eyebrow">Antes de estudiar</p>
+  <h2>Cómo te evalúan</h2>
+  <p>Lo que se sabe por los enunciados y las clases:</p>
+  <div class="tblw"><table>
+    <tr><th>Pieza</th><th>Formato</th><th>Estado</th></tr>
+    <tr><td>Actividad 1 (grupal) · análisis energético de un local con cocina industrial</td><td>Informe de hasta 20 páginas</td><td>Entregada el 05/10/2026 (Grupo 3)</td></tr>
+    <tr><td>Actividad 2 (individual) · laboratorios remotos: medir para auditar</td><td>Informe de 5-8 páginas</td><td>No entregada</td></tr>
+    <tr><td>Actividad 3 (grupal) · plan de movilidad sostenible EcoCelulosa</td><td>Informe de hasta 6 páginas</td><td>Trabajada en noviembre</td></tr>
+    <tr><td>Tests de <em>Ideas clave</em></td><td>10 preguntas por tema, 4 opciones</td><td>Están todos en el Mini test</td></tr>
+  </table></div>
+  <div class="disc"><p>En el material cargado no aparecen los pesos de cada pieza ni el formato del examen final. Cuando tengas la guía de la asignatura o lo que dijo la profesora sobre el examen, se agrega acá.</p></div>
+  <p>La profesora repitió en clase que la asignatura es más de <b>aplicación práctica</b> que de cálculo teórico: en cada tema presentó un caso (un edificio, una planta, un alumbrado) y lo fue resolviendo con la normativa. Por eso cada tema tiene una pestaña con su <b>caso de clase</b> y la regla que deja.</p>
+</section>
+
+<section class="part" id="transversal">
+  <p class="eyebrow">Lo que sirve en todos los temas</p>
+  <h2>Las ideas que cruzan toda la materia</h2>
+  <p>Aparecen en todos los temas y en todos los casos de clase. Si entendés estas, el resto se ordena solo.</p>
+  <ol class="metodo">
+    <li><b>Eficiencia no es ahorro.</b> Ahorro es consumir menos (a veces renunciando a algo). Eficiencia es obtener lo mismo con menos energía, usándola de forma racional.</li>
+    <li><b>Demanda ≠ consumo.</b> Demanda es lo que el edificio o el proceso necesita; consumo es lo que gastan las instalaciones para cubrirla. Consumo = demanda / rendimiento.</li>
+    <li><b>El orden de las medidas:</b> primero reducir la demanda (envolvente, diseño pasivo), después mejorar el rendimiento de las instalaciones y al final cubrir lo que queda con renovables.</li>
+    <li><b>Las tres normas de siempre en España:</b> CTE (construcción, DB-HE), RITE (instalaciones térmicas) y RD 390/2021 (certificación). En auditorías se suman el RD 56/2016 y la UNE-EN 16247.</li>
+    <li><b>Sin medición no hay mejora justificable.</b> La auditoría empieza por medir y por saber qué consume más; las mejoras se priorizan empezando por el mayor consumidor.</li>
+    <li><b>Toda mejora se cierra con números:</b> ahorro de energía, ahorro económico, inversión y período de retorno. Si no se puede cuantificar, es una recomendación, no una medida.</li>
+  </ol>
+</section>
+
+<section class="tema" id="t1" data-tema="t1" data-name="T1 · Marco normativo">
+  <p class="eyebrow">Bloque 1 · Marco normativo</p>
+  <h2>Tema 1 · El marco normativo de la eficiencia energética</h2>
+  <p class="srcline">Fuentes: Ideas clave del Tema 1 (con test) · Clase 2 (resumen) · Caso práctico de clase (edificio residencial D3)</p>
+  <label class="studied"><input type="checkbox" class="estudiado" data-tema="t1"> Marcar como estudiado</label>
+
+  <div class="objetivo"><strong>Objetivo del tema</strong>Saber qué es la eficiencia energética (y qué no es), y ubicar la cadena de normas que la bajan a los edificios: Directiva 2010/31/UE → Directiva 2018/844/UE → RD 235/2013, 564/2017 y 390/2021 (certificación) → Ley 7/2021. Y entender por qué la UE eligió los edificios como punto de ataque.</div>
+
+  <p class="mapa-label">Mapa rápido</p>
+  <div class="mapa"><b>EFICIENCIA</b> = uso racional de la energía → la energía va en <b>ÁRBOL UNIDIRECCIONAL</b> (fuente → emisores → usuario) → <b>TRÍPODE UE</b> (renovables · GEI · I+D+i) → <b>DIRECTIVA 2010/31</b> (certificación de edificios) → <b>DIRECTIVA 2018/844</b> (objetivos cuantitativos 2030/2050) → <b>RD 390/2021</b> (certificado y etiqueta en España) → <b>LEY 7/2021</b> (huella de carbono, recarga, rehabilitación 2050)</div>
+
+  <h3 id="t1-que">1. Qué es la eficiencia energética</h3>
+  <p class="def"><b>Eficiencia energética:</b> disciplina que se encarga de la <b>investigación y regulación del uso y consumo racional de la energía</b> en las actividades humanas. <span class="tag t">Temario</span></p>
+  <p>No es lo mismo que <b>ahorro</b>, ni que <b>consumo</b>, ni que <b>precio</b> de la energía. La eficiencia busca que producción, consumo y rendimiento estén equilibrados: obtener lo mismo con un uso racional de la energía.</p>
+  <p class="ej">apagar la calefacción es ahorro (renunciás a algo). Poner una bomba de calor que da el mismo confort con menos energía es eficiencia.</p>
+  <p><b>Elementos del esquema energético</b> que define el temario:</p>
+  <ul>
+    <li><b>Usuario:</b> quien consume (persona física o jurídica, doméstico o industrial).</li>
+    <li><b>Edificación:</b> donde se consume. Se define por <b>envolvente</b> (fachadas y azoteas), <b>espacios interiores</b> (programas) e <b>instalaciones</b>.</li>
+    <li><b>Industria:</b> consumo «cuantitativamente exponencial»; mismos tres elementos (envolvente, espacios, instalaciones).</li>
+    <li><b>Infraestructura energética:</b> todo lo que lleva la energía de la producción al consumo (red eléctrica, gasoductos, parques eólicos…).</li>
+    <li><b>Fuentes productoras:</b> el punto inicial de donde sale la energía.</li>
+    <li><b>Fuentes emisoras:</b> puntos intermedios que reparten a varios consumidores, siempre conectados a la productora.</li>
+  </ul>
+  <div class="graf"><p>La difusión de la energía tiene <b>estructura arbórea exponencial</b>: una fuente alimenta emisores, que alimentan muchos usuarios. El ciclo es <b>esencialmente unidireccional</b>. Conclusión del temario: <b>cuanto antes se intervenga en la cadena, mayor es el alcance</b> de la mejora.</p></div>
+  <div class="ojo"><p>Test: la definición es «disciplina de investigación y regulación del uso y consumo racional». El aspecto fundamental es la <b>racionalidad de uso</b> (no el abaratamiento ni la huella ambiental). Y el proceso de producción-consumo es <b>unidireccional</b>, no cíclico.</p></div>
+
+  <h3 id="t1-marco">2. Por qué existe un marco legal</h3>
+  <p>La UE trata la eficiencia como un objetivo para influir sobre dos costes: el <b>coste económico</b> de producir la energía y su <b>coste ambiental</b>. Para eso se apoya en un <b>trípode</b>:</p>
+  <ol>
+    <li>Aumentar la producción con <b>energías renovables</b>.</li>
+    <li>Reducir las emisiones de <b>gases de efecto invernadero</b>.</li>
+    <li>Invertir en eficiencia a través de <b>I+D+i</b>.</li>
+  </ol>
+  <p>El conjunto de normas y medidas que bajan de los organismos internacionales a lo nacional y local se llama <b>política energética</b>. Según el temario, llevan cerca de <b>35 años</b> intentando aplicarse.</p>
+
+  <h4>La línea de tiempo que conviene tener</h4>
+  <div class="tblw"><table>
+    <tr><th>Norma</th><th>Qué aporta</th></tr>
+    <tr><td>Directiva 2002/91/CE</td><td>Cumplir Kioto. Primera regulación energética en edificios</td></tr>
+    <tr><td>Consejo Europeo 2007-2008</td><td><b>Objetivos 2020 «20-20-20»</b> (ver abajo)</td></tr>
+    <tr><td>Directiva 2009/125/CE</td><td>Diseño ecológico (productos de la industria energética)</td></tr>
+    <tr><td>Consejo Europeo 2011</td><td>Se ve que cuesta cumplir: queda un único objetivo, <b>ahorro del 20 %</b> del consumo</td></tr>
+    <tr><td><b>Directiva 2010/31/UE</b></td><td>Primera directiva de <b>eficiencia energética de edificios</b> (19-may-2010). Certificación</td></tr>
+    <tr><td>Directiva 2012/27/UE</td><td>Marco económico; incentiva objetivos conseguidos</td></tr>
+    <tr><td><b>RD 235/2013</b></td><td>Primer procedimiento español de <b>certificación energética</b>; etiqueta obligatoria</td></tr>
+    <tr><td>RD Ley 8/2014</td><td>Sistema nacional; seguros de responsabilidad civil; infracciones y sanciones</td></tr>
+    <tr><td>RD 564/2017</td><td>Actualiza y complementa el 235/2013; amplía el parque afectado</td></tr>
+    <tr><td><b>Directiva 2018/844/UE</b></td><td>Modifica la 2010/31: objetivos a largo plazo y cuantitativos</td></tr>
+    <tr><td><b>RD 390/2021</b></td><td>Procedimiento de certificación vigente</td></tr>
+    <tr><td><b>Ley 7/2021</b></td><td>Cambio climático y transición energética</td></tr>
+  </table></div>
+  <p><b>Triple objetivo 2020</b> (el famoso 20-20-20): <b>−20 % de GEI</b>, <b>+20 % de eficiencia energética</b> y <b>20 % de consumo con renovables</b>. El temario remarca que <b>no se cumplió</b> el ahorro del 20 % para 2020.</p>
+  <div class="ojo"><p><b>20-20-20 para 2020:</b> GEI −20 % · eficiencia +20 % · renovables 20 %. Como no se cumplió, la Directiva 2018 corre los objetivos a <b>2030 y 2050</b>.</p></div>
+
+  <h3 id="t1-dir2010">3. Directiva 2010/31/UE: los edificios entran en escena</h3>
+  <p>Hasta 2010 la política climática miraba a industrias y vehículos. Esta directiva es la primera que pone a los <b>edificios</b> como agentes de eficiencia. Motivo: en 2010, <b>4 de cada 10 unidades de energía</b> consumidas en la UE venían de los edificios.</p>
+  <p><b>Qué aporta</b> <span class="tag t">Temario</span>:</p>
+  <ul>
+    <li>Un <b>método de cálculo simplificado</b>.</li>
+    <li><b>Requisitos mínimos</b> que deben cumplir los edificios.</li>
+    <li>Obligación de <b>planes nacionales</b> en cada estado.</li>
+    <li>La <b>certificación energética de edificios</b>, centrada en calefacción y aire acondicionado.</li>
+    <li><b>Sistemas de control independientes</b> de las certificaciones.</li>
+  </ul>
+  <p><b>Tres apoyos del enfoque europeo:</b></p>
+  <ul>
+    <li><b>Edificios y fecha de construcción:</b> se diferencia por tipología y por antigüedad o reforma.</li>
+    <li><b>Ejemplaridad del sector público:</b> los edificios públicos van primero. No pesan mucho en el parque, pero buscan un «efecto llamada».</li>
+    <li><b>Mercado inmobiliario:</b> el certificado es obligatorio en <b>compraventa y alquiler</b>. Eso crea un sector profesional y acerca la energía a la gente.</li>
+  </ul>
+  <p><b>Instalaciones con inspección periódica</b> (Tabla 3 del temario): calefacción <b>&gt; 20 kW</b>, agua caliente sanitaria, aire acondicionado <b>&gt; 12 kW</b>, iluminación y electricidad.</p>
+  <p>Exhibición: en edificios con espacios para el público de <b>menos de 500 m²</b> el certificado tiene que estar visible. <span class="small">(Ojo: el RD 390/2021 lo plantea al revés para privados, ver punto 5.)</span></p>
+  <div class="ojo"><p>Test: las directivas 2010 y 2018 ponen restricciones sobre <b>renovables, iluminación, calefacción, ACS y aire acondicionado</b>.</p></div>
+
+  <h3 id="t1-dir2018">4. Directiva 2018/844/UE: de lo cualitativo a lo cuantitativo</h3>
+  <p>Modifica la 2010/31/UE (y la 2012/27/UE). Su punto de partida es reconocer que <b>los objetivos 2020 no se iban a cumplir</b>. Lo nuevo:</p>
+  <ul>
+    <li>Corre los objetivos a <b>2030</b> y fija una segunda línea a <b>2050</b>.</li>
+    <li>Fija <b>criterios cuantitativos</b>, comunes y fáciles de pasar a normas nacionales. La de 2010 marcaba caminos «muy extensivos pero poco conclusivos».</li>
+    <li>Campos de acción: <b>movilidad sostenible</b>, <b>calefacción y climatización</b> y <b>renovables</b> en edificios; también auditorías y políticas energéticas.</li>
+  </ul>
+  <div class="ojo"><p>Test: la novedad de la 2018/844 es <b>la definición de nuevos objetivos temporales, concretando cuantitativamente lo que hay que cumplir</b>.</p></div>
+
+  <h3 id="t1-rd390">5. La certificación en España: RD 235/2013 → 564/2017 → 390/2021</h3>
+  <p>El <b>RD 235/2013</b> aprobó el procedimiento básico de certificación energética de edificios. El <b>564/2017</b> lo actualiza y puntualiza (no lo reemplaza). El <b>RD 390/2021</b> es el procedimiento vigente.</p>
+  <p><b>Por qué se hizo</b> (contexto de la burbuja inmobiliaria): pasar de un modelo expansivo a uno <b>intensivo</b> donde el parque se distinga por su <b>calidad energética</b>, cambiar el modelo inmobiliario y equiparar edificios nuevos con el parque existente.</p>
+  <p><b>Lo que hay que saber del RD 390/2021</b> <span class="tag t">Temario</span>:</p>
+  <ul>
+    <li>Es un <b>artículo único</b>: aplicación unívoca, no parcial.</li>
+    <li>Afecta a <b>edificios nuevos</b> y a los que se <b>venden o alquilan</b>.</li>
+    <li>El <b>certificado</b> pasa a tener entidad jurídica: se anexa a la documentación de la operación.</li>
+    <li><b>Administración pública ejemplarizante:</b> edificios públicos nuevos desde el <b>31/12/2018</b> con consumo de máxima eficiencia (A/B); los de autoridad pública debían exhibir el certificado entre 2013 y 2015.</li>
+    <li><b>Privados:</b> consumo <b>«casi nulo»</b> para obra nueva desde el <b>31/12/2020</b>; los privados de uso público de <b>más de 500 m²</b> exhiben el certificado desde el 1/6/2013.</li>
+    <li>Los certificados se <b>registran</b> en cada comunidad autónoma (verificación técnica y listado de técnicos).</li>
+  </ul>
+  <p><b>Exentos:</b> edificios protegidos, de culto, provisionales, <b>industriales</b>, y de uso temporal reducido o <b>&lt; 50 m²</b>.</p>
+  <p>Dato de contexto del temario: un <b>84 %</b> de las certificaciones queda por debajo del nivel deseado, incluso en obra nueva.</p>
+  <div class="ojo"><p>Test: el objeto del RD 235/2013 y del 564/2017 es <b>el procedimiento de certificación energética de edificios</b>. Y fechas: públicos nZEB desde 31/12/<b>2018</b>; privados desde 31/12/<b>2020</b>.</p></div>
+  <div class="disc"><p>El temario indica que los edificios <b>industriales están exentos</b> de la certificación. Pero en la Actividad 1 y en los casos de clase se analiza energéticamente una nave industrial/terciaria igual: análisis energético ≠ certificado oficial.</p></div>
+
+  <h3 id="t1-ley7">6. Ley 7/2021 de cambio climático y transición energética</h3>
+  <p>Aprobada en <b>mayo de 2021</b>. Lo nuevo respecto a directivas y RD: <b>baja la transición energética directamente a la edificación</b>.</p>
+  <ul>
+    <li><b>Eficiencia y rehabilitación:</b> renovables en todos los edificios (también industriales), atención a usuarios vulnerables, <b>huella de carbono</b> de la construcción y de los materiales, objetivo de rehabilitación a <b>2050</b>.</li>
+    <li><b>Infraestructura de recarga:</b> red nacional de puntos de recarga para el vehículo eléctrico, con dotación obligatoria vía Código Técnico.</li>
+    <li><b>Urbanismo:</b> evaluación ambiental obligatoria y evitar el efecto <b>isla de calor</b> en zonas industriales.</li>
+  </ul>
+  <p>Se apoya en dos documentos <b>no normativos</b> pero de referencia: el <b>PNIEC 2021-2030</b> y la <b>ERESEE 2020</b> (estrategia a largo plazo de rehabilitación energética de edificios).</p>
+  <div class="ojo"><p>Test: ¿la Ley 7/2021 afecta a la edificación y la industria? <b>Sí, de manera concreta en la movilidad sostenible, la huella de carbono en la construcción y los objetivos a largo plazo.</b> No es «solo renovables» ni «la única ley válida».</p></div>
+
+  <h3 id="t1-iso">7. ISO 59000 (economía circular)</h3>
+  <p>En mayo de 2024 ISO publicó la familia <b>59000</b>, que estandariza la economía circular para cualquier organización:</p>
+  <ul>
+    <li><b>ISO 59004</b>: vocabulario, principios y guía de implementación.</li>
+    <li><b>ISO 59010</b>: transición de modelos de negocio y redes de valor.</li>
+    <li><b>ISO 59020</b>: medición y evaluación del desempeño de circularidad.</li>
+  </ul>
+  <p class="small">Es lo último que agregó el temario; probablemente alcance con asociar número y función.</p>
+
+  <h3 id="t1-porque">8. Por qué trabajar sobre los edificios y qué aporta el certificado</h3>
+  <p>Las políticas anteriores atacaban la <b>producción</b> de la energía. Centrarse en el edificio acerca la energía a <b>cada usuario</b>: si sabe cómo consume su edificio, puede decidir.</p>
+  <p>El <b>certificado energético</b> es un <b>documento informativo</b>: permite comparar edificios por su calidad energética, igual que la etiqueta de un electrodoméstico.</p>
+  <p><b>Instalaciones según necesidad:</b> de <b>primera necesidad</b> (uso diario) y de <b>segunda necesidad</b>, cada una eléctrica o de combustible fósil. Pero el temario aclara que, como el uso cambia con la estación, conviene estudiarlas por su <b>existencia y su fuente de alimentación</b>.</p>
+  <p>Otra pieza clave de la directiva: <b>bases de datos de elementos constructivos</b> estandarizados (los catálogos), para acelerar los cálculos.</p>
+  <div class="ojo"><p>Test: el certificado aporta <b>un documento informativo</b> (no es un contrato ni «una pegatina»).</p></div>
+
+  <h3 id="t1-caso">9. Caso de clase: ¿cumple la normativa un edificio residencial?</h3>
+  <p><span class="tag e">Ejemplo de clase</span> Edificio plurifamiliar de obra nueva en <b>zona climática D3</b> (Madrid): 5 plantas, 20 viviendas, 2.400 m² construidos. Se pide un análisis preliminar de cumplimiento antes del proyecto.</p>
+  <p><b>Qué documentos del CTE miró la profesora</b> (los desarrolla el Tema 2):</p>
+  <ul>
+    <li><b>DB-HE0:</b> limitación del <b>consumo de energía primaria no renovable</b> (kWh/m²·año, por simulación).</li>
+    <li><b>DB-HE1:</b> condiciones de la <b>envolvente</b> (transmitancias, puentes térmicos, permeabilidad al aire).</li>
+    <li><b>DB-HE4:</b> contribución mínima de <b>renovables</b>.</li>
+  </ul>
+  <ol class="metodo">
+    <li><b>Comparar cada elemento con su límite:</b> fachada U = 0,29 &lt; 0,38 · cubierta U = 0,23 &lt; 0,35 · huecos U = 1,40 &lt; 2,20 W/m²K → cumple.</li>
+    <li><b>Mirar los puntos críticos:</b> puentes térmicos, huecos (cantidad y orientación) e infiltraciones.</li>
+    <li><b>Simular</b> con la Herramienta Unificada LIDER-CALENER o CE3X para obtener demanda y consumo.</li>
+    <li><b>Instalaciones:</b> aerotermia centralizada + suelo radiante + ventilación con recuperador.</li>
+    <li><b>Renovables:</b> fotovoltaica en cubierta (300 m², ~25 kWp, ~38.000 kWh/año ≈ 30-35 % de la demanda).</li>
+  </ol>
+  <div class="regla"><p>Un análisis normativo sigue siempre el mismo orden: <b>zona climática → envolvente (HE1) → consumo (HE0) → renovables (HE4)</b>. Primero reducís la demanda con la envolvente, después elegís instalaciones eficientes.</p></div>
+  <p class="small">Clase 2: la profesora remarcó que los indicadores de eficiencia tienen que adaptarse al contexto y uso de cada edificio, y que las clases semanales van a ser más de aplicación práctica que de cálculo. <span class="tag c">Clase</span></p>
+
+  <h3 class="rep" id="t1-preg">¿Qué debería saber responder?</h3>
+  <ol class="qs">
+    <li>¿Cómo define el temario la eficiencia energética?</li>
+    <li>¿Eficiencia y ahorro son lo mismo?</li>
+    <li>¿Cómo es el proceso de producción y consumo de energía según la asignatura?</li>
+    <li>¿Cuáles son las tres patas del trípode europeo de la eficiencia?</li>
+    <li>¿Qué era el triple objetivo 2020?</li>
+    <li>¿Qué tiene de especial la Directiva 2010/31/UE?</li>
+    <li>¿Qué novedad aporta la Directiva 2018/844/UE?</li>
+    <li>¿Cuál es el objeto del RD 235/2013 y sus actualizaciones?</li>
+    <li>¿Desde cuándo tienen que ser de consumo casi nulo los edificios públicos y los privados nuevos?</li>
+    <li>¿Qué edificios están exentos de certificación?</li>
+    <li>¿En qué afecta la Ley 7/2021 a la edificación?</li>
+    <li>¿Qué es un certificado energético?</li>
+  </ol>
+  <details><summary>Ver respuestas</summary><div class="in"><ol class="ans">
+    <li>La disciplina que se encarga de la <b>investigación y regulación del uso y consumo racional</b> de la energía.</li>
+    <li><b>No.</b> Ahorro es consumir menos; eficiencia es lograr lo mismo con un uso racional de la energía.</li>
+    <li><b>Unidireccional</b>, con estructura arbórea: fuente → emisores → usuarios.</li>
+    <li>Más <b>renovables</b>, menos <b>GEI</b> e inversión en <b>I+D+i</b>.</li>
+    <li><b>−20 % GEI, +20 % eficiencia, 20 % renovables</b> para 2020. No se cumplió.</li>
+    <li>Es la <b>primera directiva de eficiencia energética de edificios</b>: crea la certificación, requisitos mínimos, planes nacionales y control independiente.</li>
+    <li><b>Objetivos temporales nuevos (2030 y 2050) y cuantitativos</b>.</li>
+    <li>El <b>procedimiento básico de certificación energética de edificios</b>.</li>
+    <li>Públicos desde el <b>31/12/2018</b>; privados nuevos desde el <b>31/12/2020</b>.</li>
+    <li>Protegidos, de culto, provisionales, <b>industriales</b>, uso temporal reducido o &lt; 50 m².</li>
+    <li>En <b>movilidad sostenible</b> (recarga), <b>huella de carbono</b> de la construcción y objetivos a largo plazo (rehabilitación 2050).</li>
+    <li>Un <b>documento informativo</b> que califica energéticamente el edificio y permite compararlo.</li>
+  </ol></div></details>
+
+  <h3 class="rep" id="t1-check">✅ Si mañana rindiera, debería recordar…</h3>
+  <ul class="check">
+    <li>Eficiencia = uso y consumo <b>racional</b>; no es ahorro, consumo ni precio.</li>
+    <li>Cadena de la energía: arbórea y <b>unidireccional</b>; cuanto antes intervenís, más alcance.</li>
+    <li>Trípode UE: renovables · GEI · I+D+i.</li>
+    <li>20-20-20 para 2020: no se cumplió.</li>
+    <li>2010/31/UE: primera directiva de edificios → certificación.</li>
+    <li>4 de cada 10 unidades de energía de la UE se consumen en edificios.</li>
+    <li>2018/844/UE: objetivos cuantitativos a 2030 y 2050.</li>
+    <li>RD 235/2013 → 564/2017 → 390/2021: procedimiento de certificación.</li>
+    <li>nZEB: públicos 2018, privados 2020.</li>
+    <li>Exentos: protegidos, culto, provisionales, industriales, &lt; 50 m².</li>
+    <li>Ley 7/2021: huella de carbono, puntos de recarga, rehabilitación 2050; se apoya en PNIEC y ERESEE.</li>
+    <li>ISO 59004 / 59010 / 59020: economía circular.</li>
+    <li>Certificado = documento informativo; obligatorio en compraventa y alquiler.</li>
+  </ul>
+</section>
+
+<section class="tema" id="t2" data-tema="t2" data-name="T2 · CTE, RITE y certificación">
+  <p class="eyebrow">Bloque 1 · Marco normativo</p>
+  <h2>Tema 2 · CTE, RITE y certificación energética</h2>
+  <p class="srcline">Fuentes: Ideas clave del Tema 2 (con test) · Clase del Tema 2 (transcripción) · Caso práctico de clase (supermercado C2)</p>
+  <label class="studied"><input type="checkbox" class="estudiado" data-tema="t2"> Marcar como estudiado</label>
+
+  <div class="objetivo"><strong>Objetivo del tema</strong>Conocer las tres normas que se usan siempre para evaluar un edificio: el <b>CTE</b> (sobre todo el DB-HE) para la construcción, el <b>RITE</b> para las instalaciones térmicas y el <b>RD 390/2021</b> para la certificación. Y saber con qué programas se certifica y cuándo conviene cada uno.</div>
+
+  <p class="mapa-label">Mapa rápido</p>
+  <div class="mapa"><b>CTE</b> (6 documentos básicos) → <b>DB-HE</b> (HE0 consumo · HE1 demanda · HE2 instalaciones · HE3 iluminación · HE4 ACS renovable · HE5 electricidad renovable) → <b>RITE</b> (proyecto &gt; 70 kW · memoria 5-70 kW · mantenimiento · inspecciones) → <b>CERTIFICACIÓN</b> (cuantitativa con resultado cualitativo, A-G) → <b>HERRAMIENTAS</b> (HULC 3D · CE3X fácil · CERMA vivienda)</div>
+
+  <h3 id="t2-cte">1. El Código Técnico de la Edificación (CTE)</h3>
+  <p class="def"><b>CTE:</b> la norma española <b>de aplicación para toda edificación</b>, de carácter <b>normativo y vinculante</b>. Aprobado en <b>2006</b>; la actualización de eficiencia más reciente es el <b>RD 732/2019</b> (aplicada desde 2021). Con él se transpone, entre otras, la Directiva 2010/31/UE.</p>
+  <p>Se organiza en <b>documentos básicos (DB)</b>: el conjunto de normas que hay que cumplir sí o sí en cada ámbito. Son <b>seis</b>:</p>
+  <div class="cols2">
+    <ul><li><b>SE</b> · Seguridad estructural</li><li><b>SI</b> · Seguridad en caso de incendio</li><li><b>HE</b> · Ahorro de energía ← el de esta materia</li></ul>
+    <ul><li><b>HR</b> · Protección frente al ruido</li><li><b>HS</b> · Salubridad</li><li><b>SUA</b> · Seguridad de utilización y accesibilidad</li></ul>
+  </div>
+  <div class="ojo"><p>Test: el documento básico de eficiencia es el <b>DB-HE</b> (Ahorro de energía). Trampa: «DB-AE» no existe.</p></div>
+
+  <h3 id="t2-he">2. El DB-HE, exigencia por exigencia</h3>
+  <div class="tblw"><table>
+    <tr><th>Exigencia</th><th>Qué controla</th><th>Idea que tenés que llevarte</th></tr>
+    <tr><td><b>HE0</b></td><td>Limitación del <b>consumo</b> energético</td><td>Depende de zona climática, uso y (si es existente) alcance de la intervención. Se cubre preferentemente con renovables. Indicador kWh/m²·año</td></tr>
+    <tr><td><b>HE1</b></td><td>Control de la <b>demanda</b></td><td>La <b>envolvente</b> (fachadas, cubiertas, cimentación) limita la energía necesaria para el confort. También particiones interiores</td></tr>
+    <tr><td><b>HE2</b></td><td>Instalaciones térmicas</td><td>Remite al <b>RITE</b></td></tr>
+    <tr><td><b>HE3</b></td><td><b>Iluminación</b></td><td>Eficacia + sistema de <b>control por ocupación</b> + <b>regulación por luz natural</b></td></tr>
+    <tr><td><b>HE4</b></td><td>Renovable mínima para <b>ACS</b></td><td>ACS con renovables o cogeneración renovable, propia o por red urbana</td></tr>
+    <tr><td><b>HE5</b></td><td>Generación mínima de <b>electricidad</b></td><td>Edificios de alto consumo eléctrico (industriales, comerciales, hoteles): renovable para autoconsumo o red</td></tr>
+  </table></div>
+  <div class="def"><p><b>Demanda ≠ consumo.</b> Demanda es la energía que el edificio <b>necesita</b> para estar en confort (depende de la envolvente). Consumo es la energía que <b>gastan</b> las instalaciones para cubrirla (depende de su rendimiento). Por eso HE1 mira la envolvente y HE0 el consumo.</p></div>
+  <p>Para edificios protegidos, pequeños o difíciles, el CTE admite <b>soluciones alternativas</b>, siempre avaladas por un técnico (el <b>auditor energético</b>).</p>
+  <div class="ojo"><p>Test: ¿el DB-HE exige renovables? <b>Sí, para ACS (HE4) y para producción eléctrica (HE5)</b>. No para iluminación.</p></div>
+
+  <h3 id="t2-rite">3. El RITE: las instalaciones térmicas</h3>
+  <p class="def"><b>RITE</b> (Reglamento de Instalaciones Térmicas en Edificios): desarrolla la exigencia HE2. Aprobado en <b>2007</b>; versión vigente <b>RD 178/2021</b>. Regula diseño, instalación, puesta en marcha, mantenimiento e inspección de calefacción, refrigeración, ventilación y ACS, y fija mínimos de <b>calidad del aire</b>.</p>
+  <h4>Proyecto o memoria técnica (capítulo III)</h4>
+  <div class="tblw"><table>
+    <tr><th>Potencia nominal (calor o frío)</th><th>Documento</th><th>Firma</th></tr>
+    <tr><td><b>&gt; 70 kW</b></td><td><b>Proyecto técnico</b></td><td>Visado por el colegio profesional</td></tr>
+    <tr><td><b>5 – 70 kW</b></td><td><b>Memoria técnica</b></td><td>Técnico competente, sin visado</td></tr>
+  </table></div>
+  <p>El proyecto justifica bienestar e higiene, seguridad y eficiencia; define equipos; fija pruebas y entrega el manual de uso y mantenimiento. La memoria justifica exigencias, describe equipos, calcula potencias e incluye planos.</p>
+  <h4>Director de la instalación</h4>
+  <p>Interviene en <b>cuatro momentos</b>: <b>recepción</b> de equipos (modelo, dimensiones, sin daños), <b>instalación</b> (montaje y mano de obra habilitada), <b>verificación</b> (funcionamiento y emisiones) y <b>emisión del certificado de instalación</b>.</p>
+  <h4>Garantía, mantenimiento e inspecciones</h4>
+  <ul>
+    <li><b>Ley 38/1999 (LOE):</b> el promotor garantiza el funcionamiento de las instalaciones los <b>primeros 3 años</b>. Después la responsabilidad pasa al <b>titular</b>: un dato a mirar en toda auditoría.</li>
+    <li><b>Mantenimiento:</b> con memoria técnica alcanza con una empresa habilitada; con proyecto, <b>contrato de mantenimiento anual</b> obligatorio. Todo se anota en el <b>Libro del Edificio</b>.</li>
+    <li><b>Inspecciones:</b> <b>iniciales</b> (la comunidad autónoma, aleatorias) y <b>periódicas</b> (las contrata el usuario). En clase: cada 4 años en instalaciones de gran potencia <span class="tag c">Clase</span>.</li>
+  </ul>
+  <div class="tblw"><table>
+    <tr><th>Resultado de inspección</th><th>Qué pasa</th></tr>
+    <tr><td><b>Aceptable</b></td><td>Defectos leves: <b>90 días</b> para corregir</td></tr>
+    <tr><td><b>Condicionada</b></td><td>Si está en marcha, <b>15 días</b>; si no, no arranca hasta corregir</td></tr>
+    <tr><td><b>Negativa</b></td><td>Se para la instalación hasta subsanar</td></tr>
+  </table></div>
+  <p><b>Defectos:</b> <b>muy grave</b> (incumple una de las tres exigencias: eficiencia, seguridad o bienestar e higiene), <b>grave</b> (no es riesgo pero afecta sobre todo a la eficiencia), <b>leve</b> (no perturba el funcionamiento).</p>
+  <div class="ojo"><p>Cifras RITE que hay que saber: <b>70 kW</b> (proyecto) · <b>5 kW</b> (memoria) · <b>3 años</b> de garantía · <b>90 / 15 días</b> para subsanar. Y el director interviene en <b>recepción, instalación, verificación y certificación</b>.</p></div>
+
+  <h3 id="t2-cert">4. La certificación energética en terciario e industria</h3>
+  <p class="def"><b>Certificación energética:</b> un proceso de <b>medición cuantitativa</b> que da una <b>resolución cualitativa</b> (una letra de la A a la G).</p>
+  <p>En vivienda pesa sobre todo la <b>calidad constructiva</b>. En terciario e industria pesan las <b>instalaciones y equipos</b>: los <b>de consumo</b> (los equipos del proceso) y los <b>de confort térmico</b>.</p>
+  <p><b>La gran diferencia del terciario/industrial es el tamaño o escala</b>: muchos equipos, máquinas industriales de consumo muy alto y ningún edificio igual a otro (horarios, usuarios, clima).</p>
+  <p>El esquema es el mismo que en residencial:</p>
+  <ol class="metodo">
+    <li>Identificar el edificio.</li>
+    <li>Establecer el modelo normativo.</li>
+    <li>Introducir datos constructivos.</li>
+    <li>Evaluar datos energéticos.</li>
+    <li>Obtener la calificación.</li>
+  </ol>
+  <p>En industria, un error de unidad o un decimal cambia la letra: el auditor tiene que cuidar mucho las mediciones. Con la calificación, el auditor decide el siguiente paso: un <b>sistema de gestión energética</b> (si la empresa no está obligada a auditar) o una <b>auditoría energética</b> completa.</p>
+  <div class="ojo"><p>Test: la certificación es <b>cuantitativa de conclusiones cualitativas</b> (se confunde fácil con el orden inverso). Lo diferencial del terciario/industrial es <b>su tamaño o escala</b>. Y la certificación es el <b>comienzo de un sistema de gestión o de una auditoría</b>.</p></div>
+
+  <h3 id="t2-herr">5. Herramientas reconocidas para certificar</h3>
+  <div class="tblw"><table>
+    <tr><th>Programa</th><th>Cómo funciona</th><th>Cuándo usarlo</th></tr>
+    <tr><td><b>HULC</b> (Herramienta Unificada LIDER-CALENER)</td><td><b>Modelado 3D</b> del edificio + biblioteca de componentes. El más profundo; poco intuitivo al principio</td><td>El más usado por el Ministerio. Edificios complejos, obra nueva</td></tr>
+    <tr><td><b>CE3X</b> (v2.3, únicas validadas)</td><td>Inserción de datos, sin modelado. Biblioteca amplia de valores estimados. Pestañas de envolvente y de medidas de mejora con análisis económico</td><td><b>Fácil e intuitivo</b>, rápido para una primera estimación. Existentes</td></tr>
+    <tr><td><b>CERMA</b> (v5.08)</td><td>Medición exhaustiva de todos los valores; sin modelado y con poca biblioteca</td><td><b>Vivienda</b>. No tiene aplicación directa en industrial/terciario</td></tr>
+  </table></div>
+  <p>Las certificaciones tienen que quedar <b>registradas</b> en la comunidad autónoma.</p>
+  <div class="ojo"><p>Test: HULC se basa en el <b>modelado tridimensional</b>. Se elige CE3X en vez de HULC <b>por su facilidad de uso e intuición</b>.</p><p>En clase, para un supermercado, la profesora descartó CERMA (es de vivienda) y se quedó con <b>CE3X</b> para una primera aproximación porque «la curva de aprendizaje es mucho más fácil». <span class="tag c">Clase</span></p></div>
+
+  <h3 id="t2-caso">6. Caso de clase: un supermercado frente a CTE, RITE y RD 390/2021</h3>
+  <p><span class="tag e">Ejemplo de clase</span> Supermercado de <b>1.800 m²</b> (60 × 30 m) en <b>zona C2</b>, horario extendido. Pregunta de la profesora: ¿cuál de las tres normas limita más el diseño? Respuesta: <b>las tres</b>, cada una en lo suyo: CTE la construcción, RITE las instalaciones térmicas, RD 390/2021 la etiqueta.</p>
+  <div class="graf"><p><b>Reparto del consumo del supermercado:</b> refrigeración y frío comercial <b>50 %</b>, congelación profunda (−35 °C) 20 %, iluminación 20 %, climatización, ventilación y otros 10 %. Conclusión: en un supermercado <b>el frío manda</b>; ahí está la primera medida de mejora.</p></div>
+  <div class="disc"><p>La diapositiva da 330 kWh/m²·año y «660.000 kWh/año». Con 1.800 m² la cuenta da <b>594.000 kWh/año</b>; los 660.000 corresponderían a 2.000 m². Si sale en un ejercicio, hacé la cuenta con los datos del enunciado.</p></div>
+  <ol class="metodo">
+    <li><b>Envolvente (HE1):</b> renovación de aire, apertura de puertas y altura interior suben la demanda. Mejoras: aislamiento y cierres automáticos.</li>
+    <li><b>Climatización (RITE):</b> rooftop o VRV de <b>más de 70 kW → proyecto técnico</b>.</li>
+    <li><b>Ventilación:</b> calidad <b>IDA 3</b>, 8 dm³/s por persona = 28,8 m³/h·persona; con 100 personas, <b>2.880 m³/h</b>.</li>
+    <li><b>Iluminación (HE3):</b> LED + sensores; 10-20 % del consumo.</li>
+    <li><b>Renovables (HE4/HE5):</b> fotovoltaica para autoconsumo.</li>
+    <li><b>Calificación</b> con LIDER-CALENER o CE3X, escala A-G.</li>
+  </ol>
+  <p><b>Medidas de mejora propuestas:</b> vitrinas abiertas → <b>cerradas</b>, fotovoltaica de autoconsumo, <b>recuperadores de calor</b> en ventilación y control y monitorización avanzados.</p>
+  <div class="f">Caudal de ventilación = ocupación × caudal por persona<small>8 l/s·persona × 3,6 = 28,8 m³/h·persona. La misma cuenta aparece en la Actividad 1 (80 personas → 2.304 m³/h).</small></div>
+  <div class="regla"><p>Para evaluar cualquier edificio terciario: <b>primero mirá qué consume más</b> (en un súper, el frío), después pasá cada instalación por su norma (CTE, RITE, certificación) y recién ahí proponé mejoras empezando por la mayor.</p></div>
+  <p class="small">En la portada del caso aparece «RD 390/2021 – 659/2025»: el material de clase menciona una norma de 2025 sobre certificación, pero Ideas clave trabaja con el RD 390/2021. Para el test, usá lo de Ideas clave.</p>
+
+  <h3 class="rep" id="t2-preg">¿Qué debería saber responder?</h3>
+  <ol class="qs">
+    <li>¿Cuántos documentos básicos tiene el CTE y cuál es el de eficiencia?</li>
+    <li>¿Qué diferencia hay entre HE0 y HE1?</li>
+    <li>¿En qué exigencias del DB-HE aparecen las renovables?</li>
+    <li>¿Qué norma desarrolla la exigencia HE2?</li>
+    <li>¿Cuándo hace falta proyecto y cuándo memoria técnica según el RITE?</li>
+    <li>¿En qué procesos interviene el director de la instalación?</li>
+    <li>¿Cuánto dura la garantía del promotor y quién responde después?</li>
+    <li>¿Qué plazos hay para corregir una inspección aceptable y una condicionada?</li>
+    <li>¿La certificación es cualitativa o cuantitativa?</li>
+    <li>¿Qué hace diferente la certificación de un edificio industrial?</li>
+    <li>¿Qué programa elegirías para una primera estimación rápida y por qué?</li>
+    <li>¿Qué consume más en un supermercado?</li>
+  </ol>
+  <details><summary>Ver respuestas</summary><div class="in"><ol class="ans">
+    <li><b>Seis</b> (SE, SI, HE, HR, HS, SUA); el de eficiencia es el <b>DB-HE</b>.</li>
+    <li>HE0 limita el <b>consumo</b> (lo que gastan las instalaciones); HE1 controla la <b>demanda</b> mediante la envolvente.</li>
+    <li><b>HE4</b> (ACS) y <b>HE5</b> (generación eléctrica).</li>
+    <li>El <b>RITE</b>.</li>
+    <li><b>Proyecto visado &gt; 70 kW</b>; <b>memoria técnica entre 5 y 70 kW</b>.</li>
+    <li><b>Recepción, instalación, verificación y certificación.</b></li>
+    <li><b>3 años</b> (LOE); después responde el <b>titular</b> de la instalación.</li>
+    <li><b>90 días</b> y <b>15 días</b> (si está funcionando).</li>
+    <li><b>Cuantitativa</b> (mide) con <b>conclusión cualitativa</b> (la letra).</li>
+    <li>Su <b>tamaño o escala</b>: muchos equipos industriales de consumo muy alto.</li>
+    <li><b>CE3X</b>: fácil, intuitivo y rápido; tiene biblioteca de valores por defecto.</li>
+    <li>El <b>frío</b>: refrigeración y congelación suman ~70 %.</li>
+  </ol></div></details>
+
+  <h3 class="rep" id="t2-check">✅ Si mañana rindiera, debería recordar…</h3>
+  <ul class="check">
+    <li>CTE 2006, actualizado por RD 732/2019; normativo y vinculante.</li>
+    <li>6 DB: SE, SI, HE, HR, HS, SUA. Eficiencia = DB-HE.</li>
+    <li>HE0 consumo · HE1 demanda · HE2 RITE · HE3 iluminación · HE4 ACS renovable · HE5 electricidad renovable.</li>
+    <li>Demanda (envolvente) ≠ consumo (instalaciones).</li>
+    <li>RITE 2007, vigente RD 178/2021.</li>
+    <li>&gt; 70 kW proyecto visado · 5-70 kW memoria técnica.</li>
+    <li>Director: recepción, instalación, verificación, certificado.</li>
+    <li>Garantía 3 años (LOE); después el titular.</li>
+    <li>Inspección: aceptable 90 días · condicionada 15 días · negativa se para.</li>
+    <li>Certificación: cuantitativa con resultado cualitativo (A-G).</li>
+    <li>Terciario/industrial: lo diferencial es la escala.</li>
+    <li>HULC = 3D · CE3X = fácil · CERMA = vivienda.</li>
+    <li>Supermercado: el frío es ~70 % del consumo.</li>
+  </ul>
+</section>
+
+<section class="part" id="tp">
+  <p class="eyebrow">Aplicación práctica</p>
+  <h2>Qué aprender de los trabajos prácticos</h2>
+  <p class="small">En construcción: se completa en la próxima versión.</p>
+</section>
+
+<section class="part" id="act1">
+  <p class="eyebrow">Actividad 1 · grupal</p>
+  <h2>Análisis energético de un local con cocina industrial</h2>
+  <p class="small">En construcción: se completa en la próxima versión.</p>
+</section>
+
+<section class="part" id="act2">
+  <p class="eyebrow">Actividad 2 · individual</p>
+  <h2>Laboratorios remotos: medir para auditar</h2>
+  <p class="small">En construcción: se completa en la próxima versión.</p>
+</section>
+
+<section class="part" id="act3">
+  <p class="eyebrow">Actividad 3 · grupal</p>
+  <h2>Plan de movilidad sostenible EcoCelulosa</h2>
+  <p class="small">En construcción: se completa en la próxima versión.</p>
+</section>
+
+<section class="part" id="formulario">
+  <p class="eyebrow">Repaso</p>
+  <h2>Formulario mínimo</h2>
+  <div class="tblw"><table>
+    <tr><th>Tema</th><th>Fórmula</th><th>Para qué</th></tr>
+    <tr><td>T2</td><td>Caudal = ocupación × caudal por persona (l/s × 3,6 = m³/h)</td><td>Ventilación</td></tr>
+  </table></div>
+</section>
+<section class="part" id="cifras">
+  <p class="eyebrow">Repaso</p>
+  <h2>Cifras que sí hay que saber</h2>
+  <p class="small">Se completa a medida que se suman temas.</p>
+</section>
+<section class="part" id="atajos">
+  <p class="eyebrow">Repaso</p>
+  <h2>Atajos mentales</h2>
+  <ul class="atajos"><li><b>HE0 consume, HE1 demanda.</b></li></ul>
+</section>
+<section class="part" id="errores">
+  <p class="eyebrow">Repaso</p>
+  <h2>Errores que más puntos cuestan</h2>
+  <p class="small">Se completa a medida que se suman temas.</p>
+</section>
+<section class="part" id="pendiente">
+  <p class="eyebrow">Para completar</p>
+  <h2>Material que falta</h2>
+  <ul><li>Temas 3 a 14: en proceso.</li></ul>
+</section>
+
+</div>
+
+<script id="testdata" type="application/json">[{"tema": 1, "n": 1, "q": "A raíz de la definición, ¿cómo definirías la eficiencia energética?", "o": ["Una disciplina que se encarga de la investigación y regulación del uso y consumo racional de la energía.", "Un conjunto de conocimientos constatados científicamente mediante la aplicación de las directivas europeas y la legislación de cada país.", "Una rama específica de la física aplicada en los criterios de las edificaciones y la industria.", "Ninguna de las anteriores."], "a": 0, "x": "Definición literal de Ideas clave."}, {"tema": 1, "n": 2, "q": "Conforme a lo explicado en la asignatura, el proceso de producción y consumo de la energía es:", "o": ["Exponencial (crece de manera desorbitada en cada fase).", "Unidireccional (sigue un proceso lógico de desarrollo creciente lineal).", "Cíclico (se repite una y otra vez).", "Ninguna de las anteriores."], "a": 1, "x": "«El ciclo de producción y difusión es esencialmente unidireccional»."}, {"tema": 1, "n": 3, "q": "¿Qué elementos de la energía han propiciado la creación de las diferentes directivas europeas y sus transposiciones?", "o": ["El aumento desmedido de su precio de producción y consumo.", "El crecimiento demográfico, conllevando un aumento de la demanda.", "Los costes de producción, derivados de la reducción de recursos naturales en el planeta.", "Ninguna de las anteriores."], "a": 2, "x": "Deducida: el temario habla del coste económico de producción y del coste ambiental. Dudosa."}, {"tema": 1, "n": 4, "q": "¿Qué novedad aporta la normativa 20102018/31844/UE?", "o": ["Se trata de una transposición que no modifica aspectos esenciales de la Directiva 2010/31/UE de aplicación hasta el momento.", "La regularización de los cánones de aplicación para edificaciones y corporaciones relativas a la producción industrial.", "La definición de nuevos objetivos temporales, concretando cuantitativamente los objetivos a cumplir.", "La reducción drástica del volumen de emisiones de gases de efecto invernadero."], "a": 2, "x": "Corre los objetivos a 2030/2050 y los hace cuantitativos."}, {"tema": 1, "n": 5, "q": "¿Sobre qué energías establecen restricciones las directivas europeas 2010 y 2018?", "o": ["Energías renovables, Iluminación, calefacción, agua caliente sanitaria y aire acondicionado.", "Iluminación, energías renovables, ventilación y agua caliente.", "Reciclaje de aguas pluviales, energías renovables e instalaciones térmicas.", "Coste energético de construcción, factura energética y energías renovables."], "a": 0, "x": "Calefacción, ACS, aire acondicionado, iluminación y renovables."}, {"tema": 1, "n": 6, "q": "¿Cuál es el objeto principal del RD 235/2013 y su transposición en el RD 564/2017?", "o": ["La elaboración del Plan Nacional conforme a la directiva UE.", "El procedimiento de certificación energética de edificios.", "La aprobación de los cánones de reducción 20/20/20.", "La unificación de criterios energéticos a nivel nacional."], "a": 1, "x": ""}, {"tema": 1, "n": 7, "q": "La ley 7/2021 de Transición Energética y Cambio Climático ¿afecta de manera directa al ámbito de la edificación y la industria?", "o": ["Sí, ya que identifica las tipologías edificatorias dentro de este marco, que no se hacía hasta la fecha.", "No afecta de manera concreta, ya que es una Ley orientada al incentivo de las energías renovables.", "Sí, ya que es la ley más actualizada y, por tanto, la única que tiene validez de cumplimiento desde su entrada en vigor.", "Sí, pero de manera concreta en la movilidad sostenible, la huella de carbono en la construcción y la consecución de objetivos a largo plazo."], "a": 3, "x": "Movilidad (recarga), huella de carbono en construcción y objetivos 2050."}, {"tema": 1, "n": 8, "q": "¿Qué aporta una certificación energética en un proceso energético?", "o": ["Es un documento informativo.", "Es un documento de control legal.", "Establece una relación contractual entre vendedor y comprador.", "Es una pegatina acreditativa."], "a": 0, "x": "Documento de carácter descriptivo-informativo."}, {"tema": 1, "n": 9, "q": "El nivel de consumo de energía por medio de electricidad y combustibles fósiles se categoriza como:", "o": ["Demanda básica de producción global.", "Consumos de primera necesidad.", "Consumos no sostenibles.", "No tiene categorización, únicamente es una variable cuantitativa."], "a": 1, "x": "Deducida: el temario separa instalaciones de primera y segunda necesidad (eléctricas y fósiles). Dudosa."}, {"tema": 1, "n": 10, "q": "Señala, de los que vienen a continuación, el aspecto fundamental de la eficiencia energética:", "o": ["Abaratamiento de los costes.", "Racionalidad de uso.", "Aplicación de políticas energéticas.", "Reducción de la huella ambiental."], "a": 1, "x": "La definición habla de uso y consumo racional."}, {"tema": 2, "n": 1, "q": "¿Qué documento básico del Código Técnico de la Edificación se aplica para el estudio de la eficiencia energética?", "o": ["CTE DB – HR.", "CTE DB – AE.", "CTE DB – HE.", "Todos los documentos básicos tienen aplicaciones de eficiencia energética."], "a": 2, "x": "DB-HE, Ahorro de energía."}, {"tema": 2, "n": 2, "q": "¿Recogen las exigencias básicas la aplicación de energías renovables de algún tipo?", "o": ["Sí, concretamente para la obtención de ACS y producción eléctrica.", "Sí, la aplicación de energías renovables en el ámbito de la iluminación.", "No, estos criterios se definen en otros documentos más específicos.", "No, solo se limitan a definiciones constructivas."], "a": 0, "x": "HE4 (ACS) y HE5 (electricidad)."}, {"tema": 2, "n": 3, "q": "¿En qué criterio de eficiencia energética basa el RITE la aplicación de su contenido?", "o": ["En la mejora de la calidad del aire.", "En la reducción del consumo energético a nivel nacional.", "En la modernidad de las máquinas e instalaciones.", "En el cumplimiento de prestaciones y objetivos relativos a la calidad de ocupación de una edificación."], "a": 3, "x": "Deducida: el RITE persigue el cumplimiento de prestaciones y objetivos (incluida la calidad del aire). Dudosa frente a la A."}, {"tema": 2, "n": 4, "q": "¿En qué procesos interviene y es el responsable el director de una instalación térmica?", "o": ["En los últimos procesos de verificación y certificación.", "En la recepción, instalación, verificación y certificación.", "Solo en la recepción y la certificación.", "Ninguna de las anteriores es correcta."], "a": 1, "x": "Recepción, instalación, verificación y certificado."}, {"tema": 2, "n": 5, "q": "¿Qué función y objetivo tienen las asociaciones de mantenimiento integral?", "o": ["Monopolizar el mercado de las instalaciones térmicas.", "Unificar las empresas especializadas en el mantenimiento.", "Desarrollar un proceso formativo integral para mantenedores.", "Ninguna de las anteriores."], "a": 1, "x": "Deducida: no está desarrollado en Ideas clave. Dudosa."}, {"tema": 2, "n": 6, "q": "La certificación energética es un proceso:", "o": ["Cualitativo de conclusiones cuantitativas.", "Cuantitativo de conclusiones cuantitativas.", "Cualitativo de conclusiones cualitativas.", "Cuantitativo de conclusiones cualitativas."], "a": 3, "x": "Medición cuantitativa con resolución cualitativa."}, {"tema": 2, "n": 7, "q": "¿Qué elemento diferencial tienen las edificaciones industriales y terciarias de cara a la certificación?", "o": ["Su tamaño o escala.", "Su ubicación geográfica.", "El número de edificaciones que existen.", "La igualdad en el estudio de todos sus procesos."], "a": 0, "x": "Tamaño o escala."}, {"tema": 2, "n": 8, "q": "La certificación energética es un comienzo para:", "o": ["El análisis económico de una empresa.", "Mejorar la concienciación ambiental.", "El desarrollo de un sistema de gestión o auditoría energética.", "El desarrollo de una subempresa especializada para el cumplimiento de los criterios energéticos."], "a": 2, "x": "Base para un sistema de gestión o una auditoría."}, {"tema": 2, "n": 9, "q": "HULC es una herramienta de certificación energética que basa su funcionamiento en:", "o": ["La posibilidad de incorporar el modelado tridimensional del edificio.", "La obtención de resultados infalibles.", "La correcta formación de su usuario.", "Que todos sus resultados son positivos y eficientes."], "a": 0, "x": "Modelado 3D."}, {"tema": 2, "n": 10, "q": "¿Por qué un usuario elegiría la aplicación CE3X en detrimento de la HULC?", "o": ["Porque es más barata.", "Porque CE3X es solo para edificaciones industriales.", "Por su facilidad de uso e intuición.", "Ninguna de las anteriores."], "a": 2, "x": "Facilidad e intuición."}]</script>
+<script>
+(function(){
+"use strict";
+function $(s,r){return (r||document).querySelector(s);}
+function $$(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s));}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+function norm(s){return String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');}
+var store={
+  get:function(k,d){try{var v=localStorage.getItem(k);return v?JSON.parse(v):d;}catch(e){return d;}},
+  set:function(k,v){try{localStorage.setItem(k,JSON.stringify(v));}catch(e){}}
+};
+var K_DONE='ee-unir-estudiados',K_KNOWN='ee-unir-datacards',K_THEME='ee-unir-tema-visual';
+
+var src=$('#src'),content=$('#content'),aside=$('#side'),scrim=$('#scrim');
+var TEST=JSON.parse($('#testdata').textContent);
+
+var ICO={t1:'⚖️',t2:'📘',t3:'📐',t4:'🤝',t5:'🏢',t6:'🌤️',t7:'🏭',t8:'⚙️',t9:'📋',t10:'🏠',t11:'🔧',t12:'💡',t13:'🚗',t14:'🏨'};
+var IDEAS_CLAVE={t1:1,t2:1,t3:1,t4:1,t5:1,t6:1,t7:1,t8:1,t9:1,t10:1,t11:1,t12:1,t13:1,t14:1};
+
+/* ---------- Modelo: temas y pestañas ---------- */
+function shortLabel(h){
+  var t=h.textContent.replace(/^\s*\d+\.\s*/,'').replace(/[✅]/g,'').trim();
+  t=t.split(':')[0].replace(/\s*\(.*?\)\s*/g,' ').trim();
+  if(t.length>30)t=t.slice(0,28).replace(/\s+\S*$/,'')+'…';
+  return t;
+}
+var TEMAS=$$('section.tema',src).map(function(sec,i){
+  var h2=$('h2',sec),pre=[],groups=[],cur=null,check=null,preg=null;
+  Array.prototype.slice.call(sec.children).forEach(function(el){
+    if(el.tagName==='H3'){
+      cur={h:el,els:[]};
+      if(/-check$/.test(el.id))check=cur;else if(/-preg$/.test(el.id))preg=cur;else groups.push(cur);
+    }else if(cur)cur.els.push(el);else pre.push(el);
+  });
+  var tabs=[{label:'Claves',kind:'claves'}];
+  groups.forEach(function(g){tabs.push({label:shortLabel(g.h),kind:'group',g:g,key:/-caso$/.test(g.h.id)});});
+  tabs.push({label:'Autoevaluación',kind:'auto'});
+  // marcar a qué pestaña pertenece cada nodo de origen
+  pre.forEach(function(el){el.setAttribute('data-tab','0');});
+  if(check){check.h.setAttribute('data-tab','0');check.els.forEach(function(el){el.setAttribute('data-tab','0');});}
+  groups.forEach(function(g,gi){g.h.setAttribute('data-tab',String(gi+1));g.els.forEach(function(el){el.setAttribute('data-tab',String(gi+1));});});
+  if(preg){preg.h.setAttribute('data-tab',String(tabs.length-1));preg.els.forEach(function(el){el.setAttribute('data-tab',String(tabs.length-1));});}
+  return {id:sec.id,num:i+1,sec:sec,name:sec.getAttribute('data-name'),
+    title:h2.textContent.replace(/^Tema\s+\d+\s*·\s*/,''),
+    bloque:($('.eyebrow',sec)||{}).textContent||'',
+    objetivo:$('.objetivo',sec),mapa:$('.mapa',sec),check:check,preg:preg,tabs:tabs};
+});
+var TEMA_BY={};TEMAS.forEach(function(t){TEMA_BY[t.id]=t;});
+
+var PARTS={inicio:['inicio',0],examen:['inicio',0],transversal:['inicio',0],
+  tp:['tps',0],act1:['tps',1],act2:['tps',2],act3:['tps',3],formulario:['formulas',0],
+  cifras:['repaso',0],atajos:['repaso',1],errores:['repaso',2],pendiente:['repaso',3]};
+var TPS=[['tp','Qué aprender'],['act1','Act. 1 · Análisis energético'],['act2','Act. 2 · Laboratorio remoto'],['act3','Act. 3 · Movilidad']];
+var REPASO=[['cifras','Cifras clave'],['atajos','Atajos mentales'],['errores','Errores que cuestan puntos'],['pendiente','Material que falta']];
+
+function routeOf(el){
+  var sec=el.closest('section');if(!sec)return {view:'inicio',tab:0};
+  if(TEMA_BY[sec.id]){var d=el.closest('[data-tab]');return {view:sec.id,tab:d?parseInt(d.getAttribute('data-tab'),10):0};}
+  var p=PARTS[sec.id]||['inicio',0];return {view:p[0],tab:p[1]};
+}
+
+/* ---------- Clonado ---------- */
+function cl(el){
+  var c=el.cloneNode(true);
+  if(c.id){c.setAttribute('data-oid',c.id);c.removeAttribute('id');}
+  $$('[id]',c).forEach(function(n){n.setAttribute('data-oid',n.id);n.removeAttribute('id');});
+  return c;
+}
+function h(tag,cls,html){var e=document.createElement(tag);if(cls)e.className=cls;if(html!=null)e.innerHTML=html;return e;}
+function appendChildren(target,sec,skip){
+  Array.prototype.slice.call(sec.children).forEach(function(el){if(skip&&skip(el))return;target.appendChild(cl(el));});
+}
+
+/* ---------- Progreso ---------- */
+var done=store.get(K_DONE,{});
+function renderProgress(){
+  var n=TEMAS.filter(function(t){return done[t.id];}).length;
+  $('#progbar').style.width=(n/TEMAS.length*100)+'%';
+  $('#progtext').textContent=n+'/'+TEMAS.length+' temas vistos · '+Math.round(n/TEMAS.length*100)+' %';
+  $$('#temanav .navbtn').forEach(function(b){b.classList.toggle('done',!!done[b.getAttribute('data-view')]);});
+}
+function toggleDone(id){if(done[id])delete done[id];else done[id]=1;store.set(K_DONE,done);renderProgress();}
+
+/* ---------- Navegación lateral ---------- */
+var STUDY=[['inicio','🏠','Inicio / mapa global'],['formulas','ƒx','Banco de fórmulas'],['tps','🧪','TPs y casos aplicados'],['cards','🃏','Datacards'],['test','✅','Mini test'],['repaso','📌','Repaso final']];
+STUDY.forEach(function(s){
+  var b=h('button','navbtn','<span class="ico">'+s[1]+'</span><span>'+esc(s[2])+'</span>');
+  b.setAttribute('data-view',s[0]);b.type='button';$('#studynav').appendChild(b);
+});
+TEMAS.forEach(function(t){
+  var b=h('button','navbtn','<span class="n">'+t.num+'</span><span>'+esc(t.title)+'<small>'+esc(t.bloque.replace(/^Bloque\s+\d+\s*·\s*/,''))+'</small></span><span class="ok" title="Estudiado">✓</span>');
+  b.setAttribute('data-view',t.id);b.type='button';$('#temanav').appendChild(b);
+});
+$$('#side .navbtn').forEach(function(b){b.addEventListener('click',function(){go(b.getAttribute('data-view'),0);closeSide();});});
+
+function openSide(){aside.classList.add('open');scrim.classList.add('on');$('#menuBtn').setAttribute('aria-expanded','true');}
+function closeSide(){aside.classList.remove('open');scrim.classList.remove('on');$('#menuBtn').setAttribute('aria-expanded','false');}
+$('#menuBtn').addEventListener('click',function(){aside.classList.contains('open')?closeSide():openSide();});
+scrim.addEventListener('click',closeSide);
+$('#mSearch').addEventListener('click',function(){openSide();setTimeout(function(){$('#search').focus();},60);});
+
+/* ---------- Router ---------- */
+var pendingSid=null,lastRoute='#/inicio';
+function go(view,tab,sid){
+  var hsh='#/'+view+(tab?'/'+tab:'');
+  pendingSid=sid==null?null:sid;
+  if(location.hash!==hsh){location.hash=hsh;}else{route();}
+}
+function parse(){
+  var raw=(location.hash||'').replace(/^#/,'');
+  if(raw.charAt(0)!=='/'){ // ancla antigua (#t2-acs, #pendiente)
+    var el=raw&&src.querySelector('#'+(window.CSS&&CSS.escape?CSS.escape(raw):raw));
+    if(el){var r=routeOf(el);var sid=el.getAttribute('data-sid');if(sid)pendingSid=sid;return r;}
+    return {view:'inicio',tab:0};
+  }
+  var p=raw.slice(1).split('/');return {view:p[0]||'inicio',tab:parseInt(p[1],10)||0};
+}
+function setActive(view){
+  $$('#side .navbtn').forEach(function(b){b.classList.toggle('active',b.getAttribute('data-view')===view);});
+}
+function setTitle(t){$('#viewTitle').textContent=t;$('#mTitle').textContent=t;}
+function route(){
+  var r=parse();
+  content.innerHTML='';
+  var fn=VIEWS[r.view];
+  if(TEMA_BY[r.view])viewTema(TEMA_BY[r.view],r.tab);
+  else if(fn)fn(r.tab);
+  else viewInicio();
+  setActive(r.view);
+  lastRoute=location.hash||'#/inicio';
+  if(pendingSid!=null){var s=pendingSid;pendingSid=null;setTimeout(function(){focusSid(s);},30);}
+  else window.scrollTo(0,0);
+}
+window.addEventListener('hashchange',route);
+function focusSid(sid){
+  var el=content.querySelector('[data-sid="'+sid+'"]');if(!el)return;
+  var d=el.closest('details');if(d)d.open=true;
+  el.scrollIntoView({behavior:'smooth',block:'center'});
+  el.classList.remove('hl');void el.offsetWidth;el.classList.add('hl');
+}
+// enlaces internos del contenido (href="#pendiente")
+content.addEventListener('click',function(e){
+  var a=e.target.closest('a[href^="#"]');if(!a)return;
+  var id=a.getAttribute('href').slice(1);if(!id||id.charAt(0)==='/')return;
+  var el=src.querySelector('#'+(window.CSS&&CSS.escape?CSS.escape(id):id));if(!el)return;
+  e.preventDefault();var r=routeOf(el);go(r.view,r.tab,el.getAttribute('data-sid'));
+});
+
+/* ---------- Vistas ---------- */
+var VIEWS={};
+function tabsBar(labels,active,onPick,keys){
+  var bar=h('div','chips');
+  labels.forEach(function(l,i){
+    var b=h('button','chip'+(i===active?' active':'')+(keys&&keys[i]?' key':''),esc(l));b.type='button';
+    b.addEventListener('click',function(){onPick(i);});bar.appendChild(b);
+  });
+  return bar;
+}
+
+function viewInicio(){
+  setTitle('Panel de estudio');
+  var hero=h('div','hero');
+  hero.innerHTML='<div class="hero-title"><div class="hero-icon">⚡</div><div><h1>Eficiencia Energética</h1><p>Apunte de estudio para aprobar: lo evaluable de los '+TEMAS.length+' temas, los tests oficiales, los casos de clase, las actividades y un repaso final.</p></div></div>'+
+    '<div class="banner">Primero se reduce la demanda, después se mejora el rendimiento y al final se cubre lo que queda con renovables. Y nada se mejora sin medirlo antes.</div>';
+  var q=h('div','quick');
+  [['tps','tp','Act. 1 · 2 · 3','TPs y casos','Qué pedían y la regla que te llevás.'],
+   ['formulas','form','Fórmulas','Banco de fórmulas','Todas, ordenadas por tema.'],
+   ['test','exam','Test oficial','Mini test','Las preguntas de los tests de Ideas clave, tema por tema.'],
+   ['cards','soft','Repaso','Datacards','Preguntas para darte vuelta y autoevaluarte.']].forEach(function(c){
+    var b=h('button','card','<span class="tag '+c[1]+'">'+c[2]+'</span><h3>'+c[3]+'</h3><p>'+c[4]+'</p>');b.type='button';
+    b.addEventListener('click',function(){go(c[0],0);});q.appendChild(b);
+  });
+  hero.appendChild(q);content.appendChild(hero);
+
+  var sTitle=function(t){content.appendChild(h('h2','section-title',esc(t)));};
+  var ex=$('#examen',src),tr=$('#transversal',src),ini=$('#inicio',src);
+  sTitle('Cómo te evalúan');
+  var c1=h('div','card pane');appendChildren(c1,ex,function(el){return el.classList.contains('eyebrow')||el.tagName==='H2';});content.appendChild(c1);
+  sTitle('Las ideas que cruzan toda la materia');
+  var c2=h('div','card pane');appendChildren(c2,tr,function(el){return el.classList.contains('eyebrow')||el.tagName==='H2';});content.appendChild(c2);
+  sTitle('Mapa general por tema');
+  var g=h('div','grid3');
+  TEMAS.forEach(function(t){
+    var ob=t.objetivo?t.objetivo.textContent.replace(/^Objetivo del tema/,'').trim():'';
+    if(ob.length>150)ob=ob.slice(0,148).replace(/\s+\S*$/,'')+'…';
+    var b=h('button','card topiccard','<div><span class="tag">Tema '+t.num+'</span><span class="tag '+(IDEAS_CLAVE[t.id]?'form">Ideas clave + test':'tp">Clases y problemas')+'</span></div><h3>'+ICO[t.id]+' '+esc(t.title)+'</h3><p>'+esc(ob)+'</p><span class="st'+(done[t.id]?' ok">✓ Estudiado':'">Sin marcar')+'</span>');
+    b.type='button';b.addEventListener('click',function(){go(t.id,0);});g.appendChild(b);
+  });
+  content.appendChild(g);
+  sTitle('Cómo usar este apunte');
+  var c3=h('div','card pane');appendChildren(c3,ini,function(el){return el.classList.contains('eyebrow')||el.tagName==='H1';});content.appendChild(c3);
+}
+VIEWS.inicio=viewInicio;
+
+function viewTema(t,tab){
+  if(tab<0||tab>=t.tabs.length)tab=0;
+  setTitle('Tema '+t.num+' · '+t.title);
+  var shell=h('div','topic-shell');
+  var head=h('div','topic-head');
+  head.innerHTML='<div class="topic-icon">'+ICO[t.id]+'</div><div style="flex:1;min-width:0"><div><span class="tag">Tema '+t.num+'</span><span class="tag soft">'+esc(t.bloque)+'</span><span class="tag '+(IDEAS_CLAVE[t.id]?'form">Ideas clave + test':'tp">Sin Ideas clave')+'</span></div><h1 class="topic-title">'+esc(t.title)+'</h1><p class="topic-sub">'+esc(($('.srcline',t.sec)||{}).textContent||'')+'</p></div>';
+  var mb=h('button','btn primary'+(done[t.id]?' on':''),done[t.id]?'✓ Estudiado':'✓ Marcar tema');mb.type='button';
+  mb.addEventListener('click',function(){toggleDone(t.id);mb.classList.toggle('on',!!done[t.id]);mb.textContent=done[t.id]?'✓ Estudiado':'✓ Marcar tema';});
+  head.appendChild(mb);shell.appendChild(head);
+  if(t.objetivo){var ob=cl(t.objetivo);shell.appendChild(ob);}
+  shell.appendChild(tabsBar(t.tabs.map(function(x){return (x.key?'🎯 ':'')+x.label;}),tab,function(i){go(t.id,i);},t.tabs.map(function(x){return x.key;})));
+  var pane=h('div','pane');
+  var T=t.tabs[tab];
+  if(T.kind==='claves'){
+    pane.appendChild(h('h3',null,'Mapa rápido'));
+    if(t.mapa)pane.appendChild(cl(t.mapa));
+    if(t.check){pane.appendChild(cl(t.check.h));t.check.els.forEach(function(el){pane.appendChild(cl(el));});}
+  }else if(T.kind==='group'){
+    pane.appendChild(cl(T.g.h));T.g.els.forEach(function(el){pane.appendChild(cl(el));});
+  }else{
+    pane.appendChild(cl(t.preg.h));
+    var qs=$$('ol.qs>li',t.preg.els[0].parentNode===t.sec?t.sec:t.sec),ans=$$('ol.ans>li',t.sec);
+    pane.appendChild(h('p','small','Intentá responder antes de abrir cada pregunta.'));
+    qs.forEach(function(li,i){
+      var d=h('details','qa');var s=h('summary');s.appendChild(document.createTextNode((i+1)+'. '));
+      Array.prototype.slice.call(cl(li).childNodes).forEach(function(n){s.appendChild(n);});
+      if(li.getAttribute('data-sid'))s.setAttribute('data-sid',li.getAttribute('data-sid'));
+      d.appendChild(s);var inn=h('div','in');
+      if(ans[i]){var a=cl(ans[i]);Array.prototype.slice.call(a.childNodes).forEach(function(n){inn.appendChild(n);});if(ans[i].getAttribute('data-sid'))inn.setAttribute('data-sid',ans[i].getAttribute('data-sid'));}
+      d.appendChild(inn);pane.appendChild(d);
+    });
+    var all=h('button','btn','Abrir todas las respuestas');all.type='button';all.style.marginTop='10px';
+    all.addEventListener('click',function(){$$('details.qa',pane).forEach(function(d){d.open=true;});});
+    pane.appendChild(all);
+  }
+  shell.appendChild(pane);
+  // paginador
+  var pg=h('div','pager'),idx=TEMAS.indexOf(t);
+  var prev=null,next=null;
+  if(tab>0)prev=[t.id,tab-1,'← '+t.tabs[tab-1].label];else if(idx>0){var pt=TEMAS[idx-1];prev=[pt.id,0,'← Tema '+pt.num+' · '+pt.title];}
+  if(tab<t.tabs.length-1)next=[t.id,tab+1,t.tabs[tab+1].label+' →'];else if(idx<TEMAS.length-1){var nt=TEMAS[idx+1];next=[nt.id,0,'Tema '+nt.num+' · '+nt.title+' →'];}
+  [prev,next].forEach(function(p,i){
+    if(!p){pg.appendChild(h('span'));return;}
+    var b=h('button','btn'+(i?' primary':''),esc(p[2]));b.type='button';b.addEventListener('click',function(){go(p[0],p[1]);});pg.appendChild(b);
+  });
+  shell.appendChild(pg);
+  content.appendChild(shell);
+}
+
+function viewSections(title,list,tab,view){
+  setTitle(title);
+  if(tab<0||tab>=list.length)tab=0;
+  var shell=h('div','topic-shell');
+  shell.appendChild(tabsBar(list.map(function(x){return x[1];}),tab,function(i){go(view,i);}));
+  var sec=$('#'+list[tab][0],src),pane=h('div','pane');
+  var eb=$('.eyebrow',sec);if(eb)pane.appendChild(h('div',null,'<span class="tag '+(view==='tps'?'tp':'soft')+'">'+esc(eb.textContent)+'</span>'));
+  appendChildren(pane,sec,function(el){return el.classList.contains('eyebrow');});
+  var h2=$('h2',pane);if(h2){var n=h('h3',null,h2.innerHTML);n.style.fontSize='30px';if(h2.getAttribute('data-sid'))n.setAttribute('data-sid',h2.getAttribute('data-sid'));h2.parentNode.replaceChild(n,h2);}
+  shell.appendChild(pane);content.appendChild(shell);
+}
+VIEWS.tps=function(tab){viewSections('TPs y casos aplicados',TPS,tab,'tps');};
+VIEWS.repaso=function(tab){viewSections('Repaso final',REPASO,tab,'repaso');};
+
+VIEWS.formulas=function(){
+  setTitle('Banco de fórmulas');
+  var f=$('#formulario',src);
+  var c=h('div','card pane');
+  c.appendChild(h('h3',null,'Las que hay que saberse de memoria'));
+  appendChildren(c,f,function(el){return el.classList.contains('eyebrow')||el.tagName==='H2';});
+  content.appendChild(c);
+  content.appendChild(h('h2','section-title','Todas las fórmulas, por tema'));
+  var tip=h('div','pane');tip.appendChild(h('div','ojo','<p>Esta materia es más de criterio que de cálculo, pero en auditorías y casos aparecen siempre las mismas cuentas: ahorro, coste, retorno de la inversión, indicadores por m² o por unidad producida.</p>'));content.appendChild(tip);
+  [{id:'transversal',name:'Todos los temas',sec:$('#transversal',src)}].concat(TEMAS).forEach(function(t){
+    var fs=$$('.f',t.sec);if(!fs.length)return;
+    var card=h('div','card pane');
+    var hd=h('div',null,'<span class="tag">'+(t.num?'Tema '+t.num:'Transversal')+'</span>');
+    card.appendChild(hd);
+    var tt=h('h3',null,(t.num?ICO[t.id]+' ':'')+esc(t.title||t.name));card.appendChild(tt);
+    fs.forEach(function(x){card.appendChild(cl(x));});
+    if(t.num){var b=h('button','btn','Ir al tema →');b.type='button';b.addEventListener('click',function(){go(t.id,0);});card.appendChild(b);}
+    content.appendChild(card);
+  });
+};
+
+/* Datacards: salen de las preguntas de autoevaluación */
+var CARDS=[];
+TEMAS.forEach(function(t){
+  var qs=$$('ol.qs>li',t.sec),ans=$$('ol.ans>li',t.sec);
+  qs.forEach(function(q,i){CARDS.push({id:t.id+'-'+i,tema:t,q:q.innerHTML,a:ans[i]?ans[i].innerHTML:''});});
+});
+VIEWS.cards=function(tab){
+  setTitle('Datacards');
+  var known=store.get(K_KNOWN,{});
+  var labels=['Todas','Pendientes'].concat(TEMAS.map(function(t){return 'T'+t.num;}));
+  if(tab<0||tab>=labels.length)tab=0;
+  var info=h('div','card');
+  var list=CARDS.filter(function(c){return tab===0||(tab===1?!known[c.id]:c.tema.num===tab-1);});
+  var nk=CARDS.filter(function(c){return known[c.id];}).length;
+  info.innerHTML='<h3>Preguntas para darte vuelta</h3><p class="mini" style="font-size:15px">Tocá una tarjeta para ver la respuesta. Marcá «Ya la sé» para sacarla de las pendientes. Llevás <b>'+nk+' de '+CARDS.length+'</b>.</p>';
+  content.appendChild(info);
+  content.appendChild(tabsBar(labels,tab,function(i){go('cards',i);}));
+  var g=h('div','flashgrid');
+  if(!list.length)g.appendChild(h('p','mini','No quedan tarjetas pendientes en este filtro. 🎉'));
+  list.forEach(function(c){
+    var f=h('div','flash'+(known[c.id]?' isknown':''));f.setAttribute('tabindex','0');f.setAttribute('role','button');
+    f.innerHTML='<div class="flashinner"><div class="front"><span class="tag">Tema '+c.tema.num+'</span><div>'+c.q+'</div><span class="hint">Tocá para dar vuelta</span></div><div class="back"><span class="tag soft">Respuesta</span><div>'+c.a+'</div><button class="known" type="button">'+(known[c.id]?'✓ La sé':'Ya la sé')+'</button></div></div>';
+    f.addEventListener('click',function(e){
+      if(e.target.closest('.known')){e.stopPropagation();if(known[c.id])delete known[c.id];else known[c.id]=1;store.set(K_KNOWN,known);
+        f.classList.toggle('isknown',!!known[c.id]);e.target.textContent=known[c.id]?'✓ La sé':'Ya la sé';return;}
+      f.classList.toggle('flip');
+    });
+    f.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();f.classList.toggle('flip');}});
+    g.appendChild(f);
+  });
+  content.appendChild(g);
+};
+
+VIEWS.test=function(tab){
+  setTitle('Mini test');
+  var TT=[];TEST.forEach(function(q){if(TT.indexOf(q.tema)<0)TT.push(q.tema);});
+  var labels=['Todo'].concat(TT.map(function(n){return 'Tema '+n;}));if(tab<0||tab>=labels.length)tab=0;
+  var qs=TEST.filter(function(q){return tab===0||q.tema===TT[tab-1];});
+  var intro=h('div','card pane');
+  intro.innerHTML='<h3>Preguntas de los tests oficiales</h3><p>Son las 10 preguntas del test de <i>Ideas clave</i> de cada tema, tal cual vienen en el PDF.</p><div class="disc"><p>Los PDF no traen la clave de respuestas: las correctas están deducidas del contenido del tema. Las que tienen la marca <b>(dudosa)</b> admiten discusión; si el aula virtual te muestra la correcta, avisame y la corrijo.</p></div>';
+  content.appendChild(intro);
+  content.appendChild(tabsBar(labels,tab,function(i){go('test',i);}));
+  var sc=h('div','card score'),ok=0,answered=0;
+  function upd(){sc.innerHTML='<b>Aciertos: '+ok+' / '+answered+' respondidas</b><span class="mini">'+qs.length+' preguntas</span>';}
+  upd();content.appendChild(sc);
+  qs.forEach(function(q,qi){
+    var c=h('div','card q');
+    c.innerHTML='<span class="tag exam">Tema '+q.tema+' · pregunta '+q.n+'</span><h4>'+esc(q.q)+'</h4>';
+    var fb=h('div','qfb');
+    q.o.forEach(function(op,oi){
+      var b=h('button','qopt',String.fromCharCode(65+oi)+'. '+esc(op));b.type='button';
+      b.addEventListener('click',function(){
+        if(c.getAttribute('data-done'))return;c.setAttribute('data-done','1');answered++;
+        var btns=$$('.qopt',c);btns[q.a].classList.add('correct');
+        if(oi===q.a){ok++;fb.textContent='✓ Correcto. '+(q.x||'');}
+        else{b.classList.add('wrong');fb.textContent='✗ La correcta es la '+String.fromCharCode(65+q.a)+'. '+(q.x||'');}
+        upd();
+      });
+      c.appendChild(b);
+    });
+    c.appendChild(fb);content.appendChild(c);
+  });
+  var r=h('button','btn','↺ Volver a empezar');r.type='button';r.addEventListener('click',function(){route();});content.appendChild(r);
+};
+
+/* ---------- Buscador ---------- */
+var ITEMS=[],sid=0;
+$$('h2,h3,h4,p,li,td,.f,.mapa,.objetivo',src).forEach(function(el){
+  if(el.parentNode.closest&&el.parentNode.closest('.f'))return;
+  if(el.closest('.studied')||el.classList.contains('eyebrow'))return;
+  if(el.tagName==='P'&&el.closest('li,.f'))return;
+  var txt=(el.textContent||'').replace(/\s+/g,' ').trim();if(txt.length<3)return;
+  el.setAttribute('data-sid',String(sid));
+  var sec=el.closest('section'),where='';
+  if(sec){var t=TEMA_BY[sec.id];where=t?('Tema '+t.num+' · '+t.title):(($('h2',sec)||$('h1',sec)||{}).textContent||'');
+    var r=routeOf(el);if(t&&r.tab>0)where+=' · '+t.tabs[r.tab].label;}
+  ITEMS.push({sid:String(sid),el:el,txt:txt,n:norm(txt),where:where,head:/^H/.test(el.tagName)});sid++;
+});
+var sInput=$('#search'),timer=null,searching=false;
+sInput.addEventListener('input',function(){clearTimeout(timer);timer=setTimeout(doSearch,140);});
+sInput.addEventListener('keydown',function(e){if(e.key==='Escape'){sInput.value='';doSearch();}});
+function snippet(t,nq){
+  var i=norm(t).indexOf(nq);var a=Math.max(0,i-60),b=Math.min(t.length,i+nq.length+90);
+  return (a>0?'…':'')+esc(t.slice(a,i))+'<mark>'+esc(t.slice(i,i+nq.length))+'</mark>'+esc(t.slice(i+nq.length,b))+(b<t.length?'…':'');
+}
+function doSearch(){
+  var v=norm(sInput.value.trim());
+  if(v.length<2){if(searching){searching=false;route();}return;}
+  searching=true;content.innerHTML='';setTitle('Buscar: '+sInput.value.trim());setActive('');
+  var hits=ITEMS.filter(function(it){return it.n.indexOf(v)>-1;});
+  hits.sort(function(a,b){return (a.head?0:1)-(b.head?0:1);});
+  var hd=h('div','card','<h3>'+hits.length+' resultado'+(hits.length===1?'':'s')+'</h3><p class="mini" style="font-size:15px">Tocá un resultado para ir al lugar exacto del apunte.</p>');
+  content.appendChild(hd);
+  hits.slice(0,60).forEach(function(it){
+    var b=h('button','resultitem','<span class="w">'+esc(it.where)+'</span>'+snippet(it.txt,v));b.type='button';
+    b.addEventListener('click',function(){var r=routeOf(it.el);searching=false;sInput.value='';closeSide();go(r.view,r.tab,it.sid);});
+    content.appendChild(b);
+  });
+  if(hits.length>60)content.appendChild(h('p','mini','Se muestran 60. Probá con algo más preciso.'));
+  window.scrollTo(0,0);
+}
+
+/* ---------- Barra de herramientas ---------- */
+var root=document.documentElement;
+var th=store.get(K_THEME,null);if(th)root.setAttribute('data-theme',th);
+$('#themeBtn').addEventListener('click',function(){
+  var dark=root.getAttribute('data-theme')==='dark'||(!root.getAttribute('data-theme')&&window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches);
+  var nt=dark?'light':'dark';root.setAttribute('data-theme',nt);store.set(K_THEME,nt);
+});
+$('#printBtn').addEventListener('click',function(){try{window.print();}catch(e){}});
+var rb=$('#resetBtn'),rTimer=null;
+rb.addEventListener('click',function(){
+  if(!rb.classList.contains('armed')){rb.classList.add('armed');rb.textContent='¿Seguro? Tocá de nuevo';rTimer=setTimeout(function(){rb.classList.remove('armed');rb.textContent='↺ Reset';},3500);return;}
+  clearTimeout(rTimer);rb.classList.remove('armed');rb.textContent='↺ Reset';
+  done={};store.set(K_DONE,done);store.set(K_KNOWN,{});renderProgress();route();
+});
+
+renderProgress();
+route();
+})();
+
+</script>
+</body>
+</html>
